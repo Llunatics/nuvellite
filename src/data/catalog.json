@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-11-29T15:17:47.000Z",
+  "lastUpdated": "2026-11-29T23:52:25.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -94397,7 +94397,7 @@
       "publisherShortName": "Elex Media",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/rr-litrc8v.jpg",
       "status": "RELEASED",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "releaseDate": "2025-11-17",
       "isWednesdayRelease": false,
       "currentPrice": 85000,
@@ -103691,7 +103691,7 @@
       "categorySlugs": "buku/komik/manga/komedi",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/ctcmhz-4e-.jpg",
       "status": "PREORDER",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "releaseDate": "2026-12-23",
       "isWednesdayRelease": true,
       "currentPrice": 270000,
@@ -109094,7 +109094,7 @@
       "categorySlugs": "buku/komik/manga/fantasi-1",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/aae56aemez.jpg",
       "status": "PREORDER",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "releaseDate": "2026-12-23",
       "isWednesdayRelease": true,
       "currentPrice": 485000,
@@ -428507,6 +428507,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_level_comic_jojos_bizarre_adventure_17__part_3_stardust_crusaders_1795996213",
+      "bookId": "pub_level_comic_jojos_bizarre_adventure_17__part_3_stardust_crusaders",
+      "price": 85000,
+      "currentPrice": 85000,
+      "originalPrice": 85000,
+      "previousPrice": 85000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-11-29",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_level_comic_jojos_bizarre_adventure_18__part_4_diamond_is_unbreakable_init",
       "bookId": "pub_level_comic_jojos_bizarre_adventure_18__part_4_diamond_is_unbreakable",
       "price": 63750,
@@ -446536,6 +446547,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_phantom_busters_vol_6_special_set_1795996345",
+      "bookId": "pub_phantom_busters_vol_6_special_set",
+      "price": 270000,
+      "currentPrice": 270000,
+      "originalPrice": 270000,
+      "previousPrice": 270000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-11-29",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_magic_knight_rayearth_box_set_init",
       "bookId": "pub_magic_knight_rayearth_box_set",
       "price": 485000,
@@ -446543,6 +446565,17 @@
       "originalPrice": 485000,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-23",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_magic_knight_rayearth_box_set_1795996345",
+      "bookId": "pub_magic_knight_rayearth_box_set",
+      "price": 485000,
+      "currentPrice": 485000,
+      "originalPrice": 485000,
+      "previousPrice": 485000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-11-29",
       "source": "gramedia_api"
     },
     {
@@ -446925,6 +446958,26 @@
   ],
   "syncRuns": [
     {
+      "id": "sync_1795996345",
+      "startedAt": "2026-11-29T23:43:56.000Z",
+      "finishedAt": "2026-11-29T23:52:25.000Z",
+      "sources": [
+        "Elex Media",
+        "m&c!",
+        "PGI"
+      ],
+      "pagesFetched": 24,
+      "productsFetched": 1520,
+      "productsAccepted": 1320,
+      "productsRejected": 624,
+      "productsUpdated": 846,
+      "productsInserted": 2,
+      "duplicatesResolved": 0,
+      "errors": [],
+      "durationMs": 508938,
+      "success": true
+    },
+    {
       "id": "sync_1795965467",
       "startedAt": "2026-11-29T15:09:30.000Z",
       "finishedAt": "2026-11-29T15:17:47.000Z",
@@ -447302,26 +447355,6 @@
       "duplicatesResolved": 0,
       "errors": [],
       "durationMs": 611673,
-      "success": true
-    },
-    {
-      "id": "sync_1795240645",
-      "startedAt": "2026-11-21T05:49:22.000Z",
-      "finishedAt": "2026-11-21T05:57:25.000Z",
-      "sources": [
-        "Elex Media",
-        "m&c!",
-        "PGI"
-      ],
-      "pagesFetched": 24,
-      "productsFetched": 1519,
-      "productsAccepted": 1319,
-      "productsRejected": 621,
-      "productsUpdated": 847,
-      "productsInserted": 2,
-      "duplicatesResolved": 0,
-      "errors": [],
-      "durationMs": 483116,
       "success": true
     }
   ]

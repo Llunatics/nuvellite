@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-11-29T15:17:47.000Z",
+  "lastUpdated": "2026-11-29T23:52:25.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -81135,7 +81135,7 @@
       "publisherShortName": "Elex Media",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/rr-litrc8v.jpg",
       "status": "RELEASED",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "currentPrice": 85000,
       "originalPrice": 85000,
       "releaseDate": "2025-11-17",
@@ -89207,7 +89207,7 @@
       "imprint": null,
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/ctcmhz-4e-.jpg",
       "status": "PREORDER",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "currentPrice": 270000,
       "originalPrice": 270000,
       "releaseDate": "2026-12-23",
@@ -93726,7 +93726,7 @@
       "imprint": null,
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/aae56aemez.jpg",
       "status": "PREORDER",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "currentPrice": 485000,
       "originalPrice": 485000,
       "releaseDate": "2026-12-23",
