@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-11-28T23:33:07.000Z",
+  "lastUpdated": "2026-11-29T05:59:22.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -81135,7 +81135,7 @@
       "publisherShortName": "Elex Media",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/rr-litrc8v.jpg",
       "status": "RELEASED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "currentPrice": 85000,
       "originalPrice": 85000,
       "releaseDate": "2025-11-17",
