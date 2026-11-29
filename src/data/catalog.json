@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-11-29T05:59:22.000Z",
+  "lastUpdated": "2026-11-29T15:17:47.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -71920,7 +71920,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "originalPrice": 45000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -85096,7 +85096,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "originalPrice": 32000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -85907,7 +85907,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "originalPrice": 30000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -86483,7 +86483,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "originalPrice": 28000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -326836,6 +326836,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_my_hero_academia_23_1795965256",
+      "bookId": "pub_my_hero_academia_23",
+      "price": 31500,
+      "currentPrice": 31500,
+      "originalPrice": 45000,
+      "previousPrice": 31500,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-11-29",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_the_apothecary_diaries_07_init",
       "bookId": "pub_the_apothecary_diaries_07",
       "price": 40500,
@@ -382059,6 +382070,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_haikyu_fly_high_volleyball_19_1795965308",
+      "bookId": "pub_haikyu_fly_high_volleyball_19",
+      "price": 22400,
+      "currentPrice": 22400,
+      "originalPrice": 32000,
+      "previousPrice": 22400,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-11-29",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_lc_attack_on_titan_26_init",
       "bookId": "pub_lc_attack_on_titan_26",
       "price": 27000,
@@ -385802,6 +385824,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_level_comic_attack_on_titan_25_1795965312",
+      "bookId": "pub_level_comic_attack_on_titan_25",
+      "price": 9000,
+      "currentPrice": 9000,
+      "originalPrice": 30000,
+      "previousPrice": 9000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-11-29",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_boruto_naruto_next_generation_vol_1_init",
       "bookId": "pub_boruto_naruto_next_generation_vol_1",
       "price": 36000,
@@ -388004,6 +388037,17 @@
       "previousPrice": 25200,
       "availability": "AVAILABLE",
       "observedAt": "2026-11-20",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_haikyu_fly_high_volleyball_13_1795965314",
+      "bookId": "pub_haikyu_fly_high_volleyball_13",
+      "price": 19600,
+      "currentPrice": 19600,
+      "originalPrice": 28000,
+      "previousPrice": 19600,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-11-29",
       "source": "gramedia_api_refresh"
     },
     {
@@ -446881,6 +446925,26 @@
   ],
   "syncRuns": [
     {
+      "id": "sync_1795965467",
+      "startedAt": "2026-11-29T15:09:30.000Z",
+      "finishedAt": "2026-11-29T15:17:47.000Z",
+      "sources": [
+        "Elex Media",
+        "m&c!",
+        "PGI"
+      ],
+      "pagesFetched": 24,
+      "productsFetched": 1520,
+      "productsAccepted": 1320,
+      "productsRejected": 624,
+      "productsUpdated": 846,
+      "productsInserted": 2,
+      "duplicatesResolved": 0,
+      "errors": [],
+      "durationMs": 496282,
+      "success": true
+    },
+    {
       "id": "sync_1795931962",
       "startedAt": "2026-11-29T05:51:13.000Z",
       "finishedAt": "2026-11-29T05:59:22.000Z",
@@ -447258,26 +447322,6 @@
       "duplicatesResolved": 0,
       "errors": [],
       "durationMs": 483116,
-      "success": true
-    },
-    {
-      "id": "sync_1795218676",
-      "startedAt": "2026-11-20T23:43:13.000Z",
-      "finishedAt": "2026-11-20T23:51:16.000Z",
-      "sources": [
-        "Elex Media",
-        "m&c!",
-        "PGI"
-      ],
-      "pagesFetched": 24,
-      "productsFetched": 1519,
-      "productsAccepted": 1319,
-      "productsRejected": 621,
-      "productsUpdated": 847,
-      "productsInserted": 2,
-      "duplicatesResolved": 0,
-      "errors": [],
-      "durationMs": 482387,
       "success": true
     }
   ]

@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-11-29T05:59:22.000Z",
+  "lastUpdated": "2026-11-29T15:17:47.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -61091,7 +61091,7 @@
       "publisherShortName": "m&c!",
       "coverImage": "https://cdn.gramedia.com/uploads/picture_meta/2023/1/6/bkgf6hjpxbatpvvwwuttt4.jpg",
       "status": "RELEASED",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "currentPrice": 31500,
       "originalPrice": 45000,
       "releaseDate": "2023-01-06",
@@ -72805,7 +72805,7 @@
       "publisherShortName": "m&c!",
       "coverImage": "https://cdn.gramedia.com/uploads/items/9786024802257_haIKYU-19.jpg",
       "status": "RELEASED",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "currentPrice": 22400,
       "originalPrice": 32000,
       "releaseDate": "2019-07-15",
@@ -73532,7 +73532,7 @@
       "publisherShortName": "m&c!",
       "coverImage": "https://cdn.gramedia.com/uploads/items/9786020488110_Attack_on_Tit.jpg",
       "status": "RELEASED",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "currentPrice": 9000,
       "originalPrice": 30000,
       "releaseDate": "2019-01-09",
@@ -74048,7 +74048,7 @@
       "publisherShortName": "m&c!",
       "coverImage": "https://cdn.gramedia.com/uploads/items/9786024288709_Haikyu---fl.jpg",
       "status": "RELEASED",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "currentPrice": 19600,
       "originalPrice": 28000,
       "releaseDate": "2018-07-04",
