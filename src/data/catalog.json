@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-11-29T23:52:25.000Z",
+  "lastUpdated": "2026-11-30T06:39:23.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -15639,7 +15639,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "originalPrice": 75000,
       "isBindUp": true,
       "bindUpKind": "CURATED",
@@ -92702,7 +92702,7 @@
       "publisherShortName": "Elex Media",
       "coverImage": "",
       "status": "RELEASED",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "releaseDate": "2020-10-21",
       "isWednesdayRelease": false,
       "currentPrice": 12000,
@@ -104207,6 +104207,120 @@
       "bindUpLabel": null
     },
     {
+      "id": "pub_yowamushi_pedal_go_26",
+      "slug": "yowamushi-pedal-go-26",
+      "title": "Yowamushi Pedal, Go! 26",
+      "originalTitle": "Yowamushi Pedal, Go!",
+      "seriesId": "ser_yowamushi-pedal-go",
+      "seriesName": "Yowamushi Pedal, Go!",
+      "volume": 26,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_mnc",
+      "publisherName": "m&c! Publishing",
+      "publisherShortName": "m&c!",
+      "imprint": null,
+      "categorySlugs": "buku/komik/manga/olahraga-1",
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/mg-4m-wd-s.jpg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "releaseDate": "2026-11-30",
+      "isWednesdayRelease": false,
+      "currentPrice": 75000,
+      "originalPrice": 75000,
+      "authors": [
+        "Wataru Watanabe"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "isbn13": "9786230321412",
+      "synopsis": "Kerumunan terakhir semakin mendekat! Teshima dari Sohoku kini terpisah sendirian dari timnya. Rencana Urakubo dari Hiroshima Kureminami untuk memburu Teshima pun terlaksana! Dengan senyum licik di wajah, Urakubo memimpin kerumunan terakhir untuk menyerbu Teshima demi menelan sang juara tahun lalu Death game pun dimulai!\n\n***\n\nPernahkah Anda terpikir betapa menariknya dunia yang terbuka lebar melalui lembaran buku? Membaca bukan sekadar kegiatan rutin, melainkan sebuah petualangan tanpa batas ke dalam imajinasi dan pengetahuan. Aktivitas ini mampu mengasah pikiran, membuka wawasan, serta memperkaya kosakata. Membaca adalah pintu menuju dunia luas di luar diri kita.\n\nUntuk membangun kebiasaan membaca, tetapkan waktu khusus setiap hari. Anda bisa memulainya dengan membaca sebelum tidur atau menyempatkan waktu di pagi hari. Konsistensi adalah kunci utama.\n\nPilihlah buku yang sesuai dengan minat dan tingkat literasi Anda. Mulailah dari bacaan yang terasa nyaman dan menyenangkan agar kebiasaan ini dapat bertahan lama.\n\nDi antara jenis buku lainnya, komik memang disukai oleh semua kalangan mulai dari anak kecil hingga orang dewasa. Alasan komik lebih disukai oleh banyak orang karena disajikan dengan penuh dengan gambar dan cerita yang mengasyikan sehingga mampu menghilangkan rasa bosan di kala waktu senggang.\n\nKomik seringkali dijadikan sebagai koleksi dan diburu oleh penggemarnya karena serinya yang cukup terkenal dan kepopulerannya terus berlanjut sampai saat ini. Dalam memilih jenis komik, ada baiknya perhatikan terlebih dahulu ringkasan cerita komik di sampul bagian belakang sehingga sesuai dengan preferensi pribadi pembaca.",
+      "gramediaUrl": "https://www.gramedia.com/products/yowamushi-pedal-go-26",
+      "classificationStatus": "ACCEPTED",
+      "classificationConfidence": 0.95,
+      "classificationReason": "Verified Manga from m&c!",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null
+    },
+    {
+      "id": "pub_akasha_chiruran_shinsengumi_16",
+      "slug": "akasha-chiruran-shinsengumi-16",
+      "title": "Akasha : Chiruran Shinsengumi 16",
+      "originalTitle": "Chiruran Shinsengumi",
+      "seriesId": "ser_chiruran-shinsengumi",
+      "seriesName": "Chiruran Shinsengumi",
+      "volume": 16,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_mnc",
+      "publisherName": "m&c! Publishing",
+      "publisherShortName": "m&c!",
+      "imprint": null,
+      "categorySlugs": "buku/komik/manga/petualangan",
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/cgv65h32k1.jpeg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "releaseDate": "2026-11-30",
+      "isWednesdayRelease": false,
+      "currentPrice": 50000,
+      "originalPrice": 50000,
+      "authors": [
+        "Eiji Hashimoto / Shinya Umemura"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "isbn13": "9786230320965",
+      "synopsis": "Di Kyou, terjadi serangkaian pembantaian keji terhadap anggota Shinsengumi. Untuk menyingkirkan penghalang, Iwakura Tomomi, si monster di akhir era Edo, beraksi diam-diam di balik layar. Insiden yang menelan banyak korban ini berujung pada tragedi terbesar dalam sejarah Shinsengumi: pengkhianatan dari wakil komandan Yamanami Keisuke.\n\n***\n\nPernahkah Anda terpikir betapa menariknya dunia yang terbuka lebar melalui lembaran buku? Membaca bukan sekadar kegiatan rutin, melainkan sebuah petualangan tanpa batas ke dalam imajinasi dan pengetahuan. Aktivitas ini mampu mengasah pikiran, membuka wawasan, serta memperkaya kosakata. Membaca adalah pintu menuju dunia luas di luar diri kita.\n\nUntuk membangun kebiasaan membaca, tetapkan waktu khusus setiap hari. Anda bisa memulainya dengan membaca sebelum tidur atau menyempatkan waktu di pagi hari. Konsistensi adalah kunci utama.\n\nPilihlah buku yang sesuai dengan minat dan tingkat literasi Anda. Mulailah dari bacaan yang terasa nyaman dan menyenangkan agar kebiasaan ini dapat bertahan lama.\n\nDi antara jenis buku lainnya, komik memang disukai oleh semua kalangan mulai dari anak kecil hingga orang dewasa. Alasan komik lebih disukai oleh banyak orang karena disajikan dengan penuh dengan gambar dan cerita yang mengasyikan sehingga mampu menghilangkan rasa bosan di kala waktu senggang.\n\nKomik seringkali dijadikan sebagai koleksi dan diburu oleh penggemarnya karena serinya yang cukup terkenal dan kepopulerannya terus berlanjut sampai saat ini. Dalam memilih jenis komik, ada baiknya perhatikan terlebih dahulu ringkasan cerita komik di sampul bagian belakang sehingga sesuai dengan preferensi pribadi pembaca.",
+      "gramediaUrl": "https://www.gramedia.com/products/akasha-chiruran-shinsengumi-16",
+      "classificationStatus": "ACCEPTED",
+      "classificationConfidence": 0.95,
+      "classificationReason": "Verified Manga from m&c!",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null
+    },
+    {
+      "id": "pub_akasha_city_hunter_complete_edition_32_tamat",
+      "slug": "akasha-city-hunter-complete-edition-32-tamat",
+      "title": "Akasha : City Hunter - Complete Edition 32 - Tamat",
+      "originalTitle": "City Hunter - Complete Edition",
+      "seriesId": "ser_city-hunter-complete-edition",
+      "seriesName": "City Hunter - Complete Edition",
+      "volume": 32,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_mnc",
+      "publisherName": "m&c! Publishing",
+      "publisherShortName": "m&c!",
+      "imprint": null,
+      "categorySlugs": "buku/komik/manga/petualangan",
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/s--d2a2tcn.jpg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "releaseDate": "2026-11-30",
+      "isWednesdayRelease": false,
+      "currentPrice": 75000,
+      "originalPrice": 75000,
+      "authors": [
+        "Tsukasa Hojo"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "isbn13": "9786230321436",
+      "synopsis": "Setelah bertahun-tahun bersama, Umibozu akhirnya memutuskan untuk menikahi Miki yang cantik. Namun, kemungkinan upacara pernikahan mereka berlangsung dengan tenang nyaris tidak ada, mengingat para mantan musuh yang berprofesi sebagai tentara bayaran bertekad untuk ikut ambil bagian dalam perayaan tersebut! Lalu, bagaimana dengan hubungan antara Ryo dan Kaori?\n\nBagaimanakah akhir kisah mereka? Ikuti volume terakhir dari seri ini!\n\n***\n\nPernahkah Anda terpikir betapa menariknya dunia yang terbuka lebar melalui lembaran buku? Membaca bukan sekadar kegiatan rutin, melainkan sebuah petualangan tanpa batas ke dalam imajinasi dan pengetahuan. Aktivitas ini mampu mengasah pikiran, membuka wawasan, serta memperkaya kosakata. Membaca adalah pintu menuju dunia luas di luar diri kita.\n\nUntuk membangun kebiasaan membaca, tetapkan waktu khusus setiap hari. Anda bisa memulainya dengan membaca sebelum tidur atau menyempatkan waktu di pagi hari. Konsistensi adalah kunci utama.\n\nPilihlah buku yang sesuai dengan minat dan tingkat literasi Anda. Mulailah dari bacaan yang terasa nyaman dan menyenangkan agar kebiasaan ini dapat bertahan lama.\n\nDi antara jenis buku lainnya, komik memang disukai oleh semua kalangan mulai dari anak kecil hingga orang dewasa. Alasan komik lebih disukai oleh banyak orang karena disajikan dengan penuh dengan gambar dan cerita yang mengasyikan sehingga mampu menghilangkan rasa bosan di kala waktu senggang.\n\nKomik seringkali dijadikan sebagai koleksi dan diburu oleh penggemarnya karena serinya yang cukup terkenal dan kepopulerannya terus berlanjut sampai saat ini. Dalam memilih jenis komik, ada baiknya perhatikan terlebih dahulu ringkasan cerita komik di sampul bagian belakang sehingga sesuai dengan preferensi pribadi pembaca.",
+      "gramediaUrl": "https://www.gramedia.com/products/akasha-city-hunter-complete-edition-32-tamat",
+      "classificationStatus": "ACCEPTED",
+      "classificationConfidence": 0.95,
+      "classificationReason": "Verified Manga from m&c!",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null
+    },
+    {
       "id": "pub_akasha_mountain_ghost_stories",
       "slug": "akasha-mountain-ghost-stories",
       "title": "Akasha : Mountain Ghost Stories",
@@ -110835,12 +110949,13 @@
       "author": "Eiji Hashimoto / Shinya Umemura",
       "type": "MANGA",
       "status": "ONGOING",
-      "totalVolumes": 15,
-      "latestVolume": 15,
+      "totalVolumes": 16,
+      "latestVolume": 16,
       "availableVolumes": [
         13,
         14,
-        15
+        15,
+        16
       ],
       "missingVolumes": [
         1,
@@ -110940,9 +111055,9 @@
       "publisherName": "m&c! Publishing",
       "author": "Tsukasa Hojo",
       "type": "MANGA",
-      "status": "ONGOING",
-      "totalVolumes": 31,
-      "latestVolume": 31,
+      "status": "COMPLETED",
+      "totalVolumes": 32,
+      "latestVolume": 32,
       "availableVolumes": [
         1,
         2,
@@ -110974,7 +111089,8 @@
         28,
         29,
         30,
-        31
+        31,
+        32
       ],
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/d-uhcmycrd.jpg",
@@ -122231,15 +122347,16 @@
       "author": "Wataru Watanabe",
       "type": "MANGA",
       "status": "ONGOING",
-      "totalVolumes": 25,
-      "latestVolume": 25,
+      "totalVolumes": 26,
+      "latestVolume": 26,
       "availableVolumes": [
         20,
         21,
         22,
         23,
         24,
-        25
+        25,
+        26
       ],
       "missingVolumes": [
         1,
@@ -162870,6 +162987,17 @@
       "previousPrice": 37500,
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-11-26",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_slam_dunk_new_edition_06_1796020324",
+      "bookId": "pub_slam_dunk_new_edition_06",
+      "price": 37500,
+      "currentPrice": 37500,
+      "originalPrice": 75000,
+      "previousPrice": 37500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-11-30",
       "source": "gramedia_api_refresh"
     },
     {
@@ -421138,6 +421266,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_detektif_kindaichi_premium_24_1796020601",
+      "bookId": "pub_detektif_kindaichi_premium_24",
+      "price": 12000,
+      "currentPrice": 12000,
+      "originalPrice": 40000,
+      "previousPrice": 12000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-11-30",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_detektif_kindaichi_premium_26_init",
       "bookId": "pub_detektif_kindaichi_premium_26",
       "price": 32500,
@@ -446954,9 +447093,59 @@
       "availability": "AVAILABLE",
       "observedAt": "2026-11-27",
       "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_yowamushi_pedal_go_26_init",
+      "bookId": "pub_yowamushi_pedal_go_26",
+      "price": 75000,
+      "currentPrice": 75000,
+      "originalPrice": 75000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-11-30",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_akasha_chiruran_shinsengumi_16_init",
+      "bookId": "pub_akasha_chiruran_shinsengumi_16",
+      "price": 50000,
+      "currentPrice": 50000,
+      "originalPrice": 50000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-11-30",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_akasha_city_hunter_complete_edition_32_tamat_init",
+      "bookId": "pub_akasha_city_hunter_complete_edition_32_tamat",
+      "price": 75000,
+      "currentPrice": 75000,
+      "originalPrice": 75000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-11-30",
+      "source": "gramedia_api"
     }
   ],
   "syncRuns": [
+    {
+      "id": "sync_1796020763",
+      "startedAt": "2026-11-30T06:29:41.000Z",
+      "finishedAt": "2026-11-30T06:39:23.000Z",
+      "sources": [
+        "Elex Media",
+        "m&c!",
+        "PGI"
+      ],
+      "pagesFetched": 24,
+      "productsFetched": 1520,
+      "productsAccepted": 1320,
+      "productsRejected": 624,
+      "productsUpdated": 843,
+      "productsInserted": 5,
+      "duplicatesResolved": 0,
+      "errors": [],
+      "durationMs": 582274,
+      "success": true
+    },
     {
       "id": "sync_1795996345",
       "startedAt": "2026-11-29T23:43:56.000Z",
@@ -447335,26 +447524,6 @@
       "duplicatesResolved": 0,
       "errors": [],
       "durationMs": 487702,
-      "success": true
-    },
-    {
-      "id": "sync_1795271262",
-      "startedAt": "2026-11-21T14:17:31.000Z",
-      "finishedAt": "2026-11-21T14:27:42.000Z",
-      "sources": [
-        "Elex Media",
-        "m&c!",
-        "PGI"
-      ],
-      "pagesFetched": 24,
-      "productsFetched": 1519,
-      "productsAccepted": 1319,
-      "productsRejected": 621,
-      "productsUpdated": 847,
-      "productsInserted": 2,
-      "duplicatesResolved": 0,
-      "errors": [],
-      "durationMs": 611673,
       "success": true
     }
   ]
