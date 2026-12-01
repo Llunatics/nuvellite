@@ -2531,13 +2531,13 @@
   "mangaupdatesUrl": "https://www.mangaupdates.com/series/mdahgl1/zettai-renai-program",
   "pranala": "https://www.mncgramedia.id/books/1696/absolute-love-program-1",
   "notes": null,
-  "pranalaCover": "https://media.mncgramedia.id/images/books/1696/9786022663386_1678952237.jpg",
-  "pranalaCoverSource": "https://www.mncgramedia.id/books/1696/absolute-love-program-1",
-  "pranalaStatus": "ok",
   "mu": {
    "status": "blocked",
    "fetchedAt": "2026-11-27"
-  }
+  },
+  "pranalaCover": "https://media.mncgramedia.id/images/books/1696/9786022663386_1678952237.jpg",
+  "pranalaCoverSource": "https://www.mncgramedia.id/books/1696/absolute-love-program-1",
+  "pranalaStatus": "ok"
  },
  {
   "id": "kki_absolute-peace-strategy",
@@ -3085,11 +3085,11 @@
   "mangaupdatesUrl": "https://www.mangaupdates.com/series/p0o8d06/ai-hime-ai-to-himegoto",
   "pranala": "https://www.mncgramedia.id/books/575/ai-hime-love-and-secret-01",
   "notes": null,
-  "pranalaStatus": "miss",
   "mu": {
    "status": "blocked",
    "fetchedAt": "2026-11-27"
-  }
+  },
+  "pranalaStatus": "miss"
  },
  {
   "id": "kki_air-gear",
@@ -3192,7 +3192,11 @@
   "notes": null,
   "pranalaCover": "https://media.mncgramedia.id/images/books/3576/f_AKANES_HEART_1678952643.jpg",
   "pranalaCoverSource": "https://www.mncgramedia.id/books/3576/akanes-heart",
-  "pranalaStatus": "ok"
+  "pranalaStatus": "ok",
+  "mu": {
+   "status": "blocked",
+   "fetchedAt": "2026-12-01"
+  }
  },
  {
   "id": "kki_akihabaradeep",
@@ -4237,7 +4241,11 @@
   "publisherJp": "Kadokawa",
   "mangaupdatesUrl": "https://www.mangaupdates.com/series/9nh5svr/kidou-tenshi-angelic-layer",
   "pranala": null,
-  "notes": null
+  "notes": null,
+  "mu": {
+   "status": "blocked",
+   "fetchedAt": "2026-12-01"
+  }
  },
  {
   "id": "kki_angin-musim-gugur-deluxe",
@@ -4259,7 +4267,11 @@
   "publisherJp": "Hakusensha",
   "mangaupdatesUrl": "https://www.mangaupdates.com/series/sb6jzok/chizumi-fujiomi",
   "pranala": null,
-  "notes": null
+  "notes": null,
+  "mu": {
+   "status": "blocked",
+   "fetchedAt": "2026-12-01"
+  }
  },
  {
   "id": "kki_angle",
@@ -4281,7 +4293,11 @@
   "publisherJp": "Hakusensha",
   "mangaupdatesUrl": "https://www.mangaupdates.com/series/ysv3kr0/tenshi-desu-yo",
   "pranala": null,
-  "notes": null
+  "notes": null,
+  "mu": {
+   "status": "blocked",
+   "fetchedAt": "2026-12-01"
+  }
  },
  {
   "id": "kki_angle-magic",
