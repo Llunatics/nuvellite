@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-01T01:19:45.000Z",
+  "lastUpdated": "2026-12-02T01:31:21.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -7513,7 +7513,7 @@
       "status": "RELEASED",
       "releaseDate": "2026-07-16",
       "isWednesdayRelease": false,
-      "currentPrice": 58500,
+      "currentPrice": 62550,
       "authors": [
         "Neoshoco"
       ],
@@ -7530,7 +7530,7 @@
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
       "availability": "AVAILABLE",
-      "originalPrice": 65000,
+      "originalPrice": 69500,
       "isBindUp": false,
       "bindUpKind": null,
       "bindUpLabel": null,
@@ -13570,7 +13570,7 @@
       "status": "RELEASED",
       "releaseDate": "2025-08-18",
       "isWednesdayRelease": false,
-      "currentPrice": 58500,
+      "currentPrice": 62550,
       "authors": [
         "Kafka Asagiri"
       ],
@@ -13599,7 +13599,7 @@
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
       "availability": "AVAILABLE",
-      "originalPrice": 65000,
+      "originalPrice": 69500,
       "isBindUp": false,
       "bindUpKind": null,
       "bindUpLabel": null,
@@ -15639,7 +15639,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "originalPrice": 75000,
       "isBindUp": true,
       "bindUpKind": "CURATED",
@@ -24129,7 +24129,7 @@
       "publisherShortName": "Elex Media",
       "coverImage": "https://cdn.gramedia.com/uploads/products/332cb1er43.jpg",
       "status": "PUBLISHED",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "releaseDate": "2025-01-09",
       "isWednesdayRelease": false,
       "currentPrice": 29250,
@@ -32694,7 +32694,7 @@
       "status": "RELEASED",
       "releaseDate": "2026-01-02",
       "isWednesdayRelease": false,
-      "currentPrice": 58500,
+      "currentPrice": 62550,
       "authors": [
         "Neoshoco"
       ],
@@ -32723,7 +32723,7 @@
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
       "availability": "AVAILABLE",
-      "originalPrice": 65000,
+      "originalPrice": 69500,
       "isBindUp": false,
       "bindUpKind": null,
       "bindUpLabel": null,
@@ -33129,7 +33129,7 @@
       "status": "RELEASED",
       "releaseDate": "2025-12-18",
       "isWednesdayRelease": false,
-      "currentPrice": 58500,
+      "currentPrice": 62550,
       "authors": [
         "Kenta Shinohara"
       ],
@@ -33146,7 +33146,7 @@
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
       "availability": "AVAILABLE",
-      "originalPrice": 65000,
+      "originalPrice": 69500,
       "isBindUp": false,
       "bindUpKind": null,
       "bindUpLabel": null,
@@ -34990,7 +34990,7 @@
       "status": "RELEASED",
       "releaseDate": "2025-11-14",
       "isWednesdayRelease": false,
-      "currentPrice": 58500,
+      "currentPrice": 62550,
       "authors": [
         "Yuto Sano"
       ],
@@ -35019,7 +35019,7 @@
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
       "availability": "AVAILABLE",
-      "originalPrice": 65000,
+      "originalPrice": 69500,
       "isBindUp": false,
       "bindUpKind": null,
       "bindUpLabel": null,
@@ -35602,7 +35602,7 @@
       "status": "RELEASED",
       "releaseDate": "2025-11-10",
       "isWednesdayRelease": false,
-      "currentPrice": 58500,
+      "currentPrice": 62550,
       "authors": [
         "Kocha Agasawa"
       ],
@@ -35620,7 +35620,7 @@
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
       "availability": "AVAILABLE",
-      "originalPrice": 65000,
+      "originalPrice": 69500,
       "isBindUp": false,
       "bindUpKind": null,
       "bindUpLabel": null,
@@ -39350,7 +39350,7 @@
       "status": "RELEASED",
       "releaseDate": "2025-09-01",
       "isWednesdayRelease": false,
-      "currentPrice": 54000,
+      "currentPrice": 62550,
       "authors": [
         "Muneyuki Kaneshiro"
       ],
@@ -39368,7 +39368,7 @@
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
       "availability": "AVAILABLE",
-      "originalPrice": 60000,
+      "originalPrice": 69500,
       "isBindUp": false,
       "bindUpKind": null,
       "bindUpLabel": null,
@@ -46734,7 +46734,7 @@
       "status": "RELEASED",
       "releaseDate": "2025-03-18",
       "isWednesdayRelease": false,
-      "currentPrice": 54000,
+      "currentPrice": 62550,
       "authors": [
         "Muneyuki Kaneshiro"
       ],
@@ -46752,7 +46752,7 @@
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
       "availability": "AVAILABLE",
-      "originalPrice": 60000,
+      "originalPrice": 69500,
       "isBindUp": false,
       "bindUpKind": null,
       "bindUpLabel": null,
@@ -47581,7 +47581,7 @@
       "status": "RELEASED",
       "releaseDate": "2025-03-04",
       "isWednesdayRelease": false,
-      "currentPrice": 30000,
+      "currentPrice": 33750,
       "authors": [
         "Gege Akutami"
       ],
@@ -47599,7 +47599,7 @@
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
       "availability": "AVAILABLE",
-      "originalPrice": 40000,
+      "originalPrice": 45000,
       "isBindUp": false,
       "bindUpKind": null,
       "bindUpLabel": null
@@ -54346,7 +54346,7 @@
       "status": "RELEASED",
       "releaseDate": "2024-10-18",
       "isWednesdayRelease": false,
-      "currentPrice": 58500,
+      "currentPrice": 62550,
       "authors": [
         "Mokumokuren"
       ],
@@ -54363,7 +54363,7 @@
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
       "availability": "AVAILABLE",
-      "originalPrice": 65000,
+      "originalPrice": 69500,
       "isBindUp": false,
       "bindUpKind": null,
       "bindUpLabel": null
@@ -70015,7 +70015,7 @@
       "status": "RELEASED",
       "releaseDate": "2023-04-11",
       "isWednesdayRelease": false,
-      "currentPrice": 28000,
+      "currentPrice": 31500,
       "authors": [
         "Gege Akutami"
       ],
@@ -70033,7 +70033,7 @@
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
       "availability": "OUT_OF_STOCK",
-      "originalPrice": 40000,
+      "originalPrice": 45000,
       "isBindUp": false,
       "bindUpKind": null,
       "bindUpLabel": null
@@ -79194,7 +79194,7 @@
       "status": "RELEASED",
       "releaseDate": "2021-06-30",
       "isWednesdayRelease": true,
-      "currentPrice": 28000,
+      "currentPrice": 31500,
       "authors": [
         "Gege Akutami"
       ],
@@ -79212,7 +79212,7 @@
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
       "availability": "AVAILABLE",
-      "originalPrice": 40000,
+      "originalPrice": 45000,
       "isBindUp": false,
       "bindUpKind": null,
       "bindUpLabel": null
@@ -81132,7 +81132,7 @@
       "status": "RELEASED",
       "releaseDate": "2021-01-28",
       "isWednesdayRelease": false,
-      "currentPrice": 30000,
+      "currentPrice": 33750,
       "authors": [
         "Gege Akutami"
       ],
@@ -81150,7 +81150,7 @@
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
       "availability": "AVAILABLE",
-      "originalPrice": 40000,
+      "originalPrice": 45000,
       "isBindUp": false,
       "bindUpKind": null,
       "bindUpLabel": null
@@ -84045,7 +84045,7 @@
       "status": "RELEASED",
       "releaseDate": "2020-02-05",
       "isWednesdayRelease": true,
-      "currentPrice": 22500,
+      "currentPrice": 25000,
       "authors": [
         "Kohei Horikoshi"
       ],
@@ -84061,8 +84061,8 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
-      "originalPrice": 45000,
+      "availability": "AVAILABLE",
+      "originalPrice": 50000,
       "isBindUp": false,
       "bindUpKind": null,
       "bindUpLabel": null
@@ -86428,7 +86428,7 @@
       "status": "RELEASED",
       "releaseDate": "2018-08-01",
       "isWednesdayRelease": true,
-      "currentPrice": 29250,
+      "currentPrice": 32500,
       "authors": [
         "Kohei Horikoshi"
       ],
@@ -86445,7 +86445,7 @@
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
       "availability": "AVAILABLE",
-      "originalPrice": 45000,
+      "originalPrice": 50000,
       "isBindUp": false,
       "bindUpKind": null,
       "bindUpLabel": null
@@ -88192,6 +88192,44 @@
       "classificationReason": "Official Manga release verified",
       "availability": "OUT_OF_STOCK",
       "originalPrice": 32000,
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null
+    },
+    {
+      "id": "pub_doraemon_petualangan_16_2026",
+      "slug": "doraemon-petualangan-16-2026",
+      "title": "Doraemon Petualangan 16 (2026)",
+      "originalTitle": "Doraemon Petualangan",
+      "seriesId": "ser_doraemon-petualangan",
+      "seriesName": "Doraemon Petualangan",
+      "volume": 16,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_elex",
+      "publisherName": "Elex Media Komputindo",
+      "publisherShortName": "Elex Media",
+      "imprint": null,
+      "categorySlugs": "buku/komik/manga/fiksi-ilmiah-2",
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/0ttee9na8a.jpg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "releaseDate": "2026-11-30",
+      "isWednesdayRelease": false,
+      "currentPrice": 45000,
+      "originalPrice": 45000,
+      "authors": [
+        "Fujiko F. Fujio"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "isbn13": "9786020285917",
+      "synopsis": "Nobita dkk pergi ke luar angkasa dengan kereta api ekspres menuju Dream Land. Suasana di planet ini benar-benar menyenangkan, tapi tiba-tiba planet induk mendapat serangan Yadori, makhluk yang berangan-angan menjadi manusia. Semua sistem yang ada di planet induk dirusak, bahkan kereta api yang ditumpangi oleh Nobita dkk pun dirusak!\n\n***\n\nPernahkah Anda terpikir betapa menariknya dunia yang terbuka lebar melalui lembaran buku? Membaca bukan sekadar kegiatan rutin, melainkan sebuah petualangan tanpa batas ke dalam imajinasi dan pengetahuan. Aktivitas ini mampu mengasah pikiran, membuka wawasan, serta memperkaya kosakata. Membaca adalah pintu menuju dunia luas di luar diri kita.\n\nUntuk membangun kebiasaan membaca, tetapkan waktu khusus setiap hari. Anda bisa memulainya dengan membaca sebelum tidur atau menyempatkan waktu di pagi hari. Konsistensi adalah kunci utama.\n\nPilihlah buku yang sesuai dengan minat dan tingkat literasi Anda. Mulailah dari bacaan yang terasa nyaman dan menyenangkan agar kebiasaan ini dapat bertahan lama.\n\nDi antara jenis buku lainnya, komik memang disukai oleh semua kalangan mulai dari anak kecil hingga orang dewasa. Alasan komik lebih disukai oleh banyak orang karena disajikan dengan penuh dengan gambar dan cerita yang mengasyikan sehingga mampu menghilangkan rasa bosan di kala waktu senggang.\n\nKomik seringkali dijadikan sebagai koleksi dan diburu oleh penggemarnya karena serinya yang cukup terkenal dan kepopulerannya terus berlanjut sampai saat ini. Dalam memilih jenis komik, ada baiknya perhatikan terlebih dahulu ringkasan cerita komik di sampul bagian belakang sehingga sesuai dengan preferensi pribadi pembaca.",
+      "gramediaUrl": "https://www.gramedia.com/products/doraemon-petualangan-16-2026",
+      "classificationStatus": "ACCEPTED",
+      "classificationConfidence": 0.95,
+      "classificationReason": "Verified Manga from Elex Media",
       "isBindUp": false,
       "bindUpKind": null,
       "bindUpLabel": null
@@ -104321,6 +104359,82 @@
       "bindUpLabel": null
     },
     {
+      "id": "pub_i_want_to_end_this_love_game_06",
+      "slug": "i-want-to-end-this-love-game-06",
+      "title": "I Want to End This Love Game 06",
+      "originalTitle": "I Want to End This Love Game",
+      "seriesId": "ser_i-want-to-end-this-love-game",
+      "seriesName": "I Want to End This Love Game",
+      "volume": 6,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_elex",
+      "publisherName": "Elex Media Komputindo",
+      "publisherShortName": "Elex Media",
+      "imprint": null,
+      "categorySlugs": "buku/komik/manga/romance-2",
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/n0a71-4e98.jpg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "releaseDate": "2026-11-30",
+      "isWednesdayRelease": false,
+      "currentPrice": 45000,
+      "originalPrice": 45000,
+      "authors": [
+        "Yuki Domoto"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "isbn13": "9786230081071",
+      "synopsis": "Waktu yang tersisa makin menipis, tapi hubungan mereka justru semakin memanas! Masuk ke hari kedua dari tiga hari masa \"pacaran pura-pura\" ini, Miku tiba-tiba mengundang Yukiya ke rumahnya malam-malam.\n\nApa yang sebenarnya terjadi di antara mereka berdua?! Saat hari terakhir tiba, akankah mereka rela kembali menjadi sekadar teman masa kecil biasa, atau justru melangkah ke arah yang tak terduga? Pilihan apa yang akhirnya diambil oleh Yukiya dan Miku untuk masa depan mereka?\n\n***\n\nPernahkah Anda terpikir betapa menariknya dunia yang terbuka lebar melalui lembaran buku? Membaca bukan sekadar kegiatan rutin, melainkan sebuah petualangan tanpa batas ke dalam imajinasi dan pengetahuan. Aktivitas ini mampu mengasah pikiran, membuka wawasan, serta memperkaya kosakata. Membaca adalah pintu menuju dunia luas di luar diri kita.\n\nUntuk membangun kebiasaan membaca, tetapkan waktu khusus setiap hari. Anda bisa memulainya dengan membaca sebelum tidur atau menyempatkan waktu di pagi hari. Konsistensi adalah kunci utama.\n\nPilihlah buku yang sesuai dengan minat dan tingkat literasi Anda. Mulailah dari bacaan yang terasa nyaman dan menyenangkan agar kebiasaan ini dapat bertahan lama.\n\nDi antara jenis buku lainnya, komik memang disukai oleh semua kalangan mulai dari anak kecil hingga orang dewasa. Alasan komik lebih disukai oleh banyak orang karena disajikan dengan penuh dengan gambar dan cerita yang mengasyikan sehingga mampu menghilangkan rasa bosan di kala waktu senggang.\n\nKomik seringkali dijadikan sebagai koleksi dan diburu oleh penggemarnya karena serinya yang cukup terkenal dan kepopulerannya terus berlanjut sampai saat ini. Dalam memilih jenis komik, ada baiknya perhatikan terlebih dahulu ringkasan cerita komik di sampul bagian belakang sehingga sesuai dengan preferensi pribadi pembaca.",
+      "gramediaUrl": "https://www.gramedia.com/products/i-want-to-end-this-love-game-06",
+      "classificationStatus": "ACCEPTED",
+      "classificationConfidence": 0.95,
+      "classificationReason": "Verified Manga from Elex Media",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null
+    },
+    {
+      "id": "pub_one_piece_45_2026",
+      "slug": "one-piece-45-2026",
+      "title": "One Piece 45 (2026)",
+      "originalTitle": "One Piece",
+      "seriesId": "ser_one-piece",
+      "seriesName": "One Piece",
+      "volume": 45,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_elex",
+      "publisherName": "Elex Media Komputindo",
+      "publisherShortName": "Elex Media",
+      "imprint": null,
+      "categorySlugs": "buku/komik/manga/petualangan",
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/4854cn9e44.jpg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "releaseDate": "2026-11-30",
+      "isWednesdayRelease": false,
+      "currentPrice": 45000,
+      "originalPrice": 45000,
+      "authors": [
+        "Eiichiro Oda"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "isbn13": "9789792711967",
+      "synopsis": "Setelah pertarungan berakhir, Franky membuatkan kapal baru untuk Luffy dan kawan-kawan. Tiba-tiba muncul seseorang yang tak terduga!! Sementara itu, Usopp sibuk menyusun rencana untuk berkumpul kembali dengan Luffy.\n\nKeunggulan:\n\n• Guinness World Record untuk seri komik dengan cetakan terbanyak oleh seorang penulis. Sampai 2022, seri One Piece terjual lebih dari 500 juta copy seluruh dunia.\n\n• Komik petualangan bajak laut dengan cerita yang super seru, dan berlatar belakang dunia yang diciptakan dengan imajinasi yang luar biasa.\n\n• Komik ini tak pernah kehabisan ide baru yang terus membuat pembaca penasaran.\n\n• Di tengah serunya alur cerita, One Piece selalu menekankan pentingnya “Persahabatan”\n\n• Best Seller di seluruh dunia, dan menjadi komik yang wajib dibaca, tak hanya oleh pembaca putra, tapi juga oleh pembaca putri.\n\n• Serial dan film animasi One Piece, serta merchandise-nya digemari di Indonesia.\n\n• Sudah diadaptasi jadi live action series.\n\n***\n\nPernahkah Anda terpikir betapa menariknya dunia yang terbuka lebar melalui lembaran buku? Membaca bukan sekadar kegiatan rutin, melainkan sebuah petualangan tanpa batas ke dalam imajinasi dan pengetahuan. Aktivitas ini mampu mengasah pikiran, membuka wawasan, serta memperkaya kosakata. Membaca adalah pintu menuju dunia luas di luar diri kita.\n\nUntuk membangun kebiasaan membaca, tetapkan waktu khusus setiap hari. Anda bisa memulainya dengan membaca sebelum tidur atau menyempatkan waktu di pagi hari. Konsistensi adalah kunci utama.\n\nPilihlah buku yang sesuai dengan minat dan tingkat literasi Anda. Mulailah dari bacaan yang terasa nyaman dan menyenangkan agar kebiasaan ini dapat bertahan lama.\n\nDi antara jenis buku lainnya, komik memang disukai oleh semua kalangan mulai dari anak kecil hingga orang dewasa. Alasan komik lebih disukai oleh banyak orang karena disajikan dengan penuh dengan gambar dan cerita yang mengasyikan sehingga mampu menghilangkan rasa bosan di kala waktu senggang.\n\nKomik seringkali dijadikan sebagai koleksi dan diburu oleh penggemarnya karena serinya yang cukup terkenal dan kepopulerannya terus berlanjut sampai saat ini. Dalam memilih jenis komik, ada baiknya perhatikan terlebih dahulu ringkasan cerita komik di sampul bagian belakang sehingga sesuai dengan preferensi pribadi pembaca.",
+      "gramediaUrl": "https://www.gramedia.com/products/one-piece-45-2026",
+      "classificationStatus": "ACCEPTED",
+      "classificationConfidence": 0.95,
+      "classificationReason": "Verified Manga from Elex Media",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null
+    },
+    {
       "id": "pub_akasha_mountain_ghost_stories",
       "slug": "akasha-mountain-ghost-stories",
       "title": "Akasha : Mountain Ghost Stories",
@@ -109266,6 +109380,82 @@
       "isBindUp": false,
       "bindUpKind": null,
       "bindUpLabel": null
+    },
+    {
+      "id": "pub_movie_doraemon_nobitas_earth_symphony",
+      "slug": "movie-doraemon-nobitas-earth-symphony",
+      "title": "Movie Doraemon: Nobita's Earth Symphony",
+      "originalTitle": "Movie Doraemon: Nobita's Earth Symphony",
+      "seriesId": "ser_doraemon-nobitas-earth-symphony",
+      "seriesName": "Doraemon: Nobita's Earth Symphony Movie",
+      "volume": null,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_elex",
+      "publisherName": "Elex Media Komputindo",
+      "publisherShortName": "Elex Media",
+      "imprint": null,
+      "categorySlugs": "buku/komik/manga/fiksi-ilmiah-2",
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/ey3ernm-ao.jpg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "releaseDate": "2026-11-30",
+      "isWednesdayRelease": false,
+      "currentPrice": 68000,
+      "originalPrice": 68000,
+      "authors": [
+        "Fujiko F. Fujio"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "isbn13": "9786230080951",
+      "synopsis": "Seorang gadis misterius bernama Micca muncul di hadapan Nobita. Bersama Doraemon dan teman-temannya, Nobita berusaha menghidupkan kembali Aula Musik Farre!?\n\n***\n\nPernahkah Anda terpikir betapa menariknya dunia yang terbuka lebar melalui lembaran buku? Membaca bukan sekadar kegiatan rutin, melainkan sebuah petualangan tanpa batas ke dalam imajinasi dan pengetahuan. Aktivitas ini mampu mengasah pikiran, membuka wawasan, serta memperkaya kosakata. Membaca adalah pintu menuju dunia luas di luar diri kita.\n\nUntuk membangun kebiasaan membaca, tetapkan waktu khusus setiap hari. Anda bisa memulainya dengan membaca sebelum tidur atau menyempatkan waktu di pagi hari. Konsistensi adalah kunci utama.\n\nPilihlah buku yang sesuai dengan minat dan tingkat literasi Anda. Mulailah dari bacaan yang terasa nyaman dan menyenangkan agar kebiasaan ini dapat bertahan lama.\n\nDi antara jenis buku lainnya, komik memang disukai oleh semua kalangan mulai dari anak kecil hingga orang dewasa. Alasan komik lebih disukai oleh banyak orang karena disajikan dengan penuh dengan gambar dan cerita yang mengasyikan sehingga mampu menghilangkan rasa bosan di kala waktu senggang.\n\nKomik seringkali dijadikan sebagai koleksi dan diburu oleh penggemarnya karena serinya yang cukup terkenal dan kepopulerannya terus berlanjut sampai saat ini. Dalam memilih jenis komik, ada baiknya perhatikan terlebih dahulu ringkasan cerita komik di sampul bagian belakang sehingga sesuai dengan preferensi pribadi pembaca.",
+      "gramediaUrl": "https://www.gramedia.com/products/movie-doraemon-nobitas-earth-symphony",
+      "classificationStatus": "ACCEPTED",
+      "classificationConfidence": 0.95,
+      "classificationReason": "Verified Manga from Elex Media",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null
+    },
+    {
+      "id": "pub_barakamon_days",
+      "slug": "barakamon-days",
+      "title": "Barakamon Days",
+      "originalTitle": "Barakamon Days",
+      "seriesId": "ser_barakamon-days",
+      "seriesName": "Barakamon Days",
+      "volume": null,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_elex",
+      "publisherName": "Elex Media Komputindo",
+      "publisherShortName": "Elex Media",
+      "imprint": null,
+      "categorySlugs": "buku/komik/manga/komedi",
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/5ck98orb-o.jpg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "releaseDate": "2026-11-30",
+      "isWednesdayRelease": false,
+      "currentPrice": 45000,
+      "originalPrice": 45000,
+      "authors": [
+        "Satsuki Yoshino"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "isbn13": "9786230080944",
+      "synopsis": "Melalui hari demi hari, itu saja cukup. Begitulah kira-kira. Beberapa bulan usai Handa membuka kelas kaligrafi, atmosfer desa mengalir damai. Meski demikian… Handa membeli ponsel pintar, Hiroshi beradaptasi dengan Tokyo, dan Naru memakai sepatu!! Semengejutkan itukah? Karena ini kehidupan di pulau! Mungkin tidak ada yang spesial, mereka hanya melalui hari demi hari dengan perubahan yang sedikit demi sedikit. Tapi, selalu ada kehebohan di sana!! Inilah kisah komedi pulau yang selalu penuh kegemparan!!\n\nKeunggulan:\n\nOneshot \"singkat padat\" dari seri yang pernah terbit, Barakamon!! Sederhana, menghibur, juga nostalgia. Interaksi Handa sang maestro dan \"para bocil pulau\" selalu menggemaskan dan bikin gregetan! Sayang banget kalau sampai dilewatkan!\n\n***\n\nPernahkah Anda terpikir betapa menariknya dunia yang terbuka lebar melalui lembaran buku? Membaca bukan sekadar kegiatan rutin, melainkan sebuah petualangan tanpa batas ke dalam imajinasi dan pengetahuan. Aktivitas ini mampu mengasah pikiran, membuka wawasan, serta memperkaya kosakata. Membaca adalah pintu menuju dunia luas di luar diri kita.\n\nUntuk membangun kebiasaan membaca, tetapkan waktu khusus setiap hari. Anda bisa memulainya dengan membaca sebelum tidur atau menyempatkan waktu di pagi hari. Konsistensi adalah kunci utama.\n\nPilihlah buku yang sesuai dengan minat dan tingkat literasi Anda. Mulailah dari bacaan yang terasa nyaman dan menyenangkan agar kebiasaan ini dapat bertahan lama.\n\nDi antara jenis buku lainnya, komik memang disukai oleh semua kalangan mulai dari anak kecil hingga orang dewasa. Alasan komik lebih disukai oleh banyak orang karena disajikan dengan penuh dengan gambar dan cerita yang mengasyikan sehingga mampu menghilangkan rasa bosan di kala waktu senggang.\n\nKomik seringkali dijadikan sebagai koleksi dan diburu oleh penggemarnya karena serinya yang cukup terkenal dan kepopulerannya terus berlanjut sampai saat ini. Dalam memilih jenis komik, ada baiknya perhatikan terlebih dahulu ringkasan cerita komik di sampul bagian belakang sehingga sesuai dengan preferensi pribadi pembaca.",
+      "gramediaUrl": "https://www.gramedia.com/products/barakamon-days",
+      "classificationStatus": "ACCEPTED",
+      "classificationConfidence": 0.95,
+      "classificationReason": "Verified Manga from Elex Media",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null
     }
   ],
   "series": [
@@ -110109,6 +110299,23 @@
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/f0cbav-ab3.jpg",
       "description": "Sepuluh tahun yang lalu, para geng bandit membakar habis kampung Rawa Belong. Seorang anak laki-laki bernama Pitung menjadi satu-satunya yang selamat tanpa luka. Didorong oleh dendam atas kematian orangtua dan saudara angkatnya, Ji`ih, ia memahami cara mereka berpikir, bergerak, dan bertahan. Semua itu ia lakukan untuk satu tujuan: memusnahkan seluruh bandit di Batavia.\n\nHingga akhirnya, ia menjelma menjadi bandit bertopeng yang dikenal sebagai Blackbull, sebuah bayangan yang memburu kegelapan dengan kegelapan itu sendiri.\n\n***\n\nPernahkah Anda terpikir betapa menariknya dunia yang terbuka lebar melalui lembaran buku? Membaca bukan sekadar kegiatan rutin, melainkan sebuah petualangan tanpa batas ke dalam imajinasi dan pengetahuan. Aktivitas ini mampu mengasah pikiran, membuka wawasan, serta memperkaya kosakata. Membaca adalah pintu menuju dunia luas di luar diri kita.\n\nUntuk membangun kebiasaan membaca, tetapkan waktu khusus setiap hari. Anda bisa memulainya dengan membaca sebelum tidur atau menyempatkan waktu di pagi hari. Konsistensi adalah kunci utama.\n\nPilihlah buku yang sesuai dengan minat dan tingkat literasi Anda. Mulailah dari bacaan yang terasa nyaman dan menyenangkan agar kebiasaan ini dapat bertahan lama.\n\nCiptakan suasana membaca yang kondusif. Tempat yang tenang, pencahayaan yang cukup, kursi yang nyaman, serta alunan musik lembut dapat meningkatkan kenyamanan saat membaca.\n\nBergabunglah dengan kelompok membaca atau forum literasi. Dengan berdiskusi, Anda dapat memperdalam pemahaman sekaligus mendapatkan rekomendasi buku dari sesama pembaca.\n\nBiasakan membuat catatan atau jurnal membaca. Tuliskan pemikiran, kesan, serta pelajaran yang Anda peroleh dari setiap buku.\n\nLibatkan keluarga dalam kegiatan membaca. Membacakan cerita kepada anak-anak atau membaca bersama dapat mempererat hubungan keluarga melalui aktivitas yang positif.\n\nJangan ragu untuk menjelajahi berbagai genre baru. Terkadang, pengalaman terbaik justru datang dari buku yang tidak pernah Anda bayangkan sebelumnya."
+    },
+    {
+      "id": "ser_barakamon-days",
+      "slug": "barakamon-days",
+      "name": "Barakamon Days",
+      "originalTitle": "Barakamon Days",
+      "publisherId": "pub_elex",
+      "publisherName": "Elex Media Komputindo",
+      "author": "Satsuki Yoshino",
+      "type": "MANGA",
+      "status": "ONGOING",
+      "totalVolumes": 1,
+      "latestVolume": 1,
+      "availableVolumes": [],
+      "missingVolumes": [],
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/5ck98orb-o.jpg",
+      "description": "Melalui hari demi hari, itu saja cukup. Begitulah kira-kira. Beberapa bulan usai Handa membuka kelas kaligrafi, atmosfer desa mengalir damai. Meski demikian… Handa membeli ponsel pintar, Hiroshi beradaptasi dengan Tokyo, dan Naru memakai sepatu!! Semengejutkan itukah? Karena ini kehidupan di pulau! Mungkin tidak ada yang spesial, mereka hanya melalui hari demi hari dengan perubahan yang sedikit demi sedikit. Tapi, selalu ada kehebohan di sana!! Inilah kisah komedi pulau yang selalu penuh kegemparan!!\n\nKeunggulan:\n\nOneshot \"singkat padat\" dari seri yang pernah terbit, Barakamon!! Sederhana, menghibur, juga nostalgia. Interaksi Handa sang maestro dan \"para bocil pulau\" selalu menggemaskan dan bikin gregetan! Sayang banget kalau sampai dilewatkan!\n\n***\n\nPernahkah Anda terpikir betapa menariknya dunia yang terbuka lebar melalui lembaran buku? Membaca bukan sekadar kegiatan rutin, melainkan sebuah petualangan tanpa batas ke dalam imajinasi dan pengetahuan. Aktivitas ini mampu mengasah pikiran, membuka wawasan, serta memperkaya kosakata. Membaca adalah pintu menuju dunia luas di luar diri kita.\n\nUntuk membangun kebiasaan membaca, tetapkan waktu khusus setiap hari. Anda bisa memulainya dengan membaca sebelum tidur atau menyempatkan waktu di pagi hari. Konsistensi adalah kunci utama.\n\nPilihlah buku yang sesuai dengan minat dan tingkat literasi Anda. Mulailah dari bacaan yang terasa nyaman dan menyenangkan agar kebiasaan ini dapat bertahan lama.\n\nDi antara jenis buku lainnya, komik memang disukai oleh semua kalangan mulai dari anak kecil hingga orang dewasa. Alasan komik lebih disukai oleh banyak orang karena disajikan dengan penuh dengan gambar dan cerita yang mengasyikan sehingga mampu menghilangkan rasa bosan di kala waktu senggang.\n\nKomik seringkali dijadikan sebagai koleksi dan diburu oleh penggemarnya karena serinya yang cukup terkenal dan kepopulerannya terus berlanjut sampai saat ini. Dalam memilih jenis komik, ada baiknya perhatikan terlebih dahulu ringkasan cerita komik di sampul bagian belakang sehingga sesuai dengan preferensi pribadi pembaca."
     },
     {
       "id": "ser_battle-game-in-5-seconds",
@@ -112435,6 +112642,23 @@
       "description": "Kisah nyata seorang komikus muda yang sangat menyukai Doraemon dan Fujiko F. Fujio, komikus yang menciptakan Doraemon. Komikus muda ini banyak belajar dari tokoh idolanya dengan bekerja sebagai asisten Fujiko F. Fujio.\n\nSelling Point:\n\nKisah ini menceritakan kisah Shintaro Mugiwara yang ingin menjadi komikus legendaris seperti Fujiko F. Fujio.\n\n*****\n\nDi antara jenis buku lainnya, komik memang disukai oleh semua kalangan mulai dari anak kecil hingga orang dewasa. Alasan komik lebih disukai oleh banyak orang karena disajikan dengan penuh dengan gambar dan cerita yang mengasyikan sehingga mampu menghilangkan rasa bosan di kala waktu senggang.\n\nKomik seringkali dijadikan sebagai koleksi dan diburu oleh penggemarnya karena serinya yang cukup terkenal dan kepopulerannya terus berlanjut sampai saat ini. Dalam memilih jenis komik, ada baiknya perhatikan terlebih dahulu ringkasan cerita komik di sampul bagian belakang sehingga sesuai dengan preferensi pribadi pembaca.\n\nProfil Penulis:\n\nShintaro Mugiwara (むぎわら しんたろう) adalah seorang mangaka (penulis dan ilustrator komik Jepang) yang lahir pada 12 Juli 1968 di Tokyo, Jepang. Beliau dikenal karena karya-karyanya yang populer seperti:\n\nDorabase: Seri manga tentang baseball yang menggunakan robot.\n\nBaseball Star Metman: Seri manga tentang baseball yang telah diadaptasi ke dalam bahasa Indonesia.\n\nTsuri Spirits: Seri manga tentang memancing yang telah diadaptasi menjadi anime dan video game.\n\nKarya-karyanya sering kali bertemakan olahraga dan ditujukan untuk pembaca muda. Manga-manga Shintaro Mugiwara dikenal karena ceritanya yang seru, karakter-karakter yang menarik, dan gaya gambar yang khas."
     },
     {
+      "id": "ser_doraemon-nobitas-earth-symphony",
+      "slug": "doraemon-nobitas-earth-symphony",
+      "name": "Doraemon: Nobita's Earth Symphony Movie",
+      "originalTitle": "Doraemon: Nobita's Earth Symphony Movie",
+      "publisherId": "pub_elex",
+      "publisherName": "Elex Media Komputindo",
+      "author": "Fujiko F. Fujio",
+      "type": "MANGA",
+      "status": "ONGOING",
+      "totalVolumes": 1,
+      "latestVolume": 1,
+      "availableVolumes": [],
+      "missingVolumes": [],
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/ey3ernm-ao.jpg",
+      "description": "Seorang gadis misterius bernama Micca muncul di hadapan Nobita. Bersama Doraemon dan teman-temannya, Nobita berusaha menghidupkan kembali Aula Musik Farre!?\n\n***\n\nPernahkah Anda terpikir betapa menariknya dunia yang terbuka lebar melalui lembaran buku? Membaca bukan sekadar kegiatan rutin, melainkan sebuah petualangan tanpa batas ke dalam imajinasi dan pengetahuan. Aktivitas ini mampu mengasah pikiran, membuka wawasan, serta memperkaya kosakata. Membaca adalah pintu menuju dunia luas di luar diri kita.\n\nUntuk membangun kebiasaan membaca, tetapkan waktu khusus setiap hari. Anda bisa memulainya dengan membaca sebelum tidur atau menyempatkan waktu di pagi hari. Konsistensi adalah kunci utama.\n\nPilihlah buku yang sesuai dengan minat dan tingkat literasi Anda. Mulailah dari bacaan yang terasa nyaman dan menyenangkan agar kebiasaan ini dapat bertahan lama.\n\nDi antara jenis buku lainnya, komik memang disukai oleh semua kalangan mulai dari anak kecil hingga orang dewasa. Alasan komik lebih disukai oleh banyak orang karena disajikan dengan penuh dengan gambar dan cerita yang mengasyikan sehingga mampu menghilangkan rasa bosan di kala waktu senggang.\n\nKomik seringkali dijadikan sebagai koleksi dan diburu oleh penggemarnya karena serinya yang cukup terkenal dan kepopulerannya terus berlanjut sampai saat ini. Dalam memilih jenis komik, ada baiknya perhatikan terlebih dahulu ringkasan cerita komik di sampul bagian belakang sehingga sesuai dengan preferensi pribadi pembaca."
+    },
+    {
       "id": "ser_doraemon-nobitas-mermaid-legend-ln",
       "slug": "doraemon-nobitas-mermaid-legend-ln",
       "name": "Doraemon: Nobita`S Mermaid Legend (Novel)",
@@ -114278,12 +114502,13 @@
       "author": "Yuki Domoto",
       "type": "MANGA",
       "status": "ONGOING",
-      "totalVolumes": 5,
-      "latestVolume": 5,
+      "totalVolumes": 6,
+      "latestVolume": 6,
       "availableVolumes": [
         3,
         4,
-        5
+        5,
+        6
       ],
       "missingVolumes": [
         1,
@@ -117420,6 +117645,7 @@
         42,
         43,
         44,
+        45,
         100,
         101,
         102,
@@ -117446,7 +117672,6 @@
         36,
         37,
         38,
-        45,
         46,
         47,
         48,
@@ -147465,6 +147690,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_phantom_busters_vol_4_1796175081",
+      "bookId": "pub_phantom_busters_vol_4",
+      "price": 62550,
+      "currentPrice": 62550,
+      "originalPrice": 69500,
+      "previousPrice": 58500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-02",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_light_novel_aku_dimanjakan_tetanggaku_yang_seperti_malaikat_4_init",
       "bookId": "pub_light_novel_aku_dimanjakan_tetanggaku_yang_seperti_malaikat_4",
       "price": 103500,
@@ -165506,6 +165742,17 @@
       "previousPrice": 37500,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-01",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_slam_dunk_new_edition_06_1796174652",
+      "bookId": "pub_slam_dunk_new_edition_06",
+      "price": 48750,
+      "currentPrice": 48750,
+      "originalPrice": 75000,
+      "previousPrice": 48750,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-02",
       "source": "gramedia_api_refresh"
     },
     {
@@ -186761,6 +187008,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_black_butler_34_1796175081",
+      "bookId": "pub_black_butler_34",
+      "price": 29250,
+      "currentPrice": 29250,
+      "originalPrice": 45000,
+      "previousPrice": 29250,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-02",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_komi_sulit_berkomunikasi_26_1_init",
       "bookId": "pub_komi_sulit_berkomunikasi_26_1",
       "price": 45000,
@@ -205564,6 +205822,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_phantom_busters_vol_1_1796175081",
+      "bookId": "pub_phantom_busters_vol_1",
+      "price": 62550,
+      "currentPrice": 62550,
+      "originalPrice": 69500,
+      "previousPrice": 58500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-02",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_nues_exorcist_1_init",
       "bookId": "pub_nues_exorcist_1",
       "price": 58500,
@@ -207713,6 +207982,17 @@
       "previousPrice": 65000,
       "availability": "AVAILABLE",
       "observedAt": "2026-11-17",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_witch_watch_1_1796175081",
+      "bookId": "pub_witch_watch_1",
+      "price": 62550,
+      "currentPrice": 62550,
+      "originalPrice": 69500,
+      "previousPrice": 58500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-02",
       "source": "gramedia_api"
     },
     {
@@ -213254,6 +213534,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_gokurakugai_vol_4_1796175081",
+      "bookId": "pub_gokurakugai_vol_4",
+      "price": 62550,
+      "currentPrice": 62550,
+      "originalPrice": 69500,
+      "previousPrice": 58500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-02",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_ichi_the_witch_01_init",
       "bookId": "pub_ichi_the_witch_01",
       "price": 40500,
@@ -214460,6 +214751,17 @@
       "previousPrice": 65000,
       "availability": "AVAILABLE",
       "observedAt": "2026-11-17",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_tentang_kita_yang_bertolak_belakang_vol_1_1796175081",
+      "bookId": "pub_tentang_kita_yang_bertolak_belakang_vol_1",
+      "price": 62550,
+      "currentPrice": 62550,
+      "originalPrice": 69500,
+      "previousPrice": 58500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-02",
       "source": "gramedia_api"
     },
     {
@@ -225853,6 +226155,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_blue_lock_01_1_1796175081",
+      "bookId": "pub_blue_lock_01_1",
+      "price": 62550,
+      "currentPrice": 62550,
+      "originalPrice": 69500,
+      "previousPrice": 54000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-02",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_delicious_in_dungeon_10_init",
       "bookId": "pub_delicious_in_dungeon_10",
       "price": 40500,
@@ -227073,6 +227386,17 @@
       "previousPrice": 55250,
       "availability": "AVAILABLE",
       "observedAt": "2026-11-17",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_bungo_stray_dogs__beast_1_1796175081",
+      "bookId": "pub_bungo_stray_dogs__beast_1",
+      "price": 62550,
+      "currentPrice": 62550,
+      "originalPrice": 69500,
+      "previousPrice": 58500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-02",
       "source": "gramedia_api"
     },
     {
@@ -249381,6 +249705,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_blue_lock_20_1796175081",
+      "bookId": "pub_blue_lock_20",
+      "price": 62550,
+      "currentPrice": 62550,
+      "originalPrice": 69500,
+      "previousPrice": 54000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-02",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_wind_breaker_vol_8_init",
       "bookId": "pub_wind_breaker_vol_8",
       "price": 58500,
@@ -251886,6 +252221,17 @@
       "previousPrice": 40000,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-01",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_jujutsu_kaisen_19_1796174726",
+      "bookId": "pub_jujutsu_kaisen_19",
+      "price": 33750,
+      "currentPrice": 33750,
+      "originalPrice": 45000,
+      "previousPrice": 30000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-02",
       "source": "gramedia_api_refresh"
     },
     {
@@ -272468,6 +272814,17 @@
       "previousPrice": 55250,
       "availability": "AVAILABLE",
       "observedAt": "2026-11-17",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_the_summer_hikaru_died_3_1796174755",
+      "bookId": "pub_the_summer_hikaru_died_3",
+      "price": 62550,
+      "currentPrice": 62550,
+      "originalPrice": 69500,
+      "previousPrice": 58500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-02",
       "source": "gramedia_api_refresh"
     },
     {
@@ -332477,6 +332834,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_jujutsu_kaisen_09_1796174824",
+      "bookId": "pub_jujutsu_kaisen_09",
+      "price": 31500,
+      "currentPrice": 31500,
+      "originalPrice": 45000,
+      "previousPrice": 28000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-02",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_akasha_chainsaw_man_02_init",
       "bookId": "pub_akasha_chainsaw_man_02",
       "price": 43200,
@@ -372222,6 +372590,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_jujutsu_kaisen_03_1796174865",
+      "bookId": "pub_jujutsu_kaisen_03",
+      "price": 31500,
+      "currentPrice": 31500,
+      "originalPrice": 45000,
+      "previousPrice": 28000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-02",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_level_comic_kanojo_okarishimasu_03_init",
       "bookId": "pub_level_comic_kanojo_okarishimasu_03",
       "price": 36000,
@@ -381006,6 +381385,17 @@
       "previousPrice": 40000,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-01",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_jujutsu_kaisen_01_1796174874",
+      "bookId": "pub_jujutsu_kaisen_01",
+      "price": 33750,
+      "currentPrice": 33750,
+      "originalPrice": 45000,
+      "previousPrice": 30000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-02",
       "source": "gramedia_api_refresh"
     },
     {
@@ -394363,6 +394753,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_my_hero_academia_13_1796174888",
+      "bookId": "pub_my_hero_academia_13",
+      "price": 25000,
+      "currentPrice": 25000,
+      "originalPrice": 50000,
+      "previousPrice": 22500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-02",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_akasha__city_hunter_rebirth_01_init",
       "bookId": "pub_akasha__city_hunter_rebirth_01",
       "price": 40500,
@@ -405691,6 +406092,17 @@
       "previousPrice": 31500,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-01",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_my_hero_academia_06_1796174899",
+      "bookId": "pub_my_hero_academia_06",
+      "price": 32500,
+      "currentPrice": 32500,
+      "originalPrice": 50000,
+      "previousPrice": 29250,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-02",
       "source": "gramedia_api_refresh"
     },
     {
@@ -468771,9 +469183,79 @@
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-11-30",
       "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_doraemon_petualangan_16_2026_init",
+      "bookId": "pub_doraemon_petualangan_16_2026",
+      "price": 45000,
+      "currentPrice": 45000,
+      "originalPrice": 45000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-11-30",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_movie_doraemon_nobitas_earth_symphony_init",
+      "bookId": "pub_movie_doraemon_nobitas_earth_symphony",
+      "price": 68000,
+      "currentPrice": 68000,
+      "originalPrice": 68000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-11-30",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_barakamon_days_init",
+      "bookId": "pub_barakamon_days",
+      "price": 45000,
+      "currentPrice": 45000,
+      "originalPrice": 45000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-11-30",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_i_want_to_end_this_love_game_06_init",
+      "bookId": "pub_i_want_to_end_this_love_game_06",
+      "price": 45000,
+      "currentPrice": 45000,
+      "originalPrice": 45000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-11-30",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_one_piece_45_2026_init",
+      "bookId": "pub_one_piece_45_2026",
+      "price": 45000,
+      "currentPrice": 45000,
+      "originalPrice": 45000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-11-30",
+      "source": "gramedia_api"
     }
   ],
   "syncRuns": [
+    {
+      "id": "sync_1796175081",
+      "startedAt": "2026-12-02T01:21:53.000Z",
+      "finishedAt": "2026-12-02T01:31:21.000Z",
+      "sources": [
+        "Elex Media",
+        "m&c!",
+        "PGI"
+      ],
+      "pagesFetched": 24,
+      "productsFetched": 1520,
+      "productsAccepted": 1320,
+      "productsRejected": 628,
+      "productsUpdated": 837,
+      "productsInserted": 7,
+      "duplicatesResolved": 0,
+      "errors": [],
+      "durationMs": 567751,
+      "success": true
+    },
     {
       "id": "sync_1796087985",
       "startedAt": "2026-12-01T01:11:47.000Z",
@@ -469152,26 +469634,6 @@
       "duplicatesResolved": 0,
       "errors": [],
       "durationMs": 613340,
-      "success": true
-    },
-    {
-      "id": "sync_1795325378",
-      "startedAt": "2026-11-22T05:21:08.000Z",
-      "finishedAt": "2026-11-22T05:29:38.000Z",
-      "sources": [
-        "Elex Media",
-        "m&c!",
-        "PGI"
-      ],
-      "pagesFetched": 24,
-      "productsFetched": 1519,
-      "productsAccepted": 1319,
-      "productsRejected": 621,
-      "productsUpdated": 847,
-      "productsInserted": 2,
-      "duplicatesResolved": 0,
-      "errors": [],
-      "durationMs": 509994,
       "success": true
     }
   ]
