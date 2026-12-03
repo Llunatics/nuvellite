@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-02T01:31:21.000Z",
+  "lastUpdated": "2026-12-03T06:30:26.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -17985,7 +17985,7 @@
       "status": "RELEASED",
       "releaseDate": "2026-05-12",
       "isWednesdayRelease": false,
-      "currentPrice": 27200,
+      "currentPrice": 24000,
       "authors": [
         "Miyoshi Hikaru"
       ],
@@ -18001,7 +18001,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "originalPrice": 32000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -59567,7 +59567,7 @@
           "gramediaUrl": "https://www.gramedia.com/products/doraemon-01-terbit-ulang"
         }
       ],
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "originalPrice": 45000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -104435,6 +104435,120 @@
       "bindUpLabel": null
     },
     {
+      "id": "pub_100_pacar_yang_sangat_sangat_sangat_sangat_sangat_mencintaimu_14",
+      "slug": "100-pacar-yang-sangat-sangat-sangat-sangat-sangat-mencintaimu-14",
+      "title": "100 Pacar yang Sangat, Sangat, Sangat, Sangat, Sangat, Mencintaimu 14",
+      "originalTitle": "100 Pacar yang Sangat, Sangat, Sangat, Sangat, Sangat, Mencintaimu",
+      "seriesId": "ser_100-pacar-yang-sangat-sangat-sangat-sangat-sangat-mencintaimu",
+      "seriesName": "100 Pacar yang Sangat, Sangat, Sangat, Sangat, Sangat, Mencintaimu",
+      "volume": 14,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "publisherShortName": "PGI",
+      "imprint": null,
+      "categorySlugs": "buku/komik/manga/romance-2",
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/at5t8vaasa.jpeg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "releaseDate": "2026-12-02",
+      "isWednesdayRelease": true,
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "authors": [
+        "Rikito Nakamura"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "isbn13": "9786347811790",
+      "synopsis": "Semuanya harmonis saling mencintai!! Cerita komedi romantis harem polos tanpa heroine yang kalah!!\n\nSetelah patah hati yang ke-100 kalinya, dewa cinta memberi pesan pada Rentaro Aijo yang berisi “Temui 100 orang belahan jiwa di kehidupan SMA untuk saling mencintai dan hidup bahagia atau sesuatu (disingkat) akan terjadi padamu… dan akhirnya mati.” Dengan ketulusan yang tak tertandingi, dia mampu mempersembahkan 100% cintanya kepada 100 pacar. Dan cintanya itu menular pada pacarnya!? Walau kata-kata lenyap dan dunia kiamat, cinta akan tetap abadi dalam bentuk hati!!! Cerita kejar-kejaran suster zombi dan bahasa naddy yang tidak sudi ditafsir!! Hati family terus-menerus tumbuh! Jilid 14 mengisi hati dengan cinta dan senyuman!!!\n\nKeunggulan:\n\n• Mengangkat tema komedi romansa harem unik yang menceritakan seorang laki-laki dengan 100 pacarnya.\n\n• Lelucon-lelucon unik dan lucu yang mengundang gelak tawa para pembaca.\n\n• Tokoh-tokoh perempuan yang menawan dengan keunikannya masing-masing menarik bagi pembaca.\n\n• Mendapat 3 musim adaptasi animasi di tahun 2023, 2025, dan 2026.\n\n***\n\nDi antara jenis buku lainnya, komik memang disukai oleh semua kalangan mulai dari anak kecil hingga orang dewasa. Alasan komik lebih disukai oleh banyak orang karena disajikan dengan penuh dengan gambar dan cerita yang mengasyikan sehingga mampu menghilangkan rasa bosan di kala waktu senggang.\n\nKomik seringkali dijadikan sebagai koleksi dan diburu oleh penggemarnya karena serinya yang cukup terkenal dan kepopulerannya terus berlanjut sampai saat ini. Dalam memilih jenis komik, ada baiknya perhatikan terlebih dahulu ringkasan cerita komik di sampul bagian belakang sehingga sesuai dengan preferensi pribadi pembaca.",
+      "gramediaUrl": "https://www.gramedia.com/products/100-pacar-yang-sangat-sangat-sangat-sangat-sangat-mencintaimu-14",
+      "classificationStatus": "ACCEPTED",
+      "classificationConfidence": 0.95,
+      "classificationReason": "Verified Manga from PGI",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null
+    },
+    {
+      "id": "pub_wind_breaker_vol_23",
+      "slug": "wind-breaker-vol-23",
+      "title": "Wind Breaker Vol. 23",
+      "originalTitle": "Wind Breaker",
+      "seriesId": "ser_wind-breaker",
+      "seriesName": "Wind Breaker",
+      "volume": 23,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "publisherShortName": "PGI",
+      "imprint": null,
+      "categorySlugs": "buku/komik/manga/petualangan",
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/e1aew2nxoz.jpeg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "releaseDate": "2026-12-02",
+      "isWednesdayRelease": true,
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "authors": [
+        "Satoru Nii"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "isbn13": "9786347811745",
+      "synopsis": "Jalan berliku menuju puncak.\n\nKata-kata penyemangat dari seorang teman.\n\nSetelah tahu bahwa orang-orang itu mengincar kakak perempuan Kiryu, Sakura langsung mengejar Kiryu yang pergi sendirian ke tempat persembunyian mereka. Keduanya pun bertarung bersama melawan sekelompok musuh! Seiring makin eratnya ikatan dengan teman-temannya, Sakura makin menyadari hebatnya sosok di puncak dan betapa jauhnya jaraknya darinya, terutama setelah melihat Umemiya bertarung melawan Takiishi. Di saat itu, Sakura menerima undangan Togame dari Shishitoren, yang telah jadi kawan setelah pertempuran sengit, dan memutuskan untuk mengunjungi festival musim panas. Kata-kata seperti apakah yang dilontarkan Togame pada Sakura, yang sedang bingung dengan jalan yang ditempuhnya demi menuju puncak?\n\nKeunggulan Buku:\n\n- Mengangkat tema berandalan, persahabatan, pertarungan, serta pencarian jati diri.\n\n- Perkembangan dari semua karakternya menarik, dengan backstory yang unik.\n\n- Gambarnya bagus dan memanjakan mata.\n\n- Salah satu judul best seller Jepang dengan serialisasi anime season 1 yang dirilis pada tahun 2024 dan season 2 ditayangkan pada April 2025. Live action movie-nya sudah tayang di Desember 2025.\n\n***\n\nDi antara jenis buku lainnya, komik memang disukai oleh semua kalangan mulai dari anak kecil hingga orang dewasa. Alasan komik lebih disukai oleh banyak orang karena disajikan dengan penuh dengan gambar dan cerita yang mengasyikan sehingga mampu menghilangkan rasa bosan di kala waktu senggang.\n\nKomik seringkali dijadikan sebagai koleksi dan diburu oleh penggemarnya karena serinya yang cukup terkenal dan kepopulerannya terus berlanjut sampai saat ini. Dalam memilih jenis komik, ada baiknya perhatikan terlebih dahulu ringkasan cerita komik di sampul bagian belakang sehingga sesuai dengan preferensi pribadi pembaca.",
+      "gramediaUrl": "https://www.gramedia.com/products/wind-breaker-vol-23",
+      "classificationStatus": "ACCEPTED",
+      "classificationConfidence": 0.95,
+      "classificationReason": "Verified Manga from PGI",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null
+    },
+    {
+      "id": "pub_witch_watch_11",
+      "slug": "witch-watch-11",
+      "title": "Witch Watch 11",
+      "originalTitle": "Witch Watch",
+      "seriesId": "ser_witch-watch",
+      "seriesName": "Witch Watch",
+      "volume": 11,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "publisherShortName": "PGI",
+      "imprint": null,
+      "categorySlugs": "buku/komik/manga/komedi",
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/9cw-1-cwhv.jpeg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "releaseDate": "2026-12-02",
+      "isWednesdayRelease": true,
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "authors": [
+        "Kenta Shinohara"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "isbn13": "9786347811394",
+      "synopsis": "“Guru” muncul di hadapan Morihito yang sedang berlatih untuk menyiapkan diri sebelum bencana datang. Ditambah lagi, Kanshi yang mengambil pekerjaan paruh waktu di pernikahan dan pemakaman secara bersamaan, membuat berbagai kekacauan serta terjadinya rentetan hal ajaib yang tak terduga! Lalu seseorang yang tiba di SMA Asunaro sebagai wali kelas sementara adalah… Himeko!? Temui 3 orang yang kalian rindukan itu di kolaborasi SKET DANCE dalam jilid ini!\n\nKeunggulan\n\n- Komik bertema komedi romansa gaul yang lucu dengan alur cerita menyentuh yang dibalut dengan aksi epik.\n\n- Komedi yang gaul mudah diterima dan cocok dibaca berbagai kalangan usia pembaca.\n\n- Desain karakter-karakter yang memukau beserta karakteristiknya mudah disukai para pembaca.\n\n- Mendapatkan adaptasi anime dengan total 25 episode pada April 2025, dan penayangan musim kedua yang telah dikonfirmasi.\n\n***\n\nDi antara jenis buku lainnya, komik memang disukai oleh semua kalangan mulai dari anak kecil hingga orang dewasa. Alasan komik lebih disukai oleh banyak orang karena disajikan dengan penuh dengan gambar dan cerita yang mengasyikan sehingga mampu menghilangkan rasa bosan di kala waktu senggang.\n\nKomik seringkali dijadikan sebagai koleksi dan diburu oleh penggemarnya karena serinya yang cukup terkenal dan kepopulerannya terus berlanjut sampai saat ini. Dalam memilih jenis komik, ada baiknya perhatikan terlebih dahulu ringkasan cerita komik di sampul bagian belakang sehingga sesuai dengan preferensi pribadi pembaca.",
+      "gramediaUrl": "https://www.gramedia.com/products/witch-watch-11",
+      "classificationStatus": "ACCEPTED",
+      "classificationConfidence": 0.95,
+      "classificationReason": "Verified Manga from PGI",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null
+    },
+    {
       "id": "pub_akasha_mountain_ghost_stories",
       "slug": "akasha-mountain-ghost-stories",
       "title": "Akasha : Mountain Ghost Stories",
@@ -105790,7 +105904,7 @@
       "status": "RELEASED",
       "releaseDate": "2025-11-10",
       "isWednesdayRelease": false,
-      "currentPrice": 101250,
+      "currentPrice": 114750,
       "authors": [
         "Xiao Jiangnan"
       ],
@@ -105863,7 +105977,7 @@
       "availability": "AVAILABLE",
       "releaseDate": "2025-11-10",
       "isWednesdayRelease": false,
-      "currentPrice": 101250,
+      "currentPrice": 114750,
       "originalPrice": 135000,
       "authors": [
         "Xiao Jiangnan"
@@ -105900,7 +106014,7 @@
       "availability": "AVAILABLE",
       "releaseDate": "2025-09-09",
       "isWednesdayRelease": false,
-      "currentPrice": 87500,
+      "currentPrice": 100000,
       "originalPrice": 125000,
       "authors": [
         "Xiao Jiangnan"
@@ -105937,7 +106051,7 @@
       "availability": "AVAILABLE",
       "releaseDate": "2025-07-31",
       "isWednesdayRelease": false,
-      "currentPrice": 101250,
+      "currentPrice": 114750,
       "originalPrice": 135000,
       "authors": [
         "Xiao Jiangnan"
@@ -105973,7 +106087,7 @@
       "availability": "AVAILABLE",
       "releaseDate": "2025-07-31",
       "isWednesdayRelease": false,
-      "currentPrice": 101250,
+      "currentPrice": 114750,
       "originalPrice": 135000,
       "authors": [
         "Xiao Jiangnan"
@@ -106061,7 +106175,7 @@
       "status": "RELEASED",
       "releaseDate": "2025-08-29",
       "isWednesdayRelease": false,
-      "currentPrice": 50050,
+      "currentPrice": 45500,
       "authors": [
         "Fujiko F. Fujio"
       ],
@@ -106078,7 +106192,7 @@
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
       "availability": "AVAILABLE",
-      "originalPrice": 71500,
+      "originalPrice": 65000,
       "isBindUp": false,
       "bindUpKind": null,
       "bindUpLabel": null
@@ -108032,7 +108146,7 @@
       "status": "PUBLISHED",
       "releaseDate": "2026-08-13",
       "isWednesdayRelease": false,
-      "currentPrice": 69300,
+      "currentPrice": 84150,
       "authors": [
         "Kaoru & Dreamerz"
       ],
@@ -108084,7 +108198,7 @@
       "availability": "AVAILABLE",
       "releaseDate": "2026-08-13",
       "isWednesdayRelease": false,
-      "currentPrice": 69300,
+      "currentPrice": 84150,
       "originalPrice": 99000,
       "authors": [
         "Kaoru & Dreamerz"
@@ -108121,7 +108235,7 @@
       "availability": "AVAILABLE",
       "releaseDate": "2026-08-13",
       "isWednesdayRelease": false,
-      "currentPrice": 69300,
+      "currentPrice": 84150,
       "originalPrice": 99000,
       "authors": [
         "Kaoru & Dreamerz"
@@ -109436,7 +109550,7 @@
       "categorySlugs": "buku/komik/manga/komedi",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/5ck98orb-o.jpg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2026-11-30",
       "isWednesdayRelease": false,
       "currentPrice": 45000,
@@ -109469,8 +109583,8 @@
       "author": "Rikito Nakamura",
       "type": "MANGA",
       "status": "ONGOING",
-      "totalVolumes": 13,
-      "latestVolume": 13,
+      "totalVolumes": 14,
+      "latestVolume": 14,
       "availableVolumes": [
         1,
         2,
@@ -109484,7 +109598,8 @@
         10,
         11,
         12,
-        13
+        13,
+        14
       ],
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/4satuayg-s.jpeg",
@@ -122102,8 +122217,8 @@
       "author": "Satoru Nii",
       "type": "MANGA",
       "status": "ONGOING",
-      "totalVolumes": 22,
-      "latestVolume": 22,
+      "totalVolumes": 23,
+      "latestVolume": 23,
       "availableVolumes": [
         1,
         2,
@@ -122126,7 +122241,8 @@
         19,
         20,
         21,
-        22
+        22,
+        23
       ],
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/xo2x5k97z9.jpeg",
@@ -122188,8 +122304,8 @@
       "author": "Kenta Shinohara",
       "type": "MANGA",
       "status": "ONGOING",
-      "totalVolumes": 10,
-      "latestVolume": 10,
+      "totalVolumes": 11,
+      "latestVolume": 11,
       "availableVolumes": [
         1,
         2,
@@ -122200,7 +122316,8 @@
         7,
         8,
         9,
-        10
+        10,
+        11
       ],
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/-wwh80a05a.jpeg",
@@ -170020,6 +170137,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_moriarty_the_patriot_20_1796279057",
+      "bookId": "pub_moriarty_the_patriot_20",
+      "price": 24000,
+      "currentPrice": 24000,
+      "originalPrice": 32000,
+      "previousPrice": 27200,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-03",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_arakawa_under_the_bridge_13_init",
       "bookId": "pub_arakawa_under_the_bridge_13",
       "price": 45000,
@@ -214916,6 +215044,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_plants_vs_zombies__komik_dinosaurus__kloning_allosaurus_no_k23_1796279425",
+      "bookId": "pub_plants_vs_zombies__komik_dinosaurus__kloning_allosaurus_no_k23",
+      "price": 114750,
+      "currentPrice": 114750,
+      "originalPrice": 135000,
+      "previousPrice": 101250,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-03",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_dr_stone_16_init",
       "bookId": "pub_dr_stone_16",
       "price": 40500,
@@ -226572,6 +226711,17 @@
       "previousPrice": 65000,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-01",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_movie_doraemon_nobita_and_the_last_haven_animal_adventure_1796279315",
+      "bookId": "pub_movie_doraemon_nobita_and_the_last_haven_animal_adventure",
+      "price": 45500,
+      "currentPrice": 45500,
+      "originalPrice": 65000,
+      "previousPrice": 50050,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-03",
       "source": "gramedia_api_refresh"
     },
     {
@@ -291048,6 +291198,17 @@
       "previousPrice": 45000,
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-01",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_doraemon_01_2024_1796279163",
+      "bookId": "pub_doraemon_01_2024",
+      "price": 31500,
+      "currentPrice": 31500,
+      "originalPrice": 45000,
+      "previousPrice": 31500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-03",
       "source": "gramedia_api_refresh"
     },
     {
@@ -418968,6 +419129,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_the_prince_series_arena_para_juara_jiwa_juara_sejati_1796279425",
+      "bookId": "pub_the_prince_series_arena_para_juara_jiwa_juara_sejati",
+      "price": 84150,
+      "currentPrice": 84150,
+      "originalPrice": 99000,
+      "previousPrice": 69300,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-03",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_learning_to_love_my_catlike_classmate_01_init",
       "bookId": "pub_learning_to_love_my_catlike_classmate_01",
       "price": 40000,
@@ -421218,6 +421390,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_the_prince_series_gemerlap_festival_aneka_perayaan_seru_dunia_1796279425",
+      "bookId": "pub_the_prince_series_gemerlap_festival_aneka_perayaan_seru_dunia",
+      "price": 84150,
+      "currentPrice": 84150,
+      "originalPrice": 99000,
+      "previousPrice": 69300,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-03",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_the_prince_series_pelindung_warisan_dunia_jejak_sejarah_dan_budaya_init",
       "bookId": "pub_the_prince_series_pelindung_warisan_dunia_jejak_sejarah_dan_budaya",
       "price": 99000,
@@ -421324,6 +421507,17 @@
       "previousPrice": 74250,
       "availability": "AVAILABLE",
       "observedAt": "2026-11-20",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_the_prince_series_pelindung_warisan_dunia_jejak_sejarah_dan_budaya_1796279425",
+      "bookId": "pub_the_prince_series_pelindung_warisan_dunia_jejak_sejarah_dan_budaya",
+      "price": 84150,
+      "currentPrice": 84150,
+      "originalPrice": 99000,
+      "previousPrice": 69300,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-03",
       "source": "gramedia_api"
     },
     {
@@ -422451,6 +422645,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_plants_vs_zombies__komik_dinosaurus__misteri_pembunuh_emas_1796279425",
+      "bookId": "pub_plants_vs_zombies__komik_dinosaurus__misteri_pembunuh_emas",
+      "price": 114750,
+      "currentPrice": 114750,
+      "originalPrice": 135000,
+      "previousPrice": 101250,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-03",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_plants_vs_zombies_komik_dinosaurus_pembalasan_dendam_thescelosaurus_init",
       "bookId": "pub_plants_vs_zombies_komik_dinosaurus_pembalasan_dendam_thescelosaurus",
       "price": 100000,
@@ -422579,6 +422784,17 @@
       "previousPrice": 100000,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-01",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_plants_vs_zombies_komik_dinosaurus_pembalasan_dendam_thescelosaurus_1796279425",
+      "bookId": "pub_plants_vs_zombies_komik_dinosaurus_pembalasan_dendam_thescelosaurus",
+      "price": 100000,
+      "currentPrice": 100000,
+      "originalPrice": 125000,
+      "previousPrice": 87500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-03",
       "source": "gramedia_api"
     },
     {
@@ -423061,6 +423277,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_plants_vs_zombies__komik_dinosaurus__dinosaurus_dan_bunga_ajaib_1796279314",
+      "bookId": "pub_plants_vs_zombies__komik_dinosaurus__dinosaurus_dan_bunga_ajaib",
+      "price": 114750,
+      "currentPrice": 114750,
+      "originalPrice": 135000,
+      "previousPrice": 101250,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-03",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_plants_vs_zombies__komik_dinosaurus__pertarungan_melawan_mecha_init",
       "bookId": "pub_plants_vs_zombies__komik_dinosaurus__pertarungan_melawan_mecha",
       "price": 100000,
@@ -423200,6 +423427,17 @@
       "previousPrice": 108000,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-01",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_plants_vs_zombies__komik_dinosaurus__pertarungan_melawan_mecha_1796279315",
+      "bookId": "pub_plants_vs_zombies__komik_dinosaurus__pertarungan_melawan_mecha",
+      "price": 114750,
+      "currentPrice": 114750,
+      "originalPrice": 135000,
+      "previousPrice": 101250,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-03",
       "source": "gramedia_api_refresh"
     },
     {
@@ -469215,6 +469453,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_barakamon_days_1796279425",
+      "bookId": "pub_barakamon_days",
+      "price": 45000,
+      "currentPrice": 45000,
+      "originalPrice": 45000,
+      "previousPrice": 45000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-03",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_i_want_to_end_this_love_game_06_init",
       "bookId": "pub_i_want_to_end_this_love_game_06",
       "price": 45000,
@@ -469233,9 +469482,59 @@
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-11-30",
       "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_100_pacar_yang_sangat_sangat_sangat_sangat_sangat_mencintaimu_14_init",
+      "bookId": "pub_100_pacar_yang_sangat_sangat_sangat_sangat_sangat_mencintaimu_14",
+      "price": 69500,
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-02",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_wind_breaker_vol_23_init",
+      "bookId": "pub_wind_breaker_vol_23",
+      "price": 69500,
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-02",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_witch_watch_11_init",
+      "bookId": "pub_witch_watch_11",
+      "price": 69500,
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-02",
+      "source": "gramedia_api"
     }
   ],
   "syncRuns": [
+    {
+      "id": "sync_1796279426",
+      "startedAt": "2026-12-03T06:22:04.000Z",
+      "finishedAt": "2026-12-03T06:30:26.000Z",
+      "sources": [
+        "Elex Media",
+        "m&c!",
+        "PGI"
+      ],
+      "pagesFetched": 24,
+      "productsFetched": 1520,
+      "productsAccepted": 1320,
+      "productsRejected": 628,
+      "productsUpdated": 839,
+      "productsInserted": 5,
+      "duplicatesResolved": 0,
+      "errors": [],
+      "durationMs": 502209,
+      "success": true
+    },
     {
       "id": "sync_1796175081",
       "startedAt": "2026-12-02T01:21:53.000Z",
@@ -469614,26 +469913,6 @@
       "duplicatesResolved": 0,
       "errors": [],
       "durationMs": 848947,
-      "success": true
-    },
-    {
-      "id": "sync_1795357098",
-      "startedAt": "2026-11-22T14:08:05.000Z",
-      "finishedAt": "2026-11-22T14:18:18.000Z",
-      "sources": [
-        "Elex Media",
-        "m&c!",
-        "PGI"
-      ],
-      "pagesFetched": 24,
-      "productsFetched": 1519,
-      "productsAccepted": 1319,
-      "productsRejected": 621,
-      "productsUpdated": 847,
-      "productsInserted": 2,
-      "duplicatesResolved": 0,
-      "errors": [],
-      "durationMs": 613340,
       "success": true
     }
   ]
