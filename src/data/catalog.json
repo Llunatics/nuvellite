@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-03T06:30:26.000Z",
+  "lastUpdated": "2026-12-04T07:42:34.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -49943,7 +49943,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "originalPrice": 250000,
       "isBindUp": true,
       "bindUpKind": "X_IN_1",
@@ -88213,7 +88213,7 @@
       "categorySlugs": "buku/komik/manga/fiksi-ilmiah-2",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/0ttee9na8a.jpg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2026-11-30",
       "isWednesdayRelease": false,
       "currentPrice": 45000,
@@ -93823,7 +93823,7 @@
       "publisherShortName": "Elex Media",
       "coverImage": "",
       "status": "RELEASED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2022-02-02",
       "isWednesdayRelease": false,
       "currentPrice": 17500,
@@ -104299,7 +104299,7 @@
       "categorySlugs": "buku/komik/manga/petualangan",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/cgv65h32k1.jpeg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2026-11-30",
       "isWednesdayRelease": false,
       "currentPrice": 50000,
@@ -104337,7 +104337,7 @@
       "categorySlugs": "buku/komik/manga/petualangan",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/s--d2a2tcn.jpg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2026-11-30",
       "isWednesdayRelease": false,
       "currentPrice": 75000,
@@ -104375,7 +104375,7 @@
       "categorySlugs": "buku/komik/manga/romance-2",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/n0a71-4e98.jpg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2026-11-30",
       "isWednesdayRelease": false,
       "currentPrice": 45000,
@@ -104413,7 +104413,7 @@
       "categorySlugs": "buku/komik/manga/petualangan",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/4854cn9e44.jpg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2026-11-30",
       "isWednesdayRelease": false,
       "currentPrice": 45000,
@@ -104451,7 +104451,7 @@
       "categorySlugs": "buku/komik/manga/romance-2",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/at5t8vaasa.jpeg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2026-12-02",
       "isWednesdayRelease": true,
       "currentPrice": 69500,
@@ -104527,7 +104527,7 @@
       "categorySlugs": "buku/komik/manga/komedi",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/9cw-1-cwhv.jpeg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2026-12-02",
       "isWednesdayRelease": true,
       "currentPrice": 69500,
@@ -104541,6 +104541,82 @@
       "isbn13": "9786347811394",
       "synopsis": "“Guru” muncul di hadapan Morihito yang sedang berlatih untuk menyiapkan diri sebelum bencana datang. Ditambah lagi, Kanshi yang mengambil pekerjaan paruh waktu di pernikahan dan pemakaman secara bersamaan, membuat berbagai kekacauan serta terjadinya rentetan hal ajaib yang tak terduga! Lalu seseorang yang tiba di SMA Asunaro sebagai wali kelas sementara adalah… Himeko!? Temui 3 orang yang kalian rindukan itu di kolaborasi SKET DANCE dalam jilid ini!\n\nKeunggulan\n\n- Komik bertema komedi romansa gaul yang lucu dengan alur cerita menyentuh yang dibalut dengan aksi epik.\n\n- Komedi yang gaul mudah diterima dan cocok dibaca berbagai kalangan usia pembaca.\n\n- Desain karakter-karakter yang memukau beserta karakteristiknya mudah disukai para pembaca.\n\n- Mendapatkan adaptasi anime dengan total 25 episode pada April 2025, dan penayangan musim kedua yang telah dikonfirmasi.\n\n***\n\nDi antara jenis buku lainnya, komik memang disukai oleh semua kalangan mulai dari anak kecil hingga orang dewasa. Alasan komik lebih disukai oleh banyak orang karena disajikan dengan penuh dengan gambar dan cerita yang mengasyikan sehingga mampu menghilangkan rasa bosan di kala waktu senggang.\n\nKomik seringkali dijadikan sebagai koleksi dan diburu oleh penggemarnya karena serinya yang cukup terkenal dan kepopulerannya terus berlanjut sampai saat ini. Dalam memilih jenis komik, ada baiknya perhatikan terlebih dahulu ringkasan cerita komik di sampul bagian belakang sehingga sesuai dengan preferensi pribadi pembaca.",
       "gramediaUrl": "https://www.gramedia.com/products/witch-watch-11",
+      "classificationStatus": "ACCEPTED",
+      "classificationConfidence": 0.95,
+      "classificationReason": "Verified Manga from PGI",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null
+    },
+    {
+      "id": "pub_the_one_within_the_villainess_vol_2",
+      "slug": "the-one-within-the-villainess-vol-2",
+      "title": "The One Within the Villainess Vol. 2",
+      "originalTitle": "The One Within the Villainess",
+      "seriesId": "ser_the-one-within-the-villainess",
+      "seriesName": "The One Within The Villainess",
+      "volume": 2,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "publisherShortName": "PGI",
+      "imprint": null,
+      "categorySlugs": "buku/komik/fantasi-fiksi-ilmiah",
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/20zveh7vl-.jpeg",
+      "status": "PUBLISHED",
+      "availability": "AVAILABLE",
+      "releaseDate": "2026-12-02",
+      "isWednesdayRelease": true,
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "authors": [
+        "Makiburo "
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "isbn13": "9786347811752",
+      "synopsis": "“Sang Villainess akan menyelamatkan dunia lebih dulu dari sang Heroine”\n\nVillainess Remilia yang asli bersumpah akan membalaskan dendamnya pada Heroine ‘Gadis Bintang’ yang telah menjebak Emi, seseorang yang bereinkarnasi. Dia pun memulai perjalanan mengikuti skenario yang dibuat untuk Gadis Bintang demi mencegah kehancuran dunia, yang dimulai dari mengelola wilayah, hingga menaklukkan dungeon di berbagai tempat.\n\nKeunggulan:\n\n• Mengangkat tema balas dendam seorang Villainess yang dipenuhi drama.\n\n• Menempati posisi ke-3 pada penghargaan Web Manga General Election 10th Anniversary Edition\n\n• Serialisasi anime akan tayang pada tahun 2027\n\n***\n\nPernahkah Anda terpikir betapa menariknya dunia yang terbuka lebar melalui lembaran buku? Membaca bukan sekadar kegiatan rutin, melainkan sebuah petualangan tanpa batas ke dalam imajinasi dan pengetahuan. Aktivitas ini mampu mengasah pikiran, membuka wawasan, serta memperkaya kosakata. Membaca adalah pintu menuju dunia luas di luar diri kita.\n\nUntuk membangun kebiasaan membaca, tetapkan waktu khusus setiap hari. Anda bisa memulainya dengan membaca sebelum tidur atau menyempatkan waktu di pagi hari. Konsistensi adalah kunci utama.\n\nPilihlah buku yang sesuai dengan minat dan tingkat literasi Anda. Mulailah dari bacaan yang terasa nyaman dan menyenangkan agar kebiasaan ini dapat bertahan lama.\n\nDi antara jenis buku lainnya, komik memang disukai oleh semua kalangan mulai dari anak kecil hingga orang dewasa. Alasan komik lebih disukai oleh banyak orang karena disajikan dengan penuh dengan gambar dan cerita yang mengasyikan sehingga mampu menghilangkan rasa bosan di kala waktu senggang.\n\nKomik seringkali dijadikan sebagai koleksi dan diburu oleh penggemarnya karena serinya yang cukup terkenal dan kepopulerannya terus berlanjut sampai saat ini. Dalam memilih jenis komik, ada baiknya perhatikan terlebih dahulu ringkasan cerita komik di sampul bagian belakang sehingga sesuai dengan preferensi pribadi pembaca.",
+      "gramediaUrl": "https://www.gramedia.com/products/the-one-within-the-villainess-vol-2",
+      "classificationStatus": "ACCEPTED",
+      "classificationConfidence": 0.95,
+      "classificationReason": "Verified Manga from PGI",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null
+    },
+    {
+      "id": "pub_insomniacs_after_school_vol_2",
+      "slug": "insomniacs-after-school-vol-2",
+      "title": "Insomniacs After School Vol. 2",
+      "originalTitle": "Insomniacs After School",
+      "seriesId": "ser_insomniacs-after-school",
+      "seriesName": "Insomniacs After School",
+      "volume": 2,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "publisherShortName": "PGI",
+      "imprint": null,
+      "categorySlugs": "buku/komik/manga/romance-2",
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/mfmsxt-34i.jpeg",
+      "status": "PUBLISHED",
+      "availability": "AVAILABLE",
+      "releaseDate": "2026-12-02",
+      "isWednesdayRelease": true,
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "authors": [
+        "Makoto Ojiro"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "isbn13": "9786347811721",
+      "synopsis": "Menyelinap diam-diam di tengah malam, bertemu dengan seseorang yang istimewa, lalu menyaksikan pemandangan yang biasanya terasa biasa saja berubah menjadi begitu berbeda saat malam tiba. Berlatar di Noto, kisah ini bercerita tentang Isaki dan Ganta, dua siswa SMA yang menemukan tempat berharga di tengah keputusasaan serta kebimbangan yang mereka hadapi.\n\nKeunggulan:\n\n• Salah satu dari 50 nominasi untuk Next Manga Awards ke-6 dalam kategori cetak.\n\n• Romansa yang natural dan tidak berlebihan.\n\n• Mengangkat tema kesepian dan kebutuhan untuk dipahami.\n\n• Perpaduan slice of life, komedi, dan drama emosional.\n\n• Mendapat adaptasi animasi dan Live Action di tahun 2023.\n\n***\n\nPernahkah Anda terpikir betapa menariknya dunia yang terbuka lebar melalui lembaran buku? Membaca bukan sekadar kegiatan rutin, melainkan sebuah petualangan tanpa batas ke dalam imajinasi dan pengetahuan. Aktivitas ini mampu mengasah pikiran, membuka wawasan, serta memperkaya kosakata. Membaca adalah pintu menuju dunia luas di luar diri kita.\n\nUntuk membangun kebiasaan membaca, tetapkan waktu khusus setiap hari. Anda bisa memulainya dengan membaca sebelum tidur atau menyempatkan waktu di pagi hari. Konsistensi adalah kunci utama.\n\nPilihlah buku yang sesuai dengan minat dan tingkat literasi Anda. Mulailah dari bacaan yang terasa nyaman dan menyenangkan agar kebiasaan ini dapat bertahan lama.\n\nDi antara jenis buku lainnya, komik memang disukai oleh semua kalangan mulai dari anak kecil hingga orang dewasa. Alasan komik lebih disukai oleh banyak orang karena disajikan dengan penuh dengan gambar dan cerita yang mengasyikan sehingga mampu menghilangkan rasa bosan di kala waktu senggang.\n\nKomik seringkali dijadikan sebagai koleksi dan diburu oleh penggemarnya karena serinya yang cukup terkenal dan kepopulerannya terus berlanjut sampai saat ini. Dalam memilih jenis komik, ada baiknya perhatikan terlebih dahulu ringkasan cerita komik di sampul bagian belakang sehingga sesuai dengan preferensi pribadi pembaca.",
+      "gramediaUrl": "https://www.gramedia.com/products/insomniacs-after-school-vol-2",
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Verified Manga from PGI",
@@ -109570,6 +109646,44 @@
       "isBindUp": false,
       "bindUpKind": null,
       "bindUpLabel": null
+    },
+    {
+      "id": "pub_blue_lock_before_the_battle_chigiri_reo_rin",
+      "slug": "blue-lock-before-the-battle-chigiri-reo-rin",
+      "title": "Blue Lock Before the Battle: Chigiri, Reo, Rin",
+      "originalTitle": "Blue Lock Before the Battle: Chigiri, Reo, Rin",
+      "seriesId": "ser_blue-lock-before-the-battle-chigiri-reo-rin",
+      "seriesName": "Blue Lock Before the Battle: Chigiri, Reo, Rin",
+      "volume": null,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "publisherShortName": "PGI",
+      "imprint": null,
+      "categorySlugs": "buku/komik/manga/olahraga-1",
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/c9haieuxr-.jpeg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "releaseDate": "2026-12-02",
+      "isWednesdayRelease": true,
+      "currentPrice": 98000,
+      "originalPrice": 98000,
+      "authors": [
+        "Muneyuki Kaneshiro"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "isbn13": "9786347811769",
+      "synopsis": "Apa yang dilakukan para striker terkuat sebelum masuk ke “Blue Lock”?\n\nChapter 1 Hyoma Chigiri: Kucing Hitam\n\nChapter 2 Reo Mikage: Harta Karun\n\nChapter 3 Rin Itoshi: BROTHER\n\nSeri novel spin-off resmi “Blue Lock”! Tokoh utama pada edisi kedua ini adalah Chigiri, Reo, dan Rin! Melalui seri eksklusif novel ini, sisi lain dari para karakter yang belum pernah diketahui akan terungkap! Novel ini juga dilengkapi dengan ilustrasi orisinal yang hanya ada di sini!!\n\n***\n\nPernahkah Anda terpikir betapa menariknya dunia yang terbuka lebar melalui lembaran buku? Membaca bukan sekadar kegiatan rutin, melainkan sebuah petualangan tanpa batas ke dalam imajinasi dan pengetahuan. Aktivitas ini mampu mengasah pikiran, membuka wawasan, serta memperkaya kosakata. Membaca adalah pintu menuju dunia luas di luar diri kita.\n\nUntuk membangun kebiasaan membaca, tetapkan waktu khusus setiap hari. Anda bisa memulainya dengan membaca sebelum tidur atau menyempatkan waktu di pagi hari. Konsistensi adalah kunci utama.\n\nPilihlah buku yang sesuai dengan minat dan tingkat literasi Anda. Mulailah dari bacaan yang terasa nyaman dan menyenangkan agar kebiasaan ini dapat bertahan lama.\n\nDi antara jenis buku lainnya, komik memang disukai oleh semua kalangan mulai dari anak kecil hingga orang dewasa. Alasan komik lebih disukai oleh banyak orang karena disajikan dengan penuh dengan gambar dan cerita yang mengasyikan sehingga mampu menghilangkan rasa bosan di kala waktu senggang.\n\nKomik seringkali dijadikan sebagai koleksi dan diburu oleh penggemarnya karena serinya yang cukup terkenal dan kepopulerannya terus berlanjut sampai saat ini. Dalam memilih jenis komik, ada baiknya perhatikan terlebih dahulu ringkasan cerita komik di sampul bagian belakang sehingga sesuai dengan preferensi pribadi pembaca.",
+      "gramediaUrl": "https://www.gramedia.com/products/blue-lock-before-the-battle-chigiri-reo-rin",
+      "classificationStatus": "ACCEPTED",
+      "classificationConfidence": 0.95,
+      "classificationReason": "Verified Manga from PGI",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null
     }
   ],
   "series": [
@@ -110818,6 +110932,23 @@
       ],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/c-vad9-nzl.jpg",
       "description": "Rilisan resmi Manga terbitan Elex Media Komputindo.\n\n📌 **Pilihan Edisi & Set Resmi:**\n• Edisi Standar: Rp 33.750\n• Edisi Khusus: Rp 40.500"
+    },
+    {
+      "id": "ser_blue-lock-before-the-battle-chigiri-reo-rin",
+      "slug": "blue-lock-before-the-battle-chigiri-reo-rin",
+      "name": "Blue Lock Before the Battle: Chigiri, Reo, Rin",
+      "originalTitle": "Blue Lock Before the Battle: Chigiri, Reo, Rin",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "author": "Muneyuki Kaneshiro",
+      "type": "MANGA",
+      "status": "ONGOING",
+      "totalVolumes": 1,
+      "latestVolume": 1,
+      "availableVolumes": [],
+      "missingVolumes": [],
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/c9haieuxr-.jpeg",
+      "description": "Apa yang dilakukan para striker terkuat sebelum masuk ke “Blue Lock”?\n\nChapter 1 Hyoma Chigiri: Kucing Hitam\n\nChapter 2 Reo Mikage: Harta Karun\n\nChapter 3 Rin Itoshi: BROTHER\n\nSeri novel spin-off resmi “Blue Lock”! Tokoh utama pada edisi kedua ini adalah Chigiri, Reo, dan Rin! Melalui seri eksklusif novel ini, sisi lain dari para karakter yang belum pernah diketahui akan terungkap! Novel ini juga dilengkapi dengan ilustrasi orisinal yang hanya ada di sini!!\n\n***\n\nPernahkah Anda terpikir betapa menariknya dunia yang terbuka lebar melalui lembaran buku? Membaca bukan sekadar kegiatan rutin, melainkan sebuah petualangan tanpa batas ke dalam imajinasi dan pengetahuan. Aktivitas ini mampu mengasah pikiran, membuka wawasan, serta memperkaya kosakata. Membaca adalah pintu menuju dunia luas di luar diri kita.\n\nUntuk membangun kebiasaan membaca, tetapkan waktu khusus setiap hari. Anda bisa memulainya dengan membaca sebelum tidur atau menyempatkan waktu di pagi hari. Konsistensi adalah kunci utama.\n\nPilihlah buku yang sesuai dengan minat dan tingkat literasi Anda. Mulailah dari bacaan yang terasa nyaman dan menyenangkan agar kebiasaan ini dapat bertahan lama.\n\nDi antara jenis buku lainnya, komik memang disukai oleh semua kalangan mulai dari anak kecil hingga orang dewasa. Alasan komik lebih disukai oleh banyak orang karena disajikan dengan penuh dengan gambar dan cerita yang mengasyikan sehingga mampu menghilangkan rasa bosan di kala waktu senggang.\n\nKomik seringkali dijadikan sebagai koleksi dan diburu oleh penggemarnya karena serinya yang cukup terkenal dan kepopulerannya terus berlanjut sampai saat ini. Dalam memilih jenis komik, ada baiknya perhatikan terlebih dahulu ringkasan cerita komik di sampul bagian belakang sehingga sesuai dengan preferensi pribadi pembaca."
     },
     {
       "id": "ser_blue-lock-before-the-battle-isagi-nagi-bachira",
@@ -114748,10 +114879,11 @@
       "author": "Makoto Ojiro",
       "type": "MANGA",
       "status": "ONGOING",
-      "totalVolumes": 1,
-      "latestVolume": 1,
+      "totalVolumes": 2,
+      "latestVolume": 2,
       "availableVolumes": [
-        1
+        1,
+        2
       ],
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/v65oev0vzc.jpeg",
@@ -121383,10 +121515,11 @@
       "author": "Makiburo ",
       "type": "MANGA",
       "status": "ONGOING",
-      "totalVolumes": 1,
-      "latestVolume": 1,
+      "totalVolumes": 2,
+      "latestVolume": 2,
       "availableVolumes": [
-        1
+        1,
+        2
       ],
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/tx0eeen1vs.jpeg",
@@ -259445,6 +259578,17 @@
       "previousPrice": 175000,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-01",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_namaku_miiko_box_set_4_in_1_1796369815",
+      "bookId": "pub_namaku_miiko_box_set_4_in_1",
+      "price": 162500,
+      "currentPrice": 162500,
+      "originalPrice": 250000,
+      "previousPrice": 162500,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-04",
       "source": "gramedia_api_refresh"
     },
     {
@@ -446660,6 +446804,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_one_punch_man_23_1796369999",
+      "bookId": "pub_one_punch_man_23",
+      "price": 17500,
+      "currentPrice": 17500,
+      "originalPrice": 35000,
+      "previousPrice": 17500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-04",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_one_punch_man_24_init",
       "bookId": "pub_one_punch_man_24",
       "price": 22400,
@@ -469413,6 +469568,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_akasha_chiruran_shinsengumi_16_1796370153",
+      "bookId": "pub_akasha_chiruran_shinsengumi_16",
+      "price": 50000,
+      "currentPrice": 50000,
+      "originalPrice": 50000,
+      "previousPrice": 50000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-04",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_akasha_city_hunter_complete_edition_32_tamat_init",
       "bookId": "pub_akasha_city_hunter_complete_edition_32_tamat",
       "price": 75000,
@@ -469423,6 +469589,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_akasha_city_hunter_complete_edition_32_tamat_1796370153",
+      "bookId": "pub_akasha_city_hunter_complete_edition_32_tamat",
+      "price": 75000,
+      "currentPrice": 75000,
+      "originalPrice": 75000,
+      "previousPrice": 75000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-04",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_doraemon_petualangan_16_2026_init",
       "bookId": "pub_doraemon_petualangan_16_2026",
       "price": 45000,
@@ -469430,6 +469607,17 @@
       "originalPrice": 45000,
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-11-30",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_doraemon_petualangan_16_2026_1796370153",
+      "bookId": "pub_doraemon_petualangan_16_2026",
+      "price": 45000,
+      "currentPrice": 45000,
+      "originalPrice": 45000,
+      "previousPrice": 45000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-04",
       "source": "gramedia_api"
     },
     {
@@ -469474,6 +469662,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_i_want_to_end_this_love_game_06_1796370153",
+      "bookId": "pub_i_want_to_end_this_love_game_06",
+      "price": 45000,
+      "currentPrice": 45000,
+      "originalPrice": 45000,
+      "previousPrice": 45000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-04",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_one_piece_45_2026_init",
       "bookId": "pub_one_piece_45_2026",
       "price": 45000,
@@ -469484,6 +469683,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_one_piece_45_2026_1796370153",
+      "bookId": "pub_one_piece_45_2026",
+      "price": 45000,
+      "currentPrice": 45000,
+      "originalPrice": 45000,
+      "previousPrice": 45000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-04",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_100_pacar_yang_sangat_sangat_sangat_sangat_sangat_mencintaimu_14_init",
       "bookId": "pub_100_pacar_yang_sangat_sangat_sangat_sangat_sangat_mencintaimu_14",
       "price": 69500,
@@ -469491,6 +469701,17 @@
       "originalPrice": 69500,
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-02",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_100_pacar_yang_sangat_sangat_sangat_sangat_sangat_mencintaimu_14_1796370154",
+      "bookId": "pub_100_pacar_yang_sangat_sangat_sangat_sangat_sangat_mencintaimu_14",
+      "price": 69500,
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "previousPrice": 69500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-04",
       "source": "gramedia_api"
     },
     {
@@ -469512,9 +469733,70 @@
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-02",
       "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_witch_watch_11_1796370154",
+      "bookId": "pub_witch_watch_11",
+      "price": 69500,
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "previousPrice": 69500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-04",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_blue_lock_before_the_battle_chigiri_reo_rin_init",
+      "bookId": "pub_blue_lock_before_the_battle_chigiri_reo_rin",
+      "price": 98000,
+      "currentPrice": 98000,
+      "originalPrice": 98000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-02",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_the_one_within_the_villainess_vol_2_init",
+      "bookId": "pub_the_one_within_the_villainess_vol_2",
+      "price": 69500,
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-02",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_insomniacs_after_school_vol_2_init",
+      "bookId": "pub_insomniacs_after_school_vol_2",
+      "price": 69500,
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-02",
+      "source": "gramedia_api"
     }
   ],
   "syncRuns": [
+    {
+      "id": "sync_1796370154",
+      "startedAt": "2026-12-04T07:33:10.000Z",
+      "finishedAt": "2026-12-04T07:42:34.000Z",
+      "sources": [
+        "Elex Media",
+        "m&c!",
+        "PGI"
+      ],
+      "pagesFetched": 24,
+      "productsFetched": 1520,
+      "productsAccepted": 1320,
+      "productsRejected": 628,
+      "productsUpdated": 839,
+      "productsInserted": 5,
+      "duplicatesResolved": 0,
+      "errors": [],
+      "durationMs": 564332,
+      "success": true
+    },
     {
       "id": "sync_1796279426",
       "startedAt": "2026-12-03T06:22:04.000Z",
@@ -469893,26 +470175,6 @@
       "duplicatesResolved": 0,
       "errors": [],
       "durationMs": 586567,
-      "success": true
-    },
-    {
-      "id": "sync_1795390292",
-      "startedAt": "2026-11-22T23:17:23.000Z",
-      "finishedAt": "2026-11-22T23:31:32.000Z",
-      "sources": [
-        "Elex Media",
-        "m&c!",
-        "PGI"
-      ],
-      "pagesFetched": 24,
-      "productsFetched": 1454,
-      "productsAccepted": 1254,
-      "productsRejected": 595,
-      "productsUpdated": 806,
-      "productsInserted": 2,
-      "duplicatesResolved": 0,
-      "errors": [],
-      "durationMs": 848947,
       "success": true
     }
   ]

@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-03T06:30:26.000Z",
+  "lastUpdated": "2026-12-04T07:42:34.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -41911,7 +41911,7 @@
       "publisherShortName": "m&c!",
       "coverImage": "https://cdn.gramedia.com/uploads/products/u18u-n2--m.png",
       "status": "RELEASED",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "currentPrice": 162500,
       "originalPrice": 250000,
       "releaseDate": "2025-01-21",
@@ -75601,7 +75601,7 @@
       "imprint": null,
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/0ttee9na8a.jpg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "currentPrice": 45000,
       "originalPrice": 45000,
       "releaseDate": "2026-11-30",
@@ -80608,7 +80608,7 @@
       "publisherShortName": "Elex Media",
       "coverImage": "",
       "status": "RELEASED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "currentPrice": 17500,
       "originalPrice": 35000,
       "releaseDate": "2022-02-02",
@@ -89751,7 +89751,7 @@
       "imprint": null,
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/cgv65h32k1.jpeg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "currentPrice": 50000,
       "originalPrice": 50000,
       "releaseDate": "2026-11-30",
@@ -89785,7 +89785,7 @@
       "imprint": null,
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/s--d2a2tcn.jpg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "currentPrice": 75000,
       "originalPrice": 75000,
       "releaseDate": "2026-11-30",
@@ -89819,7 +89819,7 @@
       "imprint": null,
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/n0a71-4e98.jpg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "currentPrice": 45000,
       "originalPrice": 45000,
       "releaseDate": "2026-11-30",
@@ -89853,7 +89853,7 @@
       "imprint": null,
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/4854cn9e44.jpg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "currentPrice": 45000,
       "originalPrice": 45000,
       "releaseDate": "2026-11-30",
@@ -89887,7 +89887,7 @@
       "imprint": null,
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/at5t8vaasa.jpeg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "currentPrice": 69500,
       "originalPrice": 69500,
       "releaseDate": "2026-12-02",
@@ -89955,7 +89955,7 @@
       "imprint": null,
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/9cw-1-cwhv.jpeg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "currentPrice": 69500,
       "originalPrice": 69500,
       "releaseDate": "2026-12-02",
@@ -89973,6 +89973,74 @@
       ],
       "classificationStatus": "ACCEPTED",
       "gramediaUrl": "https://www.gramedia.com/products/witch-watch-11"
+    },
+    {
+      "id": "pub_the_one_within_the_villainess_vol_2",
+      "slug": "the-one-within-the-villainess-vol-2",
+      "title": "The One Within the Villainess Vol. 2",
+      "originalTitle": "The One Within the Villainess",
+      "isbn13": "9786347811752",
+      "volume": 2,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "publisherShortName": "PGI",
+      "imprint": null,
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/20zveh7vl-.jpeg",
+      "status": "PUBLISHED",
+      "availability": "AVAILABLE",
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "releaseDate": "2026-12-02",
+      "isWednesdayRelease": true,
+      "seriesId": "ser_the-one-within-the-villainess",
+      "seriesName": "The One Within The Villainess",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null,
+      "authors": [
+        "Makiburo "
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "classificationStatus": "ACCEPTED",
+      "gramediaUrl": "https://www.gramedia.com/products/the-one-within-the-villainess-vol-2"
+    },
+    {
+      "id": "pub_insomniacs_after_school_vol_2",
+      "slug": "insomniacs-after-school-vol-2",
+      "title": "Insomniacs After School Vol. 2",
+      "originalTitle": "Insomniacs After School",
+      "isbn13": "9786347811721",
+      "volume": 2,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "publisherShortName": "PGI",
+      "imprint": null,
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/mfmsxt-34i.jpeg",
+      "status": "PUBLISHED",
+      "availability": "AVAILABLE",
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "releaseDate": "2026-12-02",
+      "isWednesdayRelease": true,
+      "seriesId": "ser_insomniacs-after-school",
+      "seriesName": "Insomniacs After School",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null,
+      "authors": [
+        "Makoto Ojiro"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "classificationStatus": "ACCEPTED",
+      "gramediaUrl": "https://www.gramedia.com/products/insomniacs-after-school-vol-2"
     },
     {
       "id": "pub_akasha_mountain_ghost_stories",
@@ -94152,6 +94220,40 @@
       ],
       "classificationStatus": "ACCEPTED",
       "gramediaUrl": "https://www.gramedia.com/products/barakamon-days"
+    },
+    {
+      "id": "pub_blue_lock_before_the_battle_chigiri_reo_rin",
+      "slug": "blue-lock-before-the-battle-chigiri-reo-rin",
+      "title": "Blue Lock Before the Battle: Chigiri, Reo, Rin",
+      "originalTitle": "Blue Lock Before the Battle: Chigiri, Reo, Rin",
+      "isbn13": "9786347811769",
+      "volume": null,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "publisherShortName": "PGI",
+      "imprint": null,
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/c9haieuxr-.jpeg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "currentPrice": 98000,
+      "originalPrice": 98000,
+      "releaseDate": "2026-12-02",
+      "isWednesdayRelease": true,
+      "seriesId": "ser_blue-lock-before-the-battle-chigiri-reo-rin",
+      "seriesName": "Blue Lock Before the Battle: Chigiri, Reo, Rin",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null,
+      "authors": [
+        "Muneyuki Kaneshiro"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "classificationStatus": "ACCEPTED",
+      "gramediaUrl": "https://www.gramedia.com/products/blue-lock-before-the-battle-chigiri-reo-rin"
     }
   ],
   "series": [
@@ -95400,6 +95502,23 @@
       ],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/c-vad9-nzl.jpg",
       "description": "Rilisan resmi Manga terbitan Elex Media Komputindo.\n\n📌 **Pilihan Edisi & Set Resmi:**\n• Edisi Standar: Rp 33.750\n• Edisi Khusus: Rp 40.500"
+    },
+    {
+      "id": "ser_blue-lock-before-the-battle-chigiri-reo-rin",
+      "slug": "blue-lock-before-the-battle-chigiri-reo-rin",
+      "name": "Blue Lock Before the Battle: Chigiri, Reo, Rin",
+      "originalTitle": "Blue Lock Before the Battle: Chigiri, Reo, Rin",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "author": "Muneyuki Kaneshiro",
+      "type": "MANGA",
+      "status": "ONGOING",
+      "totalVolumes": 1,
+      "latestVolume": 1,
+      "availableVolumes": [],
+      "missingVolumes": [],
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/c9haieuxr-.jpeg",
+      "description": "Apa yang dilakukan para striker terkuat sebelum masuk ke “Blue Lock”?\n\nChapter 1 Hyoma Chigiri: Kucing Hitam\n\nChapter 2 Reo Mikage: Harta Karun\n\nChapter 3 Rin Itoshi: BROTHER\n\nSeri novel spin-off resmi “Blue Lock”! Tokoh utama pada edisi kedua ini adalah Chigiri, Reo, dan Rin! Melalui seri eksklusif novel ini, sisi lain dari para karakter yang belum pernah diketahui akan terungkap! Novel ini juga dilengkapi dengan ilustrasi orisinal yang hanya ada di sini!!\n\n***\n\nPernahkah Anda terpikir betapa menariknya dunia yang terbuka lebar melalui lembaran buku? Membaca bukan sekadar kegiatan rutin, melainkan sebuah petualangan tanpa batas ke dalam imajinasi dan pengetahuan. Aktivitas ini mampu mengasah pikiran, membuka wawasan, serta memperkaya kosakata. Membaca adalah pintu menuju dunia luas di luar diri kita.\n\nUntuk membangun kebiasaan membaca, tetapkan waktu khusus setiap hari. Anda bisa memulainya dengan membaca sebelum tidur atau menyempatkan waktu di pagi hari. Konsistensi adalah kunci utama.\n\nPilihlah buku yang sesuai dengan minat dan tingkat literasi Anda. Mulailah dari bacaan yang terasa nyaman dan menyenangkan agar kebiasaan ini dapat bertahan lama.\n\nDi antara jenis buku lainnya, komik memang disukai oleh semua kalangan mulai dari anak kecil hingga orang dewasa. Alasan komik lebih disukai oleh banyak orang karena disajikan dengan penuh dengan gambar dan cerita yang mengasyikan sehingga mampu menghilangkan rasa bosan di kala waktu senggang.\n\nKomik seringkali dijadikan sebagai koleksi dan diburu oleh penggemarnya karena serinya yang cukup terkenal dan kepopulerannya terus berlanjut sampai saat ini. Dalam memilih jenis komik, ada baiknya perhatikan terlebih dahulu ringkasan cerita komik di sampul bagian belakang sehingga sesuai dengan preferensi pribadi pembaca."
     },
     {
       "id": "ser_blue-lock-before-the-battle-isagi-nagi-bachira",
@@ -99330,10 +99449,11 @@
       "author": "Makoto Ojiro",
       "type": "MANGA",
       "status": "ONGOING",
-      "totalVolumes": 1,
-      "latestVolume": 1,
+      "totalVolumes": 2,
+      "latestVolume": 2,
       "availableVolumes": [
-        1
+        1,
+        2
       ],
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/v65oev0vzc.jpeg",
@@ -105965,10 +106085,11 @@
       "author": "Makiburo ",
       "type": "MANGA",
       "status": "ONGOING",
-      "totalVolumes": 1,
-      "latestVolume": 1,
+      "totalVolumes": 2,
+      "latestVolume": 2,
       "availableVolumes": [
-        1
+        1,
+        2
       ],
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/tx0eeen1vs.jpeg",
