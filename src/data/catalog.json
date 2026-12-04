@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-04T07:42:34.000Z",
+  "lastUpdated": "2026-12-04T20:32:33.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -55976,7 +55976,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "originalPrice": 45000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -278152,6 +278152,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_naruto_konoha_s_story_the_steam_ninja_scrolls_02_1796416016",
+      "bookId": "pub_naruto_konoha_s_story_the_steam_ninja_scrolls_02",
+      "price": 29250,
+      "currentPrice": 29250,
+      "originalPrice": 45000,
+      "previousPrice": 29250,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-04",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_horimiya_a_piece_of_memories_special_edition_init",
       "bookId": "pub_horimiya_a_piece_of_memories_special_edition",
       "price": 88200,
@@ -469778,6 +469789,26 @@
   ],
   "syncRuns": [
     {
+      "id": "sync_1796416353",
+      "startedAt": "2026-12-04T20:22:33.000Z",
+      "finishedAt": "2026-12-04T20:32:33.000Z",
+      "sources": [
+        "Elex Media",
+        "m&c!",
+        "PGI"
+      ],
+      "pagesFetched": 24,
+      "productsFetched": 1520,
+      "productsAccepted": 1320,
+      "productsRejected": 628,
+      "productsUpdated": 842,
+      "productsInserted": 2,
+      "duplicatesResolved": 0,
+      "errors": [],
+      "durationMs": 600184,
+      "success": true
+    },
+    {
       "id": "sync_1796370154",
       "startedAt": "2026-12-04T07:33:10.000Z",
       "finishedAt": "2026-12-04T07:42:34.000Z",
@@ -470155,26 +470186,6 @@
       "duplicatesResolved": 0,
       "errors": [],
       "durationMs": 548108,
-      "success": true
-    },
-    {
-      "id": "sync_1795414093",
-      "startedAt": "2026-11-23T05:58:26.000Z",
-      "finishedAt": "2026-11-23T06:08:13.000Z",
-      "sources": [
-        "Elex Media",
-        "m&c!",
-        "PGI"
-      ],
-      "pagesFetched": 24,
-      "productsFetched": 1519,
-      "productsAccepted": 1319,
-      "productsRejected": 621,
-      "productsUpdated": 847,
-      "productsInserted": 2,
-      "duplicatesResolved": 0,
-      "errors": [],
-      "durationMs": 586567,
       "success": true
     }
   ]
