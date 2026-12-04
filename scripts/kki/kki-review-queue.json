@@ -210,6 +210,20 @@
   "reason": "score-below-auto"
  },
  {
+  "nuvelliteSeriesId": "ser_barakamon-days",
+  "nuvelliteTitle": "Barakamon Days",
+  "nuvelliteType": "MANGA",
+  "nuvelliteAuthor": "Satsuki Yoshino",
+  "kkiTitle": "Barakamon",
+  "kkiMedium": "MANGA",
+  "kkiAuthor": "Satsuki Yoshino",
+  "kkiPublisher": "Elex",
+  "score": 87.5,
+  "authorScore": 100.0,
+  "crossMedium": false,
+  "reason": "score-below-auto"
+ },
+ {
   "nuvelliteSeriesId": "ser_naruto-bind-up",
   "nuvelliteTitle": "Naruto Bind Up",
   "nuvelliteType": "MANGA",
@@ -751,6 +765,20 @@
   "kkiAuthor": "Tite Kubo",
   "kkiPublisher": "M&C!",
   "score": 78.1,
+  "authorScore": 100.0,
+  "crossMedium": false,
+  "reason": "score-below-auto"
+ },
+ {
+  "nuvelliteSeriesId": "ser_doraemon-nobitas-earth-symphony",
+  "nuvelliteTitle": "Doraemon: Nobita's Earth Symphony Movie",
+  "nuvelliteType": "MANGA",
+  "nuvelliteAuthor": "Fujiko F. Fujio",
+  "kkiTitle": "Movie Doraemon Nobita's Sky Utopia",
+  "kkiMedium": "MANGA",
+  "kkiAuthor": "Fujiko F. Fujio",
+  "kkiPublisher": "Elex",
+  "score": 77.7,
   "authorScore": 100.0,
   "crossMedium": false,
   "reason": "score-below-auto"

@@ -3190,13 +3190,13 @@
   "mangaupdatesUrl": "https://www.mangaupdates.com/series/muuxqj6/akane-kun-no-kokoro",
   "pranala": "https://www.mncgramedia.id/books/3576/akanes-heart",
   "notes": null,
-  "pranalaCover": "https://media.mncgramedia.id/images/books/3576/f_AKANES_HEART_1678952643.jpg",
-  "pranalaCoverSource": "https://www.mncgramedia.id/books/3576/akanes-heart",
-  "pranalaStatus": "ok",
   "mu": {
    "status": "blocked",
    "fetchedAt": "2026-12-01"
-  }
+  },
+  "pranalaCover": "https://media.mncgramedia.id/images/books/3576/f_AKANES_HEART_1678952643.jpg",
+  "pranalaCoverSource": "https://www.mncgramedia.id/books/3576/akanes-heart",
+  "pranalaStatus": "ok"
  },
  {
   "id": "kki_akihabaradeep",
@@ -4319,7 +4319,11 @@
   "publisherJp": "Kodansha",
   "mangaupdatesUrl": "https://www.mangaupdates.com/series/7jw0lus/angel-magic",
   "pranala": null,
-  "notes": null
+  "notes": null,
+  "mu": {
+   "status": "blocked",
+   "fetchedAt": "2026-12-04"
+  }
  },
  {
   "id": "kki_animal-kingdom",
@@ -4341,7 +4345,11 @@
   "publisherJp": "Kodansha",
   "mangaupdatesUrl": "https://www.mangaupdates.com/series/gf37iw2/doubutsu-no-kuni",
   "pranala": null,
-  "notes": null
+  "notes": null,
+  "mu": {
+   "status": "blocked",
+   "fetchedAt": "2026-12-04"
+  }
  },
  {
   "id": "kki_animal-official",
@@ -4363,7 +4371,11 @@
   "publisherJp": "Kodansha",
   "mangaupdatesUrl": "https://www.mangaupdates.com/series/22m2mfb/1-nen-5-kumi-ikimono-gakari",
   "pranala": null,
-  "notes": null
+  "notes": null,
+  "mu": {
+   "status": "blocked",
+   "fetchedAt": "2026-12-04"
+  }
  },
  {
   "id": "kki_anohana-the-flower-we-saw-that-day",
@@ -4385,7 +4397,11 @@
   "publisherJp": "Shueisha",
   "mangaupdatesUrl": "https://www.mangaupdates.com/series/deld4xy/ano-hi-mita-hana-no-namae-o-boku-tachi-wa-mada-shiranai",
   "pranala": null,
-  "notes": null
+  "notes": null,
+  "mu": {
+   "status": "blocked",
+   "fetchedAt": "2026-12-04"
+  }
  },
  {
   "id": "kki_another-manga",
@@ -34617,7 +34633,7 @@
   "volumesId": "3",
   "statusId": "Stopped",
   "publisherId": "Elex",
-  "yearFirstVol": "2012",
+  "yearFirstVol": "2010",
   "priceMin": null,
   "priceMax": null,
   "paperType": "Koran",
@@ -34639,7 +34655,7 @@
   "volumesId": "3",
   "statusId": "Stopped",
   "publisherId": "Elex",
-  "yearFirstVol": "2010",
+  "yearFirstVol": "2012",
   "priceMin": null,
   "priceMax": null,
   "paperType": "Koran",
@@ -42823,8 +42839,8 @@
   "pranalaCoverSource": "https://www.mncgramedia.id/books/3591/please-hug-me-eve"
  },
  {
-  "id": "kki_please-love-me-2",
-  "slug": "please-love-me-2",
+  "id": "kki_please-love-me",
+  "slug": "please-love-me",
   "title": "Please Love Me",
   "author": "Yukie Sasaki, Yuu",
   "illustrator": null,
@@ -42847,8 +42863,8 @@
   "pranalaCoverSource": "https://www.mncgramedia.id/books/3757/please-love-me-01"
  },
  {
-  "id": "kki_please-love-me",
-  "slug": "please-love-me",
+  "id": "kki_please-love-me-2",
+  "slug": "please-love-me-2",
   "title": "Please Love Me!",
   "author": "Aya Nakahara",
   "illustrator": null,
