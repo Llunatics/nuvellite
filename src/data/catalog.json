@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-05T20:03:57.000Z",
+  "lastUpdated": "2026-12-06T06:09:33.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -105200,7 +105200,7 @@
       "publisherShortName": "Elex Media",
       "coverImage": "https://cdn.gramedia.com/uploads/items/9786230029172_LN_Conan_Crossroad_in_the_Ancient_Capital_copy.jpg",
       "status": "PUBLISHED",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "releaseDate": "2022-01-12",
       "isWednesdayRelease": true,
       "currentPrice": 35000,
@@ -432442,6 +432442,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_light_novel_detektif_conan_crossroad_in_the_ancient_capital_1796537373",
+      "bookId": "pub_light_novel_detektif_conan_crossroad_in_the_ancient_capital",
+      "price": 35000,
+      "currentPrice": 35000,
+      "originalPrice": 70000,
+      "previousPrice": 35000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-06",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_haikyu_fly_high_volleyball_08_init",
       "bookId": "pub_haikyu_fly_high_volleyball_08",
       "price": 32000,
@@ -469987,6 +469998,26 @@
   ],
   "syncRuns": [
     {
+      "id": "sync_1796537373",
+      "startedAt": "2026-12-06T06:00:09.000Z",
+      "finishedAt": "2026-12-06T06:09:33.000Z",
+      "sources": [
+        "Elex Media",
+        "m&c!",
+        "PGI"
+      ],
+      "pagesFetched": 24,
+      "productsFetched": 1520,
+      "productsAccepted": 1320,
+      "productsRejected": 628,
+      "productsUpdated": 842,
+      "productsInserted": 2,
+      "duplicatesResolved": 0,
+      "errors": [],
+      "durationMs": 564422,
+      "success": true
+    },
+    {
       "id": "sync_1796501037",
       "startedAt": "2026-12-05T19:55:35.000Z",
       "finishedAt": "2026-12-05T20:03:57.000Z",
@@ -470364,26 +470395,6 @@
       "duplicatesResolved": 0,
       "errors": [],
       "durationMs": 595651,
-      "success": true
-    },
-    {
-      "id": "sync_1795572451",
-      "startedAt": "2026-11-25T01:57:01.000Z",
-      "finishedAt": "2026-11-25T02:07:31.000Z",
-      "sources": [
-        "Elex Media",
-        "m&c!",
-        "PGI"
-      ],
-      "pagesFetched": 24,
-      "productsFetched": 1520,
-      "productsAccepted": 1320,
-      "productsRejected": 621,
-      "productsUpdated": 848,
-      "productsInserted": 2,
-      "duplicatesResolved": 0,
-      "errors": [],
-      "durationMs": 629852,
       "success": true
     }
   ]

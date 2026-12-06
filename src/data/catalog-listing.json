@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-05T20:03:57.000Z",
+  "lastUpdated": "2026-12-06T06:09:33.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -90461,7 +90461,7 @@
       "publisherShortName": "Elex Media",
       "coverImage": "https://cdn.gramedia.com/uploads/items/9786230029172_LN_Conan_Crossroad_in_the_Ancient_Capital_copy.jpg",
       "status": "PUBLISHED",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "currentPrice": 35000,
       "originalPrice": 70000,
       "releaseDate": "2022-01-12",
