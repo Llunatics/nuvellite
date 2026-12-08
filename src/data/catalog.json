@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-07T06:38:55.000Z",
+  "lastUpdated": "2026-12-08T01:32:03.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -104625,6 +104625,158 @@
       "bindUpLabel": null
     },
     {
+      "id": "pub_bandits_of_batavia_vol_2",
+      "slug": "bandits-of-batavia-vol-2",
+      "title": "Bandits of Batavia Vol. 2",
+      "originalTitle": "Bandits of Batavia",
+      "seriesId": "ser_bandits-of-batavia",
+      "seriesName": "Bandits of Batavia",
+      "volume": 2,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_elex",
+      "publisherName": "Elex Media Komputindo",
+      "publisherShortName": "Elex Media",
+      "imprint": null,
+      "categorySlugs": "buku/komik/sejarah-2",
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/7vd39f2i5a.jpg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "releaseDate": "2026-12-07",
+      "isWednesdayRelease": false,
+      "currentPrice": 72000,
+      "originalPrice": 72000,
+      "authors": [
+        "Bryan Valenza "
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "isbn13": "9786230080982",
+      "synopsis": "Dalam sebuah penyerbuan ke markas geng Harimau Sumatra, Blackbull menemukan persediaan petasan yang telah direkayasa dengan daya ledak mengerikan. Saat ia menelusuri asal-usulnya, ia bertemu kembali dengan tiga sahabat masa kecilnya: Ayesha, Gomar, dan Yoris. Namun, tepat ketika mereka mulai menyusun kepingan kebenaran, kekacauan meledak, dan darah orang tak bersalah pun tumpah.\n\nSelling Point:\n\n- Salah satu illustrator terbaik di Indonesia yang mengerjakan banyak project dari marvel\n\n- Memperkenalkan budaya silat betawi dengan cerita yang unik\n\n- Mengangkat cerita rakyat Si Pitung\n\n- Desain karakter yang menarik, terutama bagian topeng\n\n- Potensi pengembangan ip yang cukup pesat",
+      "gramediaUrl": "https://www.gramedia.com/products/bandits-of-batavia-vol-2",
+      "classificationStatus": "ACCEPTED",
+      "classificationConfidence": 0.95,
+      "classificationReason": "Verified Manga from Elex Media",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null
+    },
+    {
+      "id": "pub_kill_blue_5",
+      "slug": "kill-blue-5",
+      "title": "Kill Blue 5",
+      "originalTitle": "Kill Blue",
+      "seriesId": "ser_kill-blue",
+      "seriesName": "Kill Blue",
+      "volume": 5,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "publisherShortName": "PGI",
+      "imprint": null,
+      "categorySlugs": "buku/komik/manga/petualangan",
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/z-0z253lxe.jpg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "releaseDate": "2026-12-07",
+      "isWednesdayRelease": false,
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "authors": [
+        "Tadatoshi Fujimaki"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "isbn13": "9786347811851",
+      "synopsis": "Selama latihan khusus untuk pertandingan berselancar melawan Otohime (Galhime) sang unicorn, Noren mulai berpikir jangan-jangan perasaannya terhadap Juzo adalah perasaan romantis. Setelah sibuk latihan dan drama percintaan, hari pertandingan pun datang. Apakah Juzo dan Noren bisa menang?\n\nKeunggulan Buku:\n\nMengangkat tema aksi dengan sentuhan komedi tentang seorang pembunuh bayaran yang harus menjalani kehidupan sebagai siswa sekolah\n\nKarakter-karakter unik dengan dinamika yang menarik, terutama perubahan sang tokoh utama dalam menjalani kehidupan barunya\n\nPeringkat ke-10 untuk kategori Web-Manga dalam Next Manga Awards pada tahun 2024\n\nMemiliki serialisasi anime yang sedang tayang di Netflix sejak 11 April 2026",
+      "gramediaUrl": "https://www.gramedia.com/products/kill-blue-5",
+      "classificationStatus": "ACCEPTED",
+      "classificationConfidence": 0.95,
+      "classificationReason": "Verified Manga from PGI",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null
+    },
+    {
+      "id": "pub_blue_lock_35",
+      "slug": "blue-lock-35",
+      "title": "Blue Lock 35",
+      "originalTitle": "Blue Lock",
+      "seriesId": "ser_blue-lock",
+      "seriesName": "Blue Lock",
+      "volume": 35,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "publisherShortName": "PGI",
+      "imprint": null,
+      "categorySlugs": "buku/komik/manga/olahraga-1",
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/8l-kl9e9uk.jpg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "releaseDate": "2026-12-07",
+      "isWednesdayRelease": false,
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "authors": [
+        "Muneyuki Kaneshiro"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "isbn13": "9786347811776",
+      "synopsis": "Pembukaan Piala Dunia U-20 semakin dekat!\n\nBL Jepang menantang dunia!!\n\nPiala Dunia U-20 sudah di depan mata.\n\nPara kesatria egois harus memulai kembali perjuangan demi menjadi juara dengan menjalani tantangan yang bervariasi demi mengatasi kelemahan masing-masing! Di sisi lain, di hadapan Nagi yang tak berdaya meski geloranya belum padam, muncul seorang pria yang menawarinya jalan menuju masa depan...\n\nDengan berbagai antisipasi berkecamuk, Piala Dunia U-20 dimulai!!\n\nTak ada yang lain selaun kemenangan!\n\nBiarkan ego sepak bola Jepang bergaung!!\n\nKeunggulan Buku:\n\nMengangkat tema sepak bola yang digandrungi banyak orang.\n\nMemakai referensi karakter, klub sepak bola, dan teknik yang berasal dari dunia nyata.\n\nArtstyle-nya bagus dan memanjakan mata.\n\nJudul best seller Jepang yang sudah diterbitkan di berbagai negara.\n\nMemiliki serialisasi anime season 1 yang dirilis pada tahun 2022, season 2 pada tahun 2024, dan season 3 yang sedang dalam proses produksi.\n\nMemiliki film layar lebar Live-Action yang akan segera tayang di tahun 2026.",
+      "gramediaUrl": "https://www.gramedia.com/products/blue-lock-35",
+      "classificationStatus": "ACCEPTED",
+      "classificationConfidence": 0.95,
+      "classificationReason": "Verified Manga from PGI",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null
+    },
+    {
+      "id": "pub_divine_incursions_vol_2",
+      "slug": "divine-incursions-vol-2",
+      "title": "Divine Incursions Vol. 2",
+      "originalTitle": "Divine Incursions",
+      "seriesId": "ser_divine-incursions",
+      "seriesName": "Divine Incursions",
+      "volume": 2,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "publisherShortName": "PGI",
+      "imprint": null,
+      "categorySlugs": "buku/komik/horor-supernatural",
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/0v-inov-81.jpg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "releaseDate": "2026-12-07",
+      "isWednesdayRelease": false,
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "authors": [
+        "Oumi Kifuru, Kouya Ashitaka"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "isbn13": "9786347811783",
+      "synopsis": "Raksasa yang berada di bendungan...\n\ndewa pembalasan karma...\n\nfenomena supranatural yang tak masuk akal kian memuncak!\n\nKatagishi dari Divisi Investigasi Khusus Divine Incursions menyelidiki bendungan bersama Rokuhara, kakak ipar sekaligus atasan yang tidak dia sukai.\n\napa hubungan raksasa hitam yang berdiam diri di bendungan dengan monster yang menghasut manusia dengan menirukan suara?\n\nKeunggulan Buku:\n\nDiangkat dari novel pemenang Grand Prize Kakuyomu 7th Web Novel Contest kategori Horror\n\nPremis supernatural dan misteri yang unik,  menghadirkan konsep fenomena misterius yang melibatkan kekuatan dewa\n\nInformasi mengenai dunia, fenomena supernatural, dan konflik utama diberikan secara bertahap, membuat pembaca terdorong untuk terus mencari tahu.\n\nTamat dalam 3 jilid sehingga cocok bagi penggemar dark fantasy yang ingin mengoleksi komik ringkas",
+      "gramediaUrl": "https://www.gramedia.com/products/divine-incursions-vol-2",
+      "classificationStatus": "ACCEPTED",
+      "classificationConfidence": 0.95,
+      "classificationReason": "Verified Manga from PGI",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null
+    },
+    {
       "id": "pub_akasha_mountain_ghost_stories",
       "slug": "akasha-mountain-ghost-stories",
       "title": "Akasha : Mountain Ghost Stories",
@@ -110522,12 +110674,16 @@
       "author": "Bryan Valenza ",
       "type": "MANGA",
       "status": "ONGOING",
-      "totalVolumes": 1,
-      "latestVolume": 1,
-      "availableVolumes": [],
-      "missingVolumes": [],
-      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/f0cbav-ab3.jpg",
-      "description": "Sepuluh tahun yang lalu, para geng bandit membakar habis kampung Rawa Belong. Seorang anak laki-laki bernama Pitung menjadi satu-satunya yang selamat tanpa luka. Didorong oleh dendam atas kematian orangtua dan saudara angkatnya, Ji`ih, ia memahami cara mereka berpikir, bergerak, dan bertahan. Semua itu ia lakukan untuk satu tujuan: memusnahkan seluruh bandit di Batavia.\n\nHingga akhirnya, ia menjelma menjadi bandit bertopeng yang dikenal sebagai Blackbull, sebuah bayangan yang memburu kegelapan dengan kegelapan itu sendiri.\n\n***\n\nPernahkah Anda terpikir betapa menariknya dunia yang terbuka lebar melalui lembaran buku? Membaca bukan sekadar kegiatan rutin, melainkan sebuah petualangan tanpa batas ke dalam imajinasi dan pengetahuan. Aktivitas ini mampu mengasah pikiran, membuka wawasan, serta memperkaya kosakata. Membaca adalah pintu menuju dunia luas di luar diri kita.\n\nUntuk membangun kebiasaan membaca, tetapkan waktu khusus setiap hari. Anda bisa memulainya dengan membaca sebelum tidur atau menyempatkan waktu di pagi hari. Konsistensi adalah kunci utama.\n\nPilihlah buku yang sesuai dengan minat dan tingkat literasi Anda. Mulailah dari bacaan yang terasa nyaman dan menyenangkan agar kebiasaan ini dapat bertahan lama.\n\nCiptakan suasana membaca yang kondusif. Tempat yang tenang, pencahayaan yang cukup, kursi yang nyaman, serta alunan musik lembut dapat meningkatkan kenyamanan saat membaca.\n\nBergabunglah dengan kelompok membaca atau forum literasi. Dengan berdiskusi, Anda dapat memperdalam pemahaman sekaligus mendapatkan rekomendasi buku dari sesama pembaca.\n\nBiasakan membuat catatan atau jurnal membaca. Tuliskan pemikiran, kesan, serta pelajaran yang Anda peroleh dari setiap buku.\n\nLibatkan keluarga dalam kegiatan membaca. Membacakan cerita kepada anak-anak atau membaca bersama dapat mempererat hubungan keluarga melalui aktivitas yang positif.\n\nJangan ragu untuk menjelajahi berbagai genre baru. Terkadang, pengalaman terbaik justru datang dari buku yang tidak pernah Anda bayangkan sebelumnya."
+      "totalVolumes": 2,
+      "latestVolume": 2,
+      "availableVolumes": [
+        2
+      ],
+      "missingVolumes": [
+        1
+      ],
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/7vd39f2i5a.jpg",
+      "description": "Dalam sebuah penyerbuan ke markas geng Harimau Sumatra, Blackbull menemukan persediaan petasan yang telah direkayasa dengan daya ledak mengerikan. Saat ia menelusuri asal-usulnya, ia bertemu kembali dengan tiga sahabat masa kecilnya: Ayesha, Gomar, dan Yoris. Namun, tepat ketika mereka mulai menyusun kepingan kebenaran, kekacauan meledak, dan darah orang tak bersalah pun tumpah.\n\nSelling Point:\n\n- Salah satu illustrator terbaik di Indonesia yang mengerjakan banyak project dari marvel\n\n- Memperkenalkan budaya silat betawi dengan cerita yang unik\n\n- Mengangkat cerita rakyat Si Pitung\n\n- Desain karakter yang menarik, terutama bagian topeng\n\n- Potensi pengembangan ip yang cukup pesat"
     },
     {
       "id": "ser_barakamon-days",
@@ -110866,8 +111022,8 @@
       "author": "Muneyuki Kaneshiro",
       "type": "MANGA",
       "status": "ONGOING",
-      "totalVolumes": 34,
-      "latestVolume": 34,
+      "totalVolumes": 35,
+      "latestVolume": 35,
       "availableVolumes": [
         1,
         2,
@@ -110902,7 +111058,8 @@
         31,
         32,
         33,
-        34
+        34,
+        35
       ],
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/x47u7-8v05.jpeg",
@@ -112606,10 +112763,11 @@
       "author": "Oumi Kifuru, Kouya Ashitaka",
       "type": "MANGA",
       "status": "ONGOING",
-      "totalVolumes": 1,
-      "latestVolume": 1,
+      "totalVolumes": 2,
+      "latestVolume": 2,
       "availableVolumes": [
-        1
+        1,
+        2
       ],
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/n1ii-5evn8.jpeg",
@@ -115628,13 +115786,14 @@
       "author": "Tadatoshi Fujimaki",
       "type": "MANGA",
       "status": "ONGOING",
-      "totalVolumes": 4,
-      "latestVolume": 4,
+      "totalVolumes": 5,
+      "latestVolume": 5,
       "availableVolumes": [
         1,
         2,
         3,
-        4
+        4,
+        5
       ],
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/x8963elvb9.jpeg",
@@ -469994,9 +470153,69 @@
       "availability": "AVAILABLE",
       "observedAt": "2026-12-02",
       "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_bandits_of_batavia_vol_2_init",
+      "bookId": "pub_bandits_of_batavia_vol_2",
+      "price": 72000,
+      "currentPrice": 72000,
+      "originalPrice": 72000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-07",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_kill_blue_5_init",
+      "bookId": "pub_kill_blue_5",
+      "price": 69500,
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-07",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_blue_lock_35_init",
+      "bookId": "pub_blue_lock_35",
+      "price": 69500,
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-07",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_divine_incursions_vol_2_init",
+      "bookId": "pub_divine_incursions_vol_2",
+      "price": 69500,
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-07",
+      "source": "gramedia_api"
     }
   ],
   "syncRuns": [
+    {
+      "id": "sync_1796693523",
+      "startedAt": "2026-12-08T01:22:40.000Z",
+      "finishedAt": "2026-12-08T01:32:03.000Z",
+      "sources": [
+        "Elex Media",
+        "m&c!",
+        "PGI"
+      ],
+      "pagesFetched": 24,
+      "productsFetched": 1520,
+      "productsAccepted": 1320,
+      "productsRejected": 627,
+      "productsUpdated": 839,
+      "productsInserted": 6,
+      "duplicatesResolved": 0,
+      "errors": [],
+      "durationMs": 563217,
+      "success": true
+    },
     {
       "id": "sync_1796625535",
       "startedAt": "2026-12-07T06:30:31.000Z",
@@ -470375,26 +470594,6 @@
       "duplicatesResolved": 0,
       "errors": [],
       "durationMs": 491521,
-      "success": true
-    },
-    {
-      "id": "sync_1795711108",
-      "startedAt": "2026-11-26T16:29:06.000Z",
-      "finishedAt": "2026-11-26T16:38:28.000Z",
-      "sources": [
-        "Elex Media",
-        "m&c!",
-        "PGI"
-      ],
-      "pagesFetched": 24,
-      "productsFetched": 1520,
-      "productsAccepted": 1320,
-      "productsRejected": 624,
-      "productsUpdated": 843,
-      "productsInserted": 4,
-      "duplicatesResolved": 0,
-      "errors": [],
-      "durationMs": 562615,
       "success": true
     }
   ]

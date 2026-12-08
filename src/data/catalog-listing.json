@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-07T06:38:55.000Z",
+  "lastUpdated": "2026-12-08T01:32:03.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -90043,6 +90043,142 @@
       "gramediaUrl": "https://www.gramedia.com/products/insomniacs-after-school-vol-2"
     },
     {
+      "id": "pub_bandits_of_batavia_vol_2",
+      "slug": "bandits-of-batavia-vol-2",
+      "title": "Bandits of Batavia Vol. 2",
+      "originalTitle": "Bandits of Batavia",
+      "isbn13": "9786230080982",
+      "volume": 2,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_elex",
+      "publisherName": "Elex Media Komputindo",
+      "publisherShortName": "Elex Media",
+      "imprint": null,
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/7vd39f2i5a.jpg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "currentPrice": 72000,
+      "originalPrice": 72000,
+      "releaseDate": "2026-12-07",
+      "isWednesdayRelease": false,
+      "seriesId": "ser_bandits-of-batavia",
+      "seriesName": "Bandits of Batavia",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null,
+      "authors": [
+        "Bryan Valenza "
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "classificationStatus": "ACCEPTED",
+      "gramediaUrl": "https://www.gramedia.com/products/bandits-of-batavia-vol-2"
+    },
+    {
+      "id": "pub_kill_blue_5",
+      "slug": "kill-blue-5",
+      "title": "Kill Blue 5",
+      "originalTitle": "Kill Blue",
+      "isbn13": "9786347811851",
+      "volume": 5,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "publisherShortName": "PGI",
+      "imprint": null,
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/z-0z253lxe.jpg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "releaseDate": "2026-12-07",
+      "isWednesdayRelease": false,
+      "seriesId": "ser_kill-blue",
+      "seriesName": "Kill Blue",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null,
+      "authors": [
+        "Tadatoshi Fujimaki"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "classificationStatus": "ACCEPTED",
+      "gramediaUrl": "https://www.gramedia.com/products/kill-blue-5"
+    },
+    {
+      "id": "pub_blue_lock_35",
+      "slug": "blue-lock-35",
+      "title": "Blue Lock 35",
+      "originalTitle": "Blue Lock",
+      "isbn13": "9786347811776",
+      "volume": 35,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "publisherShortName": "PGI",
+      "imprint": null,
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/8l-kl9e9uk.jpg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "releaseDate": "2026-12-07",
+      "isWednesdayRelease": false,
+      "seriesId": "ser_blue-lock",
+      "seriesName": "Blue Lock",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null,
+      "authors": [
+        "Muneyuki Kaneshiro"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "classificationStatus": "ACCEPTED",
+      "gramediaUrl": "https://www.gramedia.com/products/blue-lock-35"
+    },
+    {
+      "id": "pub_divine_incursions_vol_2",
+      "slug": "divine-incursions-vol-2",
+      "title": "Divine Incursions Vol. 2",
+      "originalTitle": "Divine Incursions",
+      "isbn13": "9786347811783",
+      "volume": 2,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "publisherShortName": "PGI",
+      "imprint": null,
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/0v-inov-81.jpg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "releaseDate": "2026-12-07",
+      "isWednesdayRelease": false,
+      "seriesId": "ser_divine-incursions",
+      "seriesName": "Divine Incursions",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null,
+      "authors": [
+        "Oumi Kifuru, Kouya Ashitaka"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "classificationStatus": "ACCEPTED",
+      "gramediaUrl": "https://www.gramedia.com/products/divine-incursions-vol-2"
+    },
+    {
       "id": "pub_akasha_mountain_ghost_stories",
       "slug": "akasha-mountain-ghost-stories",
       "title": "Akasha : Mountain Ghost Stories",
@@ -95092,12 +95228,16 @@
       "author": "Bryan Valenza ",
       "type": "MANGA",
       "status": "ONGOING",
-      "totalVolumes": 1,
-      "latestVolume": 1,
-      "availableVolumes": [],
-      "missingVolumes": [],
-      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/f0cbav-ab3.jpg",
-      "description": "Sepuluh tahun yang lalu, para geng bandit membakar habis kampung Rawa Belong. Seorang anak laki-laki bernama Pitung menjadi satu-satunya yang selamat tanpa luka. Didorong oleh dendam atas kematian orangtua dan saudara angkatnya, Ji`ih, ia memahami cara mereka berpikir, bergerak, dan bertahan. Semua itu ia lakukan untuk satu tujuan: memusnahkan seluruh bandit di Batavia.\n\nHingga akhirnya, ia menjelma menjadi bandit bertopeng yang dikenal sebagai Blackbull, sebuah bayangan yang memburu kegelapan dengan kegelapan itu sendiri.\n\n***\n\nPernahkah Anda terpikir betapa menariknya dunia yang terbuka lebar melalui lembaran buku? Membaca bukan sekadar kegiatan rutin, melainkan sebuah petualangan tanpa batas ke dalam imajinasi dan pengetahuan. Aktivitas ini mampu mengasah pikiran, membuka wawasan, serta memperkaya kosakata. Membaca adalah pintu menuju dunia luas di luar diri kita.\n\nUntuk membangun kebiasaan membaca, tetapkan waktu khusus setiap hari. Anda bisa memulainya dengan membaca sebelum tidur atau menyempatkan waktu di pagi hari. Konsistensi adalah kunci utama.\n\nPilihlah buku yang sesuai dengan minat dan tingkat literasi Anda. Mulailah dari bacaan yang terasa nyaman dan menyenangkan agar kebiasaan ini dapat bertahan lama.\n\nCiptakan suasana membaca yang kondusif. Tempat yang tenang, pencahayaan yang cukup, kursi yang nyaman, serta alunan musik lembut dapat meningkatkan kenyamanan saat membaca.\n\nBergabunglah dengan kelompok membaca atau forum literasi. Dengan berdiskusi, Anda dapat memperdalam pemahaman sekaligus mendapatkan rekomendasi buku dari sesama pembaca.\n\nBiasakan membuat catatan atau jurnal membaca. Tuliskan pemikiran, kesan, serta pelajaran yang Anda peroleh dari setiap buku.\n\nLibatkan keluarga dalam kegiatan membaca. Membacakan cerita kepada anak-anak atau membaca bersama dapat mempererat hubungan keluarga melalui aktivitas yang positif.\n\nJangan ragu untuk menjelajahi berbagai genre baru. Terkadang, pengalaman terbaik justru datang dari buku yang tidak pernah Anda bayangkan sebelumnya."
+      "totalVolumes": 2,
+      "latestVolume": 2,
+      "availableVolumes": [
+        2
+      ],
+      "missingVolumes": [
+        1
+      ],
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/7vd39f2i5a.jpg",
+      "description": "Dalam sebuah penyerbuan ke markas geng Harimau Sumatra, Blackbull menemukan persediaan petasan yang telah direkayasa dengan daya ledak mengerikan. Saat ia menelusuri asal-usulnya, ia bertemu kembali dengan tiga sahabat masa kecilnya: Ayesha, Gomar, dan Yoris. Namun, tepat ketika mereka mulai menyusun kepingan kebenaran, kekacauan meledak, dan darah orang tak bersalah pun tumpah.\n\nSelling Point:\n\n- Salah satu illustrator terbaik di Indonesia yang mengerjakan banyak project dari marvel\n\n- Memperkenalkan budaya silat betawi dengan cerita yang unik\n\n- Mengangkat cerita rakyat Si Pitung\n\n- Desain karakter yang menarik, terutama bagian topeng\n\n- Potensi pengembangan ip yang cukup pesat"
     },
     {
       "id": "ser_barakamon-days",
@@ -95436,8 +95576,8 @@
       "author": "Muneyuki Kaneshiro",
       "type": "MANGA",
       "status": "ONGOING",
-      "totalVolumes": 34,
-      "latestVolume": 34,
+      "totalVolumes": 35,
+      "latestVolume": 35,
       "availableVolumes": [
         1,
         2,
@@ -95472,7 +95612,8 @@
         31,
         32,
         33,
-        34
+        34,
+        35
       ],
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/x47u7-8v05.jpeg",
@@ -97176,10 +97317,11 @@
       "author": "Oumi Kifuru, Kouya Ashitaka",
       "type": "MANGA",
       "status": "ONGOING",
-      "totalVolumes": 1,
-      "latestVolume": 1,
+      "totalVolumes": 2,
+      "latestVolume": 2,
       "availableVolumes": [
-        1
+        1,
+        2
       ],
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/n1ii-5evn8.jpeg",
@@ -100198,13 +100340,14 @@
       "author": "Tadatoshi Fujimaki",
       "type": "MANGA",
       "status": "ONGOING",
-      "totalVolumes": 4,
-      "latestVolume": 4,
+      "totalVolumes": 5,
+      "latestVolume": 5,
       "availableVolumes": [
         1,
         2,
         3,
-        4
+        4,
+        5
       ],
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/x8963elvb9.jpeg",
