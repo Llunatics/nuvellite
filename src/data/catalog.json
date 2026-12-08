@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-08T01:32:03.000Z",
+  "lastUpdated": "2026-12-08T17:53:07.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -17985,7 +17985,7 @@
       "status": "RELEASED",
       "releaseDate": "2026-05-12",
       "isWednesdayRelease": false,
-      "currentPrice": 24000,
+      "currentPrice": 27200,
       "authors": [
         "Miyoshi Hikaru"
       ],
@@ -18001,7 +18001,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "originalPrice": 32000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -102468,7 +102468,7 @@
       "genres": [
         "Manga"
       ],
-      "isbn13": "",
+      "isbn13": "9786347811820",
       "synopsis": "Yoshiki dan Hikaru tumbuh besar di desa yang sama. Hikaru, sang makhluk buangan yang bertukar tempat dengan Hikaru manusia, ditangkap Sato dari perusahaan yang mencari keberadaannya. Sementara Yoshiki dan Asako sedang menuju tempat mereka janjian dengan Kurebayashi dan Tanaka demi menyelamatkan Hikaru. Kurebayashi dan Tanaka bekerja sama dengan sebuah kenajisan untuk menutup lubang ketiga yang ada di rumah Kurebayashi. Tapi seseorang harus tinggal di tempat itu untuk menahan perlawanan yang terjadi saat proses penutupan...\n\nKeunggulan Buku:\n\nTamat di vol 10\n\nMengangkat tema horor yang sedang populer dengan plot yang mempermainkan emosi pembaca.\n\nIlustrasinya khas dan cocok dengan genre horor.\n\nJudul best seller Jepang yang sudah diterbitkan di berbagai negara, termasuk Amerika, Perancis, Thailand, Korea, serta Indonesia.\n\nSerialisasi anime season 1 telah tayang di tahun 2025 dan season 2 akan tayang di 2027.\n\nYuk, order The Summer Hikaru Died 9 sekarang dan dapatkan:\n\n1 Komik The Summer Hikaru Died Vol.9 (bahasa Indonesia)\n\n2 Acrylic Standee\n\n1 PVC Bookmark\n\n1 Polaroid Art Print\n\n1 Special Jacket Buku\n\nPilihan Edisi & Set Resmi: Regular, Special Set",
       "gramediaUrl": "https://www.gramedia.com/products/the-summer-hikaru-died-9",
       "classificationStatus": "ACCEPTED",
@@ -109472,7 +109472,7 @@
       "genres": [
         "Light Novel"
       ],
-      "isbn13": "",
+      "isbn13": "9786347811844",
       "synopsis": "Beberapa tahun setelah penaklukan Raja Iblis, sang Pahlawan dan rekan-rekannya memanjatkan doa bagi mereka yang telah gugur dalam upacara peringatan roh yang diadakan di kerajaan.\n\nDi tengah ibukota yang diselimuti kebisingan festival, sang Pahlawan kembali bertemu dengan putri kerajaan Ludonia yang dahulu ia jumpai pada awal perjalanannya.\n\nDengan ekspresi yang sedikit tegang, ia mencoba untuk menyapa. Namun, dengan nada bicara yang dingin, sang Putri menuduh, “Apa kau yang membunuh Pahlawan Ludonia?”\n\nBegitu teringat bahwa pahlawan yang disebut itu adalah kakak dari sang Putri, sekaligus sang Pangeran, rasa pilu memenuhi relung hatinya, lalu menjawab, “Yang membunuh sang Pangeran adalah monster bernama Shapeshifter. Anda seharusnya tahu itu.”\n\nNamun ....\n\nIni adalah kisah tentang sang Putri dan Pahlawan lain yang ia jumpai di awal perjalanannya.\n\nKeunggulan Buku:\n\n- Merupakan salah satu Best Seller di Jepang dan serial ini sudah terjual menembus angka 300 ribu eksemplar.\n\n- Petualangan yang membuat pembaca mengerti arti Pahlawan lebih dalam.\n\n- Mengangkat kisah kepahlawanan yang tidak biasa jika dibandingkan dengan novel pada umumnya, menunjang aspek filosofis di mata pembaca.\n\n- Menyajikan pandangan yang berbeda-beda dan menarik dari karakter-karakter yang bisa membuat pembaca penasaran.\n\n- Pengembangan karakter yang kuat, memperlihatkan sisi manusiawi sekaligus konflik batin tiap tokohnya.\n\nPilihan Edisi & Set Resmi: Regular, Special Set",
       "gramediaUrl": "https://www.gramedia.com/products/light-novel-who-killed-the-brave-chapter-of-the-brave",
       "classificationStatus": "ACCEPTED",
@@ -170448,6 +170448,17 @@
       "previousPrice": 27200,
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-03",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_moriarty_the_patriot_20_1796751965",
+      "bookId": "pub_moriarty_the_patriot_20",
+      "price": 27200,
+      "currentPrice": 27200,
+      "originalPrice": 32000,
+      "previousPrice": 24000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-08",
       "source": "gramedia_api_refresh"
     },
     {
@@ -470197,6 +470208,26 @@
   ],
   "syncRuns": [
     {
+      "id": "sync_1796752387",
+      "startedAt": "2026-12-08T17:43:41.000Z",
+      "finishedAt": "2026-12-08T17:53:07.000Z",
+      "sources": [
+        "Elex Media",
+        "m&c!",
+        "PGI"
+      ],
+      "pagesFetched": 24,
+      "productsFetched": 1520,
+      "productsAccepted": 1321,
+      "productsRejected": 628,
+      "productsUpdated": 842,
+      "productsInserted": 2,
+      "duplicatesResolved": 0,
+      "errors": [],
+      "durationMs": 566058,
+      "success": true
+    },
+    {
       "id": "sync_1796693523",
       "startedAt": "2026-12-08T01:22:40.000Z",
       "finishedAt": "2026-12-08T01:32:03.000Z",
@@ -470574,26 +470605,6 @@
       "duplicatesResolved": 0,
       "errors": [],
       "durationMs": 629053,
-      "success": true
-    },
-    {
-      "id": "sync_1795743580",
-      "startedAt": "2026-11-27T01:31:28.000Z",
-      "finishedAt": "2026-11-27T01:39:40.000Z",
-      "sources": [
-        "Elex Media",
-        "m&c!",
-        "PGI"
-      ],
-      "pagesFetched": 24,
-      "productsFetched": 1520,
-      "productsAccepted": 1320,
-      "productsRejected": 624,
-      "productsUpdated": 845,
-      "productsInserted": 2,
-      "duplicatesResolved": 0,
-      "errors": [],
-      "durationMs": 491521,
       "success": true
     }
   ]

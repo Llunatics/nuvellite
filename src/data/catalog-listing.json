@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-08T01:32:03.000Z",
+  "lastUpdated": "2026-12-08T17:53:07.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -14991,8 +14991,8 @@
       "publisherShortName": "Elex Media",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/vr5m903tx0.jpg",
       "status": "RELEASED",
-      "availability": "OUT_OF_STOCK",
-      "currentPrice": 24000,
+      "availability": "AVAILABLE",
+      "currentPrice": 27200,
       "originalPrice": 32000,
       "releaseDate": "2026-05-12",
       "isWednesdayRelease": false,
@@ -88123,7 +88123,7 @@
       "slug": "the-summer-hikaru-died-9",
       "title": "The Summer Hikaru Died 9",
       "originalTitle": "The Summer Hikaru Died",
-      "isbn13": "",
+      "isbn13": "9786347811820",
       "volume": 9,
       "category": "Manga",
       "format": "MANGA",
@@ -94060,7 +94060,7 @@
       "slug": "light-novel-who-killed-the-brave-chapter-of-the-brave",
       "title": "Light Novel: Who Killed The Brave? Chapter of the Brave",
       "originalTitle": "Who Killed The Brave? Chapter of the Brave",
-      "isbn13": "",
+      "isbn13": "9786347811844",
       "volume": null,
       "category": "Light Novel",
       "format": "LIGHT_NOVEL",
