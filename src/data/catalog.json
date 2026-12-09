@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-08T17:53:07.000Z",
+  "lastUpdated": "2026-12-09T03:26:35.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -17985,7 +17985,7 @@
       "status": "RELEASED",
       "releaseDate": "2026-05-12",
       "isWednesdayRelease": false,
-      "currentPrice": 27200,
+      "currentPrice": 24000,
       "authors": [
         "Miyoshi Hikaru"
       ],
@@ -18001,7 +18001,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "originalPrice": 32000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -55631,7 +55631,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "originalPrice": 32000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -55746,7 +55746,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "originalPrice": 32000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -96194,7 +96194,7 @@
       "publisherShortName": "Elex Media",
       "coverImage": "https://cdn.gramedia.com/uploads/items/9786230000119_Cov_Hanako_04.jpg",
       "status": "RELEASED",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "releaseDate": "2019-06-26",
       "isWednesdayRelease": false,
       "currentPrice": 20800,
@@ -170459,6 +170459,17 @@
       "previousPrice": 24000,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-08",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_moriarty_the_patriot_20_1796786419",
+      "bookId": "pub_moriarty_the_patriot_20",
+      "price": 24000,
+      "currentPrice": 24000,
+      "originalPrice": 32000,
+      "previousPrice": 27200,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-09",
       "source": "gramedia_api_refresh"
     },
     {
@@ -276672,6 +276683,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_one_punch_man_27_1796786511",
+      "bookId": "pub_one_punch_man_27",
+      "price": 20800,
+      "currentPrice": 20800,
+      "originalPrice": 32000,
+      "previousPrice": 20800,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-09",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_komi_sulit_berkomunikasi_21_init",
       "bookId": "pub_komi_sulit_berkomunikasi_21",
       "price": 40500,
@@ -277251,6 +277273,17 @@
       "previousPrice": 22400,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-01",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_haikyu_fly_high_volleyball_37_1796786512",
+      "bookId": "pub_haikyu_fly_high_volleyball_37",
+      "price": 16000,
+      "currentPrice": 16000,
+      "originalPrice": 32000,
+      "previousPrice": 16000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-09",
       "source": "gramedia_api_refresh"
     },
     {
@@ -457029,6 +457062,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_hanako_si_arwah_penasaran_04_1796786666",
+      "bookId": "pub_hanako_si_arwah_penasaran_04",
+      "price": 20800,
+      "currentPrice": 20800,
+      "originalPrice": 32000,
+      "previousPrice": 20800,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-09",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_hanako_si_arwah_penasaran_05_init",
       "bookId": "pub_hanako_si_arwah_penasaran_05",
       "price": 20800,
@@ -470208,6 +470252,26 @@
   ],
   "syncRuns": [
     {
+      "id": "sync_1796786795",
+      "startedAt": "2026-12-09T03:18:05.000Z",
+      "finishedAt": "2026-12-09T03:26:35.000Z",
+      "sources": [
+        "Elex Media",
+        "m&c!",
+        "PGI"
+      ],
+      "pagesFetched": 24,
+      "productsFetched": 1520,
+      "productsAccepted": 1321,
+      "productsRejected": 628,
+      "productsUpdated": 842,
+      "productsInserted": 2,
+      "duplicatesResolved": 0,
+      "errors": [],
+      "durationMs": 509571,
+      "success": true
+    },
+    {
       "id": "sync_1796752387",
       "startedAt": "2026-12-08T17:43:41.000Z",
       "finishedAt": "2026-12-08T17:53:07.000Z",
@@ -470585,26 +470649,6 @@
       "duplicatesResolved": 0,
       "errors": [],
       "durationMs": 481927,
-      "success": true
-    },
-    {
-      "id": "sync_1795796687",
-      "startedAt": "2026-11-27T16:14:17.000Z",
-      "finishedAt": "2026-11-27T16:24:47.000Z",
-      "sources": [
-        "Elex Media",
-        "m&c!",
-        "PGI"
-      ],
-      "pagesFetched": 24,
-      "productsFetched": 1520,
-      "productsAccepted": 1320,
-      "productsRejected": 624,
-      "productsUpdated": 846,
-      "productsInserted": 2,
-      "duplicatesResolved": 0,
-      "errors": [],
-      "durationMs": 629053,
       "success": true
     }
   ]
