@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-09T03:26:35.000Z",
+  "lastUpdated": "2026-12-09T20:11:05.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -46563,7 +46563,7 @@
       "publisherShortName": "PGI",
       "coverImage": "https://cdn.gramedia.com/uploads/products/3anv5m0367.png",
       "status": "RELEASED",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "currentPrice": 58500,
       "originalPrice": 65000,
       "releaseDate": "2024-09-27",
@@ -60029,7 +60029,7 @@
       "publisherShortName": "m&c!",
       "coverImage": "https://cdn.gramedia.com/uploads/picture_meta/2023/3/2/ihbepbsrfusj4ivqcqafeh.jpeg",
       "status": "RELEASED",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "currentPrice": 26000,
       "originalPrice": 40000,
       "releaseDate": "2023-03-10",
@@ -90179,6 +90179,40 @@
       "gramediaUrl": "https://www.gramedia.com/products/divine-incursions-vol-2"
     },
     {
+      "id": "pub_tokyo_aliens_09",
+      "slug": "tokyo-aliens-09",
+      "title": "Tokyo Aliens 09",
+      "originalTitle": "Tokyo Aliens",
+      "isbn13": "9786230080920",
+      "volume": 9,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_elex",
+      "publisherName": "Elex Media Komputindo",
+      "publisherShortName": "Elex Media",
+      "imprint": null,
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/evko4es912.jfif",
+      "status": "PREORDER",
+      "availability": "OUT_OF_STOCK",
+      "currentPrice": 55000,
+      "originalPrice": 55000,
+      "releaseDate": "2026-12-23",
+      "isWednesdayRelease": true,
+      "seriesId": "ser_tokyo-aliens",
+      "seriesName": "Tokyo Aliens",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null,
+      "authors": [
+        "Naoe "
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "classificationStatus": "ACCEPTED",
+      "gramediaUrl": "https://www.gramedia.com/products/tokyo-aliens-09"
+    },
+    {
       "id": "pub_akasha_mountain_ghost_stories",
       "slug": "akasha-mountain-ghost-stories",
       "title": "Akasha : Mountain Ghost Stories",
@@ -106634,8 +106668,8 @@
       "author": "Naoe",
       "type": "MANGA",
       "status": "ONGOING",
-      "totalVolumes": 8,
-      "latestVolume": 8,
+      "totalVolumes": 9,
+      "latestVolume": 9,
       "availableVolumes": [
         1,
         2,
@@ -106644,7 +106678,8 @@
         5,
         6,
         7,
-        8
+        8,
+        9
       ],
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/61yi5xy-lo.jfif",
