@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-09T20:11:05.000Z",
+  "lastUpdated": "2026-12-10T13:22:58.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -50284,7 +50284,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "originalPrice": 32000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -55379,7 +55379,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "originalPrice": 65000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -64836,7 +64836,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "originalPrice": 45000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -66910,7 +66910,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "originalPrice": 40000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -67442,7 +67442,7 @@
       "status": "RELEASED",
       "releaseDate": "2023-08-11",
       "isWednesdayRelease": false,
-      "currentPrice": 35750,
+      "currentPrice": 39000,
       "authors": [
         "Naoya Matsumoto"
       ],
@@ -67460,7 +67460,7 @@
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
       "availability": "AVAILABLE",
-      "originalPrice": 55000,
+      "originalPrice": 60000,
       "isBindUp": false,
       "bindUpKind": null,
       "bindUpLabel": null
@@ -69801,7 +69801,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "originalPrice": 40000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -70340,7 +70340,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "originalPrice": 45000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -71920,7 +71920,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "originalPrice": 45000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -72809,7 +72809,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "originalPrice": 68000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -73957,7 +73957,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "originalPrice": 40000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -74567,7 +74567,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "originalPrice": 40000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -77525,7 +77525,7 @@
       "status": "RELEASED",
       "releaseDate": "2021-12-15",
       "isWednesdayRelease": true,
-      "currentPrice": 16000,
+      "currentPrice": 20750,
       "authors": [
         "Haruichi Furudate"
       ],
@@ -77543,7 +77543,7 @@
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
       "availability": "AVAILABLE",
-      "originalPrice": 32000,
+      "originalPrice": 41500,
       "isBindUp": false,
       "bindUpKind": null,
       "bindUpLabel": null
@@ -80382,7 +80382,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "originalPrice": 40000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -92884,7 +92884,7 @@
       "publisherShortName": "m&c!",
       "coverImage": "https://cdn.gramedia.com/uploads/picture_meta/2023/2/17/tz99wsevkxfdykwz779zpt.jpg",
       "status": "RELEASED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2023-02-24",
       "isWednesdayRelease": false,
       "currentPrice": 20800,
@@ -93174,7 +93174,7 @@
       "publisherShortName": "Elex Media",
       "coverImage": "",
       "status": "RELEASED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2016-08-10",
       "isWednesdayRelease": false,
       "currentPrice": 16000,
@@ -95168,7 +95168,7 @@
       "publisherShortName": "Elex Media",
       "coverImage": "",
       "status": "RELEASED",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "releaseDate": "2020-02-12",
       "isWednesdayRelease": false,
       "currentPrice": 20000,
@@ -95204,7 +95204,7 @@
       "publisherShortName": "Elex Media",
       "coverImage": "",
       "status": "RELEASED",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "releaseDate": "2020-03-24",
       "isWednesdayRelease": false,
       "currentPrice": 20000,
@@ -104793,7 +104793,7 @@
       "categorySlugs": "buku/komik/manga/fantasi-1",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/evko4es912.jfif",
       "status": "PREORDER",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2026-12-23",
       "isWednesdayRelease": true,
       "currentPrice": 55000,
@@ -104810,6 +104810,120 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Verified Manga from Elex Media",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null
+    },
+    {
+      "id": "pub_magic_knight_rayearth_vol_3",
+      "slug": "magic-knight-rayearth-vol-3",
+      "title": "Magic Knight Rayearth Vol. 3",
+      "originalTitle": "Magic Knight Rayearth",
+      "seriesId": "ser_magic-knight-rayearth",
+      "seriesName": "Magic Knight Rayearth",
+      "volume": 3,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "publisherShortName": "PGI",
+      "imprint": null,
+      "categorySlugs": "buku/komik/manga/fantasi-1",
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/-3-na44m-t.jpg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "releaseDate": "2026-12-10",
+      "isWednesdayRelease": false,
+      "currentPrice": 85000,
+      "originalPrice": 85000,
+      "authors": [
+        "Clamp"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "isbn13": "9786347811646",
+      "synopsis": "\"Kekuatan hati yang meyakini bisa menentukan masa depan\".\n\nSesudah melewati berbagai rintangan selepas dipanggilnya mereka ke Cefiro, Hikaru, Umi, dan Fuu telah tumbuh jadi kesatria sihir yang perkasa. Mereka akhirnya mendapatkan Dewa Sihir legendaris dan bertolak untuk menumbangkan musuh terkuat, Zagato! Akankah ketiga gadis itu berhasil melaksanakan tugas mereka, yaitu menyelamatkan Putri Emeraude dan dunia, lalu kembali ke Tokyo!? Selagi mereka menempa masa depan dengan kekuatan hati yang mempercayai teman seperjuangan, kebenaran yang mengejutkan pun terkuak! Kisah bagian satu berakhir di jilid ini!\n\nKeunggulan Buku:\n\nKarya CLAMP, komikus legendaris Jepang\n\nSalah satu karya CLAMP yang populer secara global\n\nKomik premium pertama PGI, yang menggunakan fancy paper untuk cover dan jaket\n\nSudah dianimasikan pada tahun 1996-1997 dan di-remake pada tahun 2026",
+      "gramediaUrl": "https://www.gramedia.com/products/magic-knight-rayearth-vol-3",
+      "classificationStatus": "ACCEPTED",
+      "classificationConfidence": 0.95,
+      "classificationReason": "Verified Manga from PGI",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null
+    },
+    {
+      "id": "pub_magic_knight_rayearth_vol_2",
+      "slug": "magic-knight-rayearth-vol-2",
+      "title": "Magic Knight Rayearth Vol. 2",
+      "originalTitle": "Magic Knight Rayearth",
+      "seriesId": "ser_magic-knight-rayearth",
+      "seriesName": "Magic Knight Rayearth",
+      "volume": 2,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "publisherShortName": "PGI",
+      "imprint": null,
+      "categorySlugs": "buku/komik/manga/fantasi-1",
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/-ckc3ightv.jpg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "releaseDate": "2026-12-10",
+      "isWednesdayRelease": false,
+      "currentPrice": 85000,
+      "originalPrice": 85000,
+      "authors": [
+        "Clamp"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "isbn13": "9786347811639",
+      "synopsis": "\"Hati yang meyakini akan jadi kekuatan.\"\n\nHikaru dan kawan-kawan diperintah Presea sang perajin untuk mengambil mineral legendaris Escudo. Begitu melewati Hutan Kesunyian berkat bantuan Mokona si makhluk misterius dan Ferio si ahli pedang, mereka diadang Alcyone sang ahli sihir! Melihat Hikaru yang bertarung dengan gagah berani, Umi dan Fuu memanjatkan doa sekuat tenaga untuk mendapatkan sihir... Hati yang memikirkan teman seperjuangan pun memanggil mukjizat!\n\nKeunggulan Buku:\n\nKarya CLAMP, komikus legendaris Jepang\n\nSalah satu karya CLAMP yang populer secara global\n\nKomik premium pertama PGI, yang menggunakan fancy paper untuk cover dan jaket\n\nSudah dianimasikan pada tahun 1996-1997 dan di-remake pada tahun 2026",
+      "gramediaUrl": "https://www.gramedia.com/products/magic-knight-rayearth-vol-2",
+      "classificationStatus": "ACCEPTED",
+      "classificationConfidence": 0.95,
+      "classificationReason": "Verified Manga from PGI",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null
+    },
+    {
+      "id": "pub_magic_knight_rayearth_vol_1",
+      "slug": "magic-knight-rayearth-vol-1",
+      "title": "Magic Knight Rayearth Vol. 1",
+      "originalTitle": "Magic Knight Rayearth",
+      "seriesId": "ser_magic-knight-rayearth",
+      "seriesName": "Magic Knight Rayearth",
+      "volume": 1,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "publisherShortName": "PGI",
+      "imprint": null,
+      "categorySlugs": "buku/komik/manga/fantasi-1",
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/c9v65agreo.jpg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "releaseDate": "2026-12-10",
+      "isWednesdayRelease": false,
+      "currentPrice": 85000,
+      "originalPrice": 85000,
+      "authors": [
+        "Clamp"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "isbn13": "9786347811622",
+      "synopsis": "\"Selamatkan dunia ini... para kesatria sihir legendaris...\"\n\nHikaru Shido, Umi Ryuzaki, dan Fuu Hooji yang baru saja bertemu satu sama lain dalam karyawisata ke Menara Tokyo tiba-tiba terlempar ke dunia lain bernama Cefiro, berkat panggilan seorang gadis kecil yang muncul di tengah cahaya terang-benderang. Ketiga gadis tersebut kemudian diberitahu penyihir bernama Guru Clef, bahwa mereka ditugaskan sebagai Kesatria Sihir Legendaris untuk menyelamatkan dunia dari kehancuran.\n\nMampukah ketiga gadis itu melaksanakan tugas mereka, lalu kembali ke Tokyo!? Selagi mereka menempa masa depan dengan kekuatan hati yang mempercayai teman seperjuangan, kebenaran yang mengejutkan pun terkuak! Kisah bagian satu berakhir di jilid ini!\n\nKeunggulan Buku:\n\nKarya CLAMP, komikus legendaris Jepang\n\nSalah satu karya CLAMP yang populer secara global\n\nKomik premium pertama PGI, yang menggunakan fancy paper untuk cover dan jaket\n\nSudah dianimasikan pada tahun 1996-1997 dan di-remake pada tahun 2026",
+      "gramediaUrl": "https://www.gramedia.com/products/magic-knight-rayearth-vol-1",
+      "classificationStatus": "ACCEPTED",
+      "classificationConfidence": 0.95,
+      "classificationReason": "Verified Manga from PGI",
       "isBindUp": false,
       "bindUpKind": null,
       "bindUpLabel": null
@@ -116883,12 +116997,16 @@
       "author": "Clamp",
       "type": "MANGA",
       "status": "ONGOING",
-      "totalVolumes": 1,
-      "latestVolume": 1,
-      "availableVolumes": [],
+      "totalVolumes": 3,
+      "latestVolume": 3,
+      "availableVolumes": [
+        1,
+        2,
+        3
+      ],
       "missingVolumes": [],
-      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/aae56aemez.jpg",
-      "description": "\"Selamatkan dunia ini... para kesatria sihir legendaris...\"\n\nHikaru Shido, Umi Ryuzaki, dan Fuu Hooji yang baru saja bertemu satu sama lain dalam karyawisata ke Menara Tokyo tiba-tiba terlempar ke dunia lain bernama Cefiro, berkat panggilan seorang gadis kecil yang muncul di tengah cahaya terang-benderang. Ketiga gadis tersebut kemudian diberitahu penyihir bernama Guru Clef, bahwa mereka ditugaskan sebagai Kesatria Sihir Legendaris untuk menyelamatkan dunia dari kehancuran. Bagaimanakah nasib Hikaru, Umi, dan Fuu yang akhirnya menetapkan hati untuk menerima kekuatan sihir dan bertarung!?\n\nKeunggulan Buku:\n\nKarya CLAMP, komikus legendaris Jepang\n\nSalah satu karya CLAMP yang populer secara global\n\nKomik premium pertama PGI, yang menggunakan fancy paper untuk cover dan jaket\n\nSudah dianimasikan pada tahun 1996-1997 dan di-remake pada tahun 2026\n\nMagic Knight Rayearth Box Set dan dapatkan:\n\n- Komik Magic Knight Rayearth Vol.1-3\n\n- Special Box\n\n- Art Print Set (3 lembar)"
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/-3-na44m-t.jpg",
+      "description": "\"Selamatkan dunia ini... para kesatria sihir legendaris...\"\n\nHikaru Shido, Umi Ryuzaki, dan Fuu Hooji yang baru saja bertemu satu sama lain dalam karyawisata ke Menara Tokyo tiba-tiba terlempar ke dunia lain bernama Cefiro, berkat panggilan seorang gadis kecil yang muncul di tengah cahaya terang-benderang. Ketiga gadis tersebut kemudian diberitahu penyihir bernama Guru Clef, bahwa mereka ditugaskan sebagai Kesatria Sihir Legendaris untuk menyelamatkan dunia dari kehancuran.\n\nMampukah ketiga gadis itu melaksanakan tugas mereka, lalu kembali ke Tokyo!? Selagi mereka menempa masa depan dengan kekuatan hati yang mempercayai teman seperjuangan, kebenaran yang mengejutkan pun terkuak! Kisah bagian satu berakhir di jilid ini!\n\nKeunggulan Buku:\n\nKarya CLAMP, komikus legendaris Jepang\n\nSalah satu karya CLAMP yang populer secara global\n\nKomik premium pertama PGI, yang menggunakan fancy paper untuk cover dan jaket\n\nSudah dianimasikan pada tahun 1996-1997 dan di-remake pada tahun 2026"
     },
     {
       "id": "ser_makeine-heroine-yang-patah-hati-ternyata-banyak-manga",
@@ -260470,6 +260588,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_doraemon_petualangan_07_terbit_ulang_1796908668",
+      "bookId": "pub_doraemon_petualangan_07_terbit_ulang",
+      "price": 16000,
+      "currentPrice": 16000,
+      "originalPrice": 32000,
+      "previousPrice": 16000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-10",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_akasha_ito_junji_compilation_07_headless_sculpture_init",
       "bookId": "pub_akasha_ito_junji_compilation_07_headless_sculpture",
       "price": 71250,
@@ -276055,6 +276184,17 @@
       "previousPrice": 58500,
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-09",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_your_name_1_1796908688",
+      "bookId": "pub_your_name_1",
+      "price": 58500,
+      "currentPrice": 58500,
+      "originalPrice": 65000,
+      "previousPrice": 58500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-10",
       "source": "gramedia_api_refresh"
     },
     {
@@ -312636,6 +312776,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_blue_box_03_1796908726",
+      "bookId": "pub_blue_box_03",
+      "price": 29250,
+      "currentPrice": 29250,
+      "originalPrice": 45000,
+      "previousPrice": 29250,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-10",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_reon_and_friends_vol_2_init",
       "bookId": "pub_reon_and_friends_vol_2",
       "price": 80100,
@@ -320985,6 +321136,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_hiroshi_noharas_lunch_style_09_1796908735",
+      "bookId": "pub_hiroshi_noharas_lunch_style_09",
+      "price": 26000,
+      "currentPrice": 26000,
+      "originalPrice": 40000,
+      "previousPrice": 26000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-10",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_sakamoto_days_05_init",
       "bookId": "pub_sakamoto_days_05",
       "price": 40500,
@@ -323063,6 +323225,17 @@
       "previousPrice": 38500,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-01",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_kaiju_no_8_vol_07_1796908737",
+      "bookId": "pub_kaiju_no_8_vol_07",
+      "price": 39000,
+      "currentPrice": 39000,
+      "originalPrice": 60000,
+      "previousPrice": 35750,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-10",
       "source": "gramedia_api_refresh"
     },
     {
@@ -332530,6 +332703,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_hiroshi_noharas_lunch_style_07_1796908746",
+      "bookId": "pub_hiroshi_noharas_lunch_style_07",
+      "price": 26000,
+      "currentPrice": 26000,
+      "originalPrice": 40000,
+      "previousPrice": 26000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-10",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_akasha_rezero_starting_life_in_another_world_the_frozen_bond_1_init",
       "bookId": "pub_akasha_rezero_starting_life_in_another_world_the_frozen_bond_1",
       "price": 43200,
@@ -334770,6 +334954,17 @@
       "previousPrice": 29250,
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-05",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_akasha_record_of_ragnarok_11_1796908748",
+      "bookId": "pub_akasha_record_of_ragnarok_11",
+      "price": 29250,
+      "currentPrice": 29250,
+      "originalPrice": 45000,
+      "previousPrice": 29250,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-10",
       "source": "gramedia_api_refresh"
     },
     {
@@ -341508,6 +341703,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_my_hero_academia_23_1796908755",
+      "bookId": "pub_my_hero_academia_23",
+      "price": 29250,
+      "currentPrice": 29250,
+      "originalPrice": 45000,
+      "previousPrice": 29250,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-10",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_the_apothecary_diaries_07_init",
       "bookId": "pub_the_apothecary_diaries_07",
       "price": 40500,
@@ -345044,6 +345250,17 @@
       "previousPrice": 47600,
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-01",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_koloni_gundala_son_of_lightning_1_1796908758",
+      "bookId": "pub_koloni_gundala_son_of_lightning_1",
+      "price": 34000,
+      "currentPrice": 34000,
+      "originalPrice": 68000,
+      "previousPrice": 34000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-10",
       "source": "gramedia_api_refresh"
     },
     {
@@ -349797,6 +350014,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_boruto_naruto_next_generation_vol_13_1796908763",
+      "bookId": "pub_boruto_naruto_next_generation_vol_13",
+      "price": 26000,
+      "currentPrice": 26000,
+      "originalPrice": 40000,
+      "previousPrice": 26000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-10",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_a_man__his_cat_8_init",
       "bookId": "pub_a_man__his_cat_8",
       "price": 36000,
@@ -352449,6 +352677,17 @@
       "previousPrice": 20000,
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-05",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_a_man_his_cat_06_1796908766",
+      "bookId": "pub_a_man_his_cat_06",
+      "price": 20000,
+      "currentPrice": 20000,
+      "originalPrice": 40000,
+      "previousPrice": 20000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-10",
       "source": "gramedia_api_refresh"
     },
     {
@@ -365855,6 +366094,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_haikyu_fly_high_volleyball_26_1796908778",
+      "bookId": "pub_haikyu_fly_high_volleyball_26",
+      "price": 20750,
+      "currentPrice": 20750,
+      "originalPrice": 41500,
+      "previousPrice": 16000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-10",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_black_clover_17_init",
       "bookId": "pub_black_clover_17",
       "price": 36000,
@@ -378574,6 +378824,17 @@
       "previousPrice": 12000,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-01",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_level_comic_kanojo_okarishimasu_02_1796908790",
+      "bookId": "pub_level_comic_kanojo_okarishimasu_02",
+      "price": 20000,
+      "currentPrice": 20000,
+      "originalPrice": 40000,
+      "previousPrice": 20000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-10",
       "source": "gramedia_api_refresh"
     },
     {
@@ -443165,6 +443426,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_yona_the_girl_standing_in_the_blush_of_dawn_34_1796908834",
+      "bookId": "pub_yona_the_girl_standing_in_the_blush_of_dawn_34",
+      "price": 20800,
+      "currentPrice": 20800,
+      "originalPrice": 32000,
+      "previousPrice": 20800,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-10",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_yona_the_girl_standing_in_the_blush_of_dawn_35_init",
       "bookId": "pub_yona_the_girl_standing_in_the_blush_of_dawn_35",
       "price": 20800,
@@ -444310,6 +444582,17 @@
       "previousPrice": 9600,
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-01",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_one_punch_man_01_1796908835",
+      "bookId": "pub_one_punch_man_01",
+      "price": 16000,
+      "currentPrice": 16000,
+      "originalPrice": 32000,
+      "previousPrice": 16000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-10",
       "source": "gramedia_api_refresh"
     },
     {
@@ -453048,6 +453331,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_edens_zero_2_1796908843",
+      "bookId": "pub_edens_zero_2",
+      "price": 20000,
+      "currentPrice": 20000,
+      "originalPrice": 40000,
+      "previousPrice": 20000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-10",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_edens_zero_03_init",
       "bookId": "pub_edens_zero_03",
       "price": 26000,
@@ -453209,6 +453503,17 @@
       "previousPrice": 12000,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-01",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_edens_zero_03_1796908843",
+      "bookId": "pub_edens_zero_03",
+      "price": 20000,
+      "currentPrice": 20000,
+      "originalPrice": 40000,
+      "previousPrice": 20000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-10",
       "source": "gramedia_api_refresh"
     },
     {
@@ -470319,9 +470624,70 @@
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-23",
       "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_tokyo_aliens_09_1796908978",
+      "bookId": "pub_tokyo_aliens_09",
+      "price": 55000,
+      "currentPrice": 55000,
+      "originalPrice": 55000,
+      "previousPrice": 55000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-10",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_magic_knight_rayearth_vol_3_init",
+      "bookId": "pub_magic_knight_rayearth_vol_3",
+      "price": 85000,
+      "currentPrice": 85000,
+      "originalPrice": 85000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-10",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_magic_knight_rayearth_vol_2_init",
+      "bookId": "pub_magic_knight_rayearth_vol_2",
+      "price": 85000,
+      "currentPrice": 85000,
+      "originalPrice": 85000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-10",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_magic_knight_rayearth_vol_1_init",
+      "bookId": "pub_magic_knight_rayearth_vol_1",
+      "price": 85000,
+      "currentPrice": 85000,
+      "originalPrice": 85000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-10",
+      "source": "gramedia_api"
     }
   ],
   "syncRuns": [
+    {
+      "id": "sync_1796908978",
+      "startedAt": "2026-12-10T13:14:16.000Z",
+      "finishedAt": "2026-12-10T13:22:58.000Z",
+      "sources": [
+        "Elex Media",
+        "m&c!",
+        "PGI"
+      ],
+      "pagesFetched": 24,
+      "productsFetched": 1520,
+      "productsAccepted": 1321,
+      "productsRejected": 628,
+      "productsUpdated": 839,
+      "productsInserted": 5,
+      "duplicatesResolved": 0,
+      "errors": [],
+      "durationMs": 522158,
+      "success": true
+    },
     {
       "id": "sync_1796847065",
       "startedAt": "2026-12-09T20:01:57.000Z",
@@ -470700,26 +471066,6 @@
       "duplicatesResolved": 0,
       "errors": [],
       "durationMs": 510741,
-      "success": true
-    },
-    {
-      "id": "sync_1795878965",
-      "startedAt": "2026-11-28T15:07:33.000Z",
-      "finishedAt": "2026-11-28T15:16:05.000Z",
-      "sources": [
-        "Elex Media",
-        "m&c!",
-        "PGI"
-      ],
-      "pagesFetched": 24,
-      "productsFetched": 1520,
-      "productsAccepted": 1320,
-      "productsRejected": 624,
-      "productsUpdated": 846,
-      "productsInserted": 2,
-      "duplicatesResolved": 0,
-      "errors": [],
-      "durationMs": 511960,
       "success": true
     }
   ]
