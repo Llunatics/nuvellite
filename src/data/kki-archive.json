@@ -4423,7 +4423,11 @@
   "publisherJp": "Kadokawa",
   "mangaupdatesUrl": "https://www.mangaupdates.com/series.html?id=52256",
   "pranala": null,
-  "notes": null
+  "notes": null,
+  "mu": {
+   "status": "fetch-failed",
+   "fetchedAt": "2026-12-11"
+  }
  },
  {
   "id": "kki_another-monster",
@@ -4468,7 +4472,11 @@
   "mangaupdatesUrl": "https://www.mangaupdates.com/series/org2ez4/vs-otokonoko-3",
   "pranala": "https://www.mncgramedia.id/books/1361/anti-boys-tamat",
   "notes": null,
-  "pranalaStatus": "miss"
+  "pranalaStatus": "miss",
+  "mu": {
+   "status": "blocked",
+   "fetchedAt": "2026-12-11"
+  }
  },
  {
   "id": "kki_anti-chocolate",
@@ -4490,7 +4498,11 @@
   "publisherJp": "Shogakukan",
   "mangaupdatesUrl": "https://www.mangaupdates.com/series/uvbjwxl/anchoko",
   "pranala": null,
-  "notes": null
+  "notes": null,
+  "mu": {
+   "status": "blocked",
+   "fetchedAt": "2026-12-11"
+  }
  },
  {
   "id": "kki_anti-detective",
@@ -4512,7 +4524,11 @@
   "publisherJp": "Kodansha",
   "mangaupdatesUrl": "https://www.mangaupdates.com/series/847xizw/tantei-no-tantei",
   "pranala": null,
-  "notes": "alias Hiyokoi"
+  "notes": "alias Hiyokoi",
+  "mu": {
+   "status": "blocked",
+   "fetchedAt": "2026-12-11"
+  }
  },
  {
   "id": "kki_antique-fuga",
@@ -4534,7 +4550,11 @@
   "publisherJp": "Kadokawa",
   "mangaupdatesUrl": "https://www.mangaupdates.com/series/i78hdru/antique-fuga",
   "pranala": null,
-  "notes": null
+  "notes": null,
+  "mu": {
+   "status": "blocked",
+   "fetchedAt": "2026-12-11"
+  }
  },
  {
   "id": "kki_anuki",
@@ -17011,6 +17031,94 @@
   "statusJp": "End",
   "publisherJp": "Hakusensha",
   "mangaupdatesUrl": "https://www.mangaupdates.com/series/az5r0us/kanata-kara",
+  "pranala": null,
+  "notes": null
+ },
+ {
+  "id": "kki_dunk-deluxe",
+  "slug": "dunk-deluxe",
+  "title": "Dunk (Deluxe)",
+  "author": "Takehiko Inoue",
+  "illustrator": null,
+  "medium": "MANGA",
+  "demographic": "Shounen",
+  "volumesId": "24",
+  "statusId": "End",
+  "publisherId": "Elex",
+  "yearFirstVol": null,
+  "priceMin": null,
+  "priceMax": null,
+  "paperType": "Koran",
+  "volumesJp": "24",
+  "statusJp": "End",
+  "publisherJp": "Shueisha",
+  "mangaupdatesUrl": "https://www.mangaupdates.com/series/pklldyu/-dunk",
+  "pranala": null,
+  "notes": null
+ },
+ {
+  "id": "kki_dunk-reguler",
+  "slug": "dunk-reguler",
+  "title": "Dunk (Reguler)",
+  "author": "Takehiko Inoue",
+  "illustrator": null,
+  "medium": "MANGA",
+  "demographic": "Shounen",
+  "volumesId": "31",
+  "statusId": "End",
+  "publisherId": "Elex",
+  "yearFirstVol": null,
+  "priceMin": null,
+  "priceMax": null,
+  "paperType": "Koran",
+  "volumesJp": "31",
+  "statusJp": "End",
+  "publisherJp": "Shueisha",
+  "mangaupdatesUrl": "https://www.mangaupdates.com/series/pklldyu/-dunk",
+  "pranala": null,
+  "notes": null
+ },
+ {
+  "id": "kki_dunk-box-set-part-14",
+  "slug": "dunk-box-set-part-14",
+  "title": "Dunk Box Set Part 1—4",
+  "author": "Takehiko Inoue",
+  "illustrator": null,
+  "medium": "MANGA",
+  "demographic": "Shounen",
+  "volumesId": "20",
+  "statusId": "End",
+  "publisherId": "Elex",
+  "yearFirstVol": "2022",
+  "priceMin": "Rp450.000",
+  "priceMax": "Rp500.000",
+  "paperType": "Bookpaper",
+  "volumesJp": "20",
+  "statusJp": "End",
+  "publisherJp": "Shueisha",
+  "mangaupdatesUrl": "https://www.mangaupdates.com/series/pklldyu/-dunk",
+  "pranala": null,
+  "notes": null
+ },
+ {
+  "id": "kki_dunk-new-edition-satuan",
+  "slug": "dunk-new-edition-satuan",
+  "title": "Dunk New Edition (Satuan)",
+  "author": "Takehiko Inoue",
+  "illustrator": null,
+  "medium": "MANGA",
+  "demographic": "Shounen",
+  "volumesId": "20",
+  "statusId": "End",
+  "publisherId": "Elex",
+  "yearFirstVol": "2024",
+  "priceMin": "Rp75.000",
+  "priceMax": "Rp75.000",
+  "paperType": "Bookpaper",
+  "volumesJp": "20",
+  "statusJp": "End",
+  "publisherJp": "Shueisha",
+  "mangaupdatesUrl": "https://www.mangaupdates.com/series/pklldyu/-dunk",
   "pranala": null,
   "notes": null
  },
@@ -49662,94 +49770,6 @@
   "mangaupdatesUrl": "https://www.mangaupdates.com/series/a7f1ep1/ashita-no-nai-sora",
   "pranala": null,
   "notes": "Judul Jepangnya Ashita no Nai Sora"
- },
- {
-  "id": "kki_slam-dunk-deluxe",
-  "slug": "slam-dunk-deluxe",
-  "title": "Slam Dunk (Deluxe)",
-  "author": "Takehiko Inoue",
-  "illustrator": null,
-  "medium": "MANGA",
-  "demographic": "Shounen",
-  "volumesId": "24",
-  "statusId": "End",
-  "publisherId": "Elex",
-  "yearFirstVol": null,
-  "priceMin": null,
-  "priceMax": null,
-  "paperType": "Koran",
-  "volumesJp": "24",
-  "statusJp": "End",
-  "publisherJp": "Shueisha",
-  "mangaupdatesUrl": "https://www.mangaupdates.com/series/pklldyu/slam-dunk",
-  "pranala": null,
-  "notes": null
- },
- {
-  "id": "kki_slam-dunk-reguler",
-  "slug": "slam-dunk-reguler",
-  "title": "Slam Dunk (Reguler)",
-  "author": "Takehiko Inoue",
-  "illustrator": null,
-  "medium": "MANGA",
-  "demographic": "Shounen",
-  "volumesId": "31",
-  "statusId": "End",
-  "publisherId": "Elex",
-  "yearFirstVol": null,
-  "priceMin": null,
-  "priceMax": null,
-  "paperType": "Koran",
-  "volumesJp": "31",
-  "statusJp": "End",
-  "publisherJp": "Shueisha",
-  "mangaupdatesUrl": "https://www.mangaupdates.com/series/pklldyu/slam-dunk",
-  "pranala": null,
-  "notes": null
- },
- {
-  "id": "kki_slam-dunk-box-set-part-14",
-  "slug": "slam-dunk-box-set-part-14",
-  "title": "Slam Dunk Box Set Part 1—4",
-  "author": "Takehiko Inoue",
-  "illustrator": null,
-  "medium": "MANGA",
-  "demographic": "Shounen",
-  "volumesId": "20",
-  "statusId": "End",
-  "publisherId": "Elex",
-  "yearFirstVol": "2022",
-  "priceMin": "Rp450.000",
-  "priceMax": "Rp500.000",
-  "paperType": "Bookpaper",
-  "volumesJp": "20",
-  "statusJp": "End",
-  "publisherJp": "Shueisha",
-  "mangaupdatesUrl": "https://www.mangaupdates.com/series/pklldyu/slam-dunk",
-  "pranala": null,
-  "notes": null
- },
- {
-  "id": "kki_slam-dunk-new-edition-satuan",
-  "slug": "slam-dunk-new-edition-satuan",
-  "title": "Slam Dunk New Edition (Satuan)",
-  "author": "Takehiko Inoue",
-  "illustrator": null,
-  "medium": "MANGA",
-  "demographic": "Shounen",
-  "volumesId": "20",
-  "statusId": "End",
-  "publisherId": "Elex",
-  "yearFirstVol": "2024",
-  "priceMin": "Rp75.000",
-  "priceMax": "Rp75.000",
-  "paperType": "Bookpaper",
-  "volumesJp": "20",
-  "statusJp": "End",
-  "publisherJp": "Shueisha",
-  "mangaupdatesUrl": "https://www.mangaupdates.com/series/pklldyu/slam-dunk",
-  "pranala": null,
-  "notes": null
  },
  {
   "id": "kki_slight-fever-after-school",

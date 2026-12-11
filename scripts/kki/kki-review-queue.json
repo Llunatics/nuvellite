@@ -490,20 +490,6 @@
   "reason": "score-below-auto"
  },
  {
-  "nuvelliteSeriesId": "ser_slam-dunk",
-  "nuvelliteTitle": "Slam Dunk",
-  "nuvelliteType": "MANGA",
-  "nuvelliteAuthor": "Inoue Takehiko",
-  "kkiTitle": "Slam Dunk (Deluxe)",
-  "kkiMedium": "MANGA",
-  "kkiAuthor": "Takehiko Inoue",
-  "kkiPublisher": "Elex",
-  "score": 84.7,
-  "authorScore": 95.0,
-  "crossMedium": false,
-  "reason": "score-below-auto"
- },
- {
   "nuvelliteSeriesId": "ser_bungo-stray-dogs-storm-bringer",
   "nuvelliteTitle": "Bungo Stray Dogs - Storm Bringer",
   "nuvelliteType": "MANGA",
