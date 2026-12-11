@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-10T13:22:58.000Z",
+  "lastUpdated": "2026-12-11T09:06:28.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -1958,7 +1958,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "originalPrice": 99000,
       "isBindUp": true,
       "bindUpKind": "BIND_UP",
@@ -15544,7 +15544,7 @@
       "status": "RELEASED",
       "releaseDate": "2024-10-29",
       "isWednesdayRelease": false,
-      "currentPrice": 48750,
+      "currentPrice": 75000,
       "authors": [
         "Inoue Takehiko"
       ],
@@ -15561,7 +15561,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "originalPrice": 75000,
       "isBindUp": true,
       "bindUpKind": "CURATED",
@@ -50284,7 +50284,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "originalPrice": 32000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -54346,7 +54346,7 @@
       "status": "RELEASED",
       "releaseDate": "2024-10-18",
       "isWednesdayRelease": false,
-      "currentPrice": 62550,
+      "currentPrice": 58500,
       "authors": [
         "Mokumokuren"
       ],
@@ -54362,8 +54362,8 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "AVAILABLE",
-      "originalPrice": 69500,
+      "availability": "OUT_OF_STOCK",
+      "originalPrice": 65000,
       "isBindUp": false,
       "bindUpKind": null,
       "bindUpLabel": null
@@ -56265,7 +56265,7 @@
       "status": "RELEASED",
       "releaseDate": "2024-09-02",
       "isWednesdayRelease": false,
-      "currentPrice": 29250,
+      "currentPrice": 45000,
       "authors": [
         "Ryoko Kui"
       ],
@@ -56281,7 +56281,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "originalPrice": 45000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -70705,7 +70705,7 @@
       "status": "RELEASED",
       "releaseDate": "2023-03-10",
       "isWednesdayRelease": false,
-      "currentPrice": 26000,
+      "currentPrice": 40000,
       "authors": [
         "Ken Wakui"
       ],
@@ -70721,7 +70721,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "originalPrice": 40000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -72869,7 +72869,7 @@
       "status": "RELEASED",
       "releaseDate": "2022-10-30",
       "isWednesdayRelease": false,
-      "currentPrice": 16000,
+      "currentPrice": 32000,
       "authors": [
         "Tomohito ODA"
       ],
@@ -72885,7 +72885,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "originalPrice": 32000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -73060,7 +73060,7 @@
       "status": "RELEASED",
       "releaseDate": "2022-10-23",
       "isWednesdayRelease": false,
-      "currentPrice": 29250,
+      "currentPrice": 45000,
       "authors": [
         "Riichiro Inagaki"
       ],
@@ -73076,7 +73076,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "originalPrice": 45000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -78480,7 +78480,7 @@
       "status": "RELEASED",
       "releaseDate": "2021-09-22",
       "isWednesdayRelease": true,
-      "currentPrice": 21000,
+      "currentPrice": 42000,
       "authors": [
         "Seimaru Amagi & Fumiya Sato"
       ],
@@ -78496,7 +78496,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "originalPrice": 42000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -93862,7 +93862,7 @@
       "availability": "AVAILABLE",
       "releaseDate": "2023-05-17",
       "isWednesdayRelease": false,
-      "currentPrice": 20800,
+      "currentPrice": 32000,
       "originalPrice": 32000,
       "authors": [
         "One & Yusuke Murata"
@@ -97512,10 +97512,10 @@
       "publisherShortName": "Elex Media",
       "coverImage": "",
       "status": "RELEASED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2019-12-23",
       "isWednesdayRelease": false,
-      "currentPrice": 26000,
+      "currentPrice": 40000,
       "originalPrice": 40000,
       "authors": [
         "Negi Haruba"
@@ -102457,7 +102457,7 @@
       "publisherShortName": "PGI",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/z0zdre9sh0.jpg",
       "status": "PREORDER",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2026-12-02",
       "isWednesdayRelease": true,
       "currentPrice": 69500,
@@ -104261,7 +104261,7 @@
       "categorySlugs": "buku/komik/manga/olahraga-1",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/mg-4m-wd-s.jpg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2026-11-30",
       "isWednesdayRelease": false,
       "currentPrice": 75000,
@@ -104679,7 +104679,7 @@
       "categorySlugs": "buku/komik/manga/petualangan",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/z-0z253lxe.jpg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2026-12-07",
       "isWednesdayRelease": false,
       "currentPrice": 69500,
@@ -104717,7 +104717,7 @@
       "categorySlugs": "buku/komik/manga/olahraga-1",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/8l-kl9e9uk.jpg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2026-12-07",
       "isWednesdayRelease": false,
       "currentPrice": 69500,
@@ -104755,7 +104755,7 @@
       "categorySlugs": "buku/komik/horor-supernatural",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/0v-inov-81.jpg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2026-12-07",
       "isWednesdayRelease": false,
       "currentPrice": 69500,
@@ -104831,7 +104831,7 @@
       "categorySlugs": "buku/komik/manga/fantasi-1",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/-3-na44m-t.jpg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2026-12-10",
       "isWednesdayRelease": false,
       "currentPrice": 85000,
@@ -104869,7 +104869,7 @@
       "categorySlugs": "buku/komik/manga/fantasi-1",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/-ckc3ightv.jpg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2026-12-10",
       "isWednesdayRelease": false,
       "currentPrice": 85000,
@@ -104907,7 +104907,7 @@
       "categorySlugs": "buku/komik/manga/fantasi-1",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/c9v65agreo.jpg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2026-12-10",
       "isWednesdayRelease": false,
       "currentPrice": 85000,
@@ -104921,6 +104921,44 @@
       "isbn13": "9786347811622",
       "synopsis": "\"Selamatkan dunia ini... para kesatria sihir legendaris...\"\n\nHikaru Shido, Umi Ryuzaki, dan Fuu Hooji yang baru saja bertemu satu sama lain dalam karyawisata ke Menara Tokyo tiba-tiba terlempar ke dunia lain bernama Cefiro, berkat panggilan seorang gadis kecil yang muncul di tengah cahaya terang-benderang. Ketiga gadis tersebut kemudian diberitahu penyihir bernama Guru Clef, bahwa mereka ditugaskan sebagai Kesatria Sihir Legendaris untuk menyelamatkan dunia dari kehancuran.\n\nMampukah ketiga gadis itu melaksanakan tugas mereka, lalu kembali ke Tokyo!? Selagi mereka menempa masa depan dengan kekuatan hati yang mempercayai teman seperjuangan, kebenaran yang mengejutkan pun terkuak! Kisah bagian satu berakhir di jilid ini!\n\nKeunggulan Buku:\n\nKarya CLAMP, komikus legendaris Jepang\n\nSalah satu karya CLAMP yang populer secara global\n\nKomik premium pertama PGI, yang menggunakan fancy paper untuk cover dan jaket\n\nSudah dianimasikan pada tahun 1996-1997 dan di-remake pada tahun 2026",
       "gramediaUrl": "https://www.gramedia.com/products/magic-knight-rayearth-vol-1",
+      "classificationStatus": "ACCEPTED",
+      "classificationConfidence": 0.95,
+      "classificationReason": "Verified Manga from PGI",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null
+    },
+    {
+      "id": "pub_gokurakugai_vol_6_special_set",
+      "slug": "gokurakugai-vol-6-special-set",
+      "title": "Gokurakugai Vol. 6 – Special Set",
+      "originalTitle": "Gokurakugai",
+      "seriesId": "ser_gokurakugai",
+      "seriesName": "Gokurakugai",
+      "volume": 6,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "publisherShortName": "PGI",
+      "imprint": null,
+      "categorySlugs": "buku/komik/manga/petualangan",
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/oo7it560kr.jpg",
+      "status": "PREORDER",
+      "availability": "OUT_OF_STOCK",
+      "releaseDate": "2027-01-27",
+      "isWednesdayRelease": true,
+      "currentPrice": 265000,
+      "originalPrice": 265000,
+      "authors": [
+        "Yuto Sano"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "isbn13": "",
+      "synopsis": "Nei kehilangan kesadaran akibat pertarungan sengit di ‘wastu berhantu’. Di alam bawah sadarnya, sebuah ingatan masa lalu tak mengenakkan datang dan pergi...\n\nAkibat dendamnya terhadap si maga mati remuk, Shizuka, yang telah merenggut segala yang ia miliki, Nei hampir hilang akal. Alma pun harus melakukan sesuatu...\n\nSementara itu, salah satu anggota ‘keluarga’ dari pihak Yomi mulai bergerak. Kegilaan baru pun mendekati Saragi!\n\nKeunggulan Buku:\n\nKomik bertema aksi dan supernatural yang dibalut dengan ilustrasi memukau.\n\nDesain karakter unik dan menawan yang sangat memanjakan mata, serta watak para tokoh yang mudah disukai banyak kalangan.\n\nPosisi ke-9 di 2023 Next Manga Award, posisi ke-5 Recommended Comics of 2024 Chosen by Nationwide Bookstore Employees, dan posisi ke-7 Best Selling New Manga 2022.\n\nSalah satu judul komik yang adaptasi animenya sangat ditunggu para pembaca.\n\nYuk, order Gokurakugai 6 Special Set sekarang dan dapatkan:\n\n1 Komik Gokurakugai Vol.6 (bahasa Indonesia)\n\n1 Acrylic Standee\n\n1 Acrylic Keychain\n\n1 Bookmark",
+      "gramediaUrl": "https://www.gramedia.com/products/gokurakugai-vol-6-special-set",
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Verified Manga from PGI",
@@ -109892,7 +109930,7 @@
       "categorySlugs": "buku/komik/manga/fiksi-ilmiah-2",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/ey3ernm-ao.jpg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2026-11-30",
       "isWednesdayRelease": false,
       "currentPrice": 68000,
@@ -109968,7 +110006,7 @@
       "categorySlugs": "buku/komik/manga/olahraga-1",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/c9haieuxr-.jpeg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2026-12-02",
       "isWednesdayRelease": true,
       "currentPrice": 98000,
@@ -114229,14 +114267,15 @@
       "author": "Yuto Sano",
       "type": "MANGA",
       "status": "ONGOING",
-      "totalVolumes": 5,
-      "latestVolume": 5,
+      "totalVolumes": 6,
+      "latestVolume": 6,
       "availableVolumes": [
         1,
         2,
         3,
         4,
-        5
+        5,
+        6
       ],
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/75arugvoo1.jpeg",
@@ -131094,6 +131133,17 @@
       "previousPrice": 69300,
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-05",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_naruto_bind_up_edition_02_1796979490",
+      "bookId": "pub_naruto_bind_up_edition_02",
+      "price": 69300,
+      "currentPrice": 69300,
+      "originalPrice": 99000,
+      "previousPrice": 69300,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-11",
       "source": "gramedia_api_refresh"
     },
     {
@@ -165962,6 +166012,17 @@
       "previousPrice": 37500,
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-01",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_slam_dunk_new_edition_08_1796979515",
+      "bookId": "pub_slam_dunk_new_edition_08",
+      "price": 75000,
+      "currentPrice": 75000,
+      "originalPrice": 75000,
+      "previousPrice": 48750,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-11",
       "source": "gramedia_api_refresh"
     },
     {
@@ -260599,6 +260660,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_doraemon_petualangan_07_terbit_ulang_1796979612",
+      "bookId": "pub_doraemon_petualangan_07_terbit_ulang",
+      "price": 16000,
+      "currentPrice": 16000,
+      "originalPrice": 32000,
+      "previousPrice": 16000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-11",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_akasha_ito_junji_compilation_07_headless_sculpture_init",
       "bookId": "pub_akasha_ito_junji_compilation_07_headless_sculpture",
       "price": 71250,
@@ -273482,6 +273554,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_the_summer_hikaru_died_3_1796979631",
+      "bookId": "pub_the_summer_hikaru_died_3",
+      "price": 58500,
+      "currentPrice": 58500,
+      "originalPrice": 65000,
+      "previousPrice": 62550,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-11",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_so_im_a_spider_so_what_3_init",
       "bookId": "pub_so_im_a_spider_so_what_3",
       "price": 58500,
@@ -279802,6 +279885,17 @@
       "previousPrice": 22500,
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-01",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_delicious_in_dungeon_05_1796979641",
+      "bookId": "pub_delicious_in_dungeon_05",
+      "price": 45000,
+      "currentPrice": 45000,
+      "originalPrice": 45000,
+      "previousPrice": 29250,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-11",
       "source": "gramedia_api_refresh"
     },
     {
@@ -336500,6 +336594,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_level_comic_tokyo_revengers_07_1796979712",
+      "bookId": "pub_level_comic_tokyo_revengers_07",
+      "price": 40000,
+      "currentPrice": 40000,
+      "originalPrice": 40000,
+      "previousPrice": 26000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-11",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_akasha_wotakoi_love_is_hard_for_otaku_11_init",
       "bookId": "pub_akasha_wotakoi_love_is_hard_for_otaku_11",
       "price": 53100,
@@ -345588,6 +345693,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_komi_sulit_berkomunikasi_14_1796979723",
+      "bookId": "pub_komi_sulit_berkomunikasi_14",
+      "price": 32000,
+      "currentPrice": 32000,
+      "originalPrice": 32000,
+      "previousPrice": 16000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-11",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_kaguya_sama_love_is_war_11_init",
       "bookId": "pub_kaguya_sama_love_is_war_11",
       "price": 40500,
@@ -346395,6 +346511,17 @@
       "previousPrice": 22500,
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-01",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_dr_stone_02_1796979724",
+      "bookId": "pub_dr_stone_02",
+      "price": 45000,
+      "currentPrice": 45000,
+      "originalPrice": 45000,
+      "previousPrice": 29250,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-11",
       "source": "gramedia_api_refresh"
     },
     {
@@ -370457,6 +370584,17 @@
       "previousPrice": 21000,
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-05",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_kindaichi_37_tahun_06_1796979752",
+      "bookId": "pub_kindaichi_37_tahun_06",
+      "price": 42000,
+      "currentPrice": 42000,
+      "originalPrice": 42000,
+      "previousPrice": 21000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-11",
       "source": "gramedia_api_refresh"
     },
     {
@@ -447735,6 +447873,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_one_punch_man_24_1796979817",
+      "bookId": "pub_one_punch_man_24",
+      "price": 32000,
+      "currentPrice": 32000,
+      "originalPrice": 32000,
+      "previousPrice": 20800,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-11",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_level_comic_jojos_bizarre_adventure_03__part_1_phantom_blood_init",
       "bookId": "pub_level_comic_jojos_bizarre_adventure_03__part_1_phantom_blood",
       "price": 52000,
@@ -461761,6 +461910,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_the_quintessential_quintuplets_01_1796979835",
+      "bookId": "pub_the_quintessential_quintuplets_01",
+      "price": 40000,
+      "currentPrice": 40000,
+      "originalPrice": 40000,
+      "previousPrice": 26000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-11",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_the_quintessential_quintuplets_02_init",
       "bookId": "pub_the_quintessential_quintuplets_02",
       "price": 26000,
@@ -469110,6 +469270,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_the_summer_hikaru_died_9_1796979988",
+      "bookId": "pub_the_summer_hikaru_died_9",
+      "price": 69500,
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "previousPrice": 69500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-11",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_one_piece_44_2026_init",
       "bookId": "pub_one_piece_44_2026",
       "price": 45000,
@@ -470358,6 +470529,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_yowamushi_pedal_go_26_1796979988",
+      "bookId": "pub_yowamushi_pedal_go_26",
+      "price": 75000,
+      "currentPrice": 75000,
+      "originalPrice": 75000,
+      "previousPrice": 75000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-11",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_akasha_chiruran_shinsengumi_16_init",
       "bookId": "pub_akasha_chiruran_shinsengumi_16",
       "price": 50000,
@@ -470428,6 +470610,17 @@
       "originalPrice": 68000,
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-11-30",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_movie_doraemon_nobitas_earth_symphony_1796979988",
+      "bookId": "pub_movie_doraemon_nobitas_earth_symphony",
+      "price": 68000,
+      "currentPrice": 68000,
+      "originalPrice": 68000,
+      "previousPrice": 68000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-11",
       "source": "gramedia_api"
     },
     {
@@ -470556,6 +470749,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_blue_lock_before_the_battle_chigiri_reo_rin_1796979988",
+      "bookId": "pub_blue_lock_before_the_battle_chigiri_reo_rin",
+      "price": 98000,
+      "currentPrice": 98000,
+      "originalPrice": 98000,
+      "previousPrice": 98000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-11",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_the_one_within_the_villainess_vol_2_init",
       "bookId": "pub_the_one_within_the_villainess_vol_2",
       "price": 69500,
@@ -470596,6 +470800,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_kill_blue_5_1796979988",
+      "bookId": "pub_kill_blue_5",
+      "price": 69500,
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "previousPrice": 69500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-11",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_blue_lock_35_init",
       "bookId": "pub_blue_lock_35",
       "price": 69500,
@@ -470606,6 +470821,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_blue_lock_35_1796979988",
+      "bookId": "pub_blue_lock_35",
+      "price": 69500,
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "previousPrice": 69500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-11",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_divine_incursions_vol_2_init",
       "bookId": "pub_divine_incursions_vol_2",
       "price": 69500,
@@ -470613,6 +470839,17 @@
       "originalPrice": 69500,
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-07",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_divine_incursions_vol_2_1796979988",
+      "bookId": "pub_divine_incursions_vol_2",
+      "price": 69500,
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "previousPrice": 69500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-11",
       "source": "gramedia_api"
     },
     {
@@ -470647,6 +470884,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_magic_knight_rayearth_vol_3_1796979988",
+      "bookId": "pub_magic_knight_rayearth_vol_3",
+      "price": 85000,
+      "currentPrice": 85000,
+      "originalPrice": 85000,
+      "previousPrice": 85000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-11",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_magic_knight_rayearth_vol_2_init",
       "bookId": "pub_magic_knight_rayearth_vol_2",
       "price": 85000,
@@ -470654,6 +470902,17 @@
       "originalPrice": 85000,
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-10",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_magic_knight_rayearth_vol_2_1796979988",
+      "bookId": "pub_magic_knight_rayearth_vol_2",
+      "price": 85000,
+      "currentPrice": 85000,
+      "originalPrice": 85000,
+      "previousPrice": 85000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-11",
       "source": "gramedia_api"
     },
     {
@@ -470665,9 +470924,50 @@
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-10",
       "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_magic_knight_rayearth_vol_1_1796979988",
+      "bookId": "pub_magic_knight_rayearth_vol_1",
+      "price": 85000,
+      "currentPrice": 85000,
+      "originalPrice": 85000,
+      "previousPrice": 85000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-11",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_gokurakugai_vol_6_special_set_init",
+      "bookId": "pub_gokurakugai_vol_6_special_set",
+      "price": 265000,
+      "currentPrice": 265000,
+      "originalPrice": 265000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2027-01-27",
+      "source": "gramedia_api"
     }
   ],
   "syncRuns": [
+    {
+      "id": "sync_1796979988",
+      "startedAt": "2026-12-11T08:56:04.000Z",
+      "finishedAt": "2026-12-11T09:06:28.000Z",
+      "sources": [
+        "Elex Media",
+        "m&c!",
+        "PGI"
+      ],
+      "pagesFetched": 24,
+      "productsFetched": 1520,
+      "productsAccepted": 1321,
+      "productsRejected": 628,
+      "productsUpdated": 841,
+      "productsInserted": 3,
+      "duplicatesResolved": 0,
+      "errors": [],
+      "durationMs": 624108,
+      "success": true
+    },
     {
       "id": "sync_1796908978",
       "startedAt": "2026-12-10T13:14:16.000Z",
@@ -471046,26 +471346,6 @@
       "duplicatesResolved": 0,
       "errors": [],
       "durationMs": 488991,
-      "success": true
-    },
-    {
-      "id": "sync_1795908787",
-      "startedAt": "2026-11-28T23:24:37.000Z",
-      "finishedAt": "2026-11-28T23:33:07.000Z",
-      "sources": [
-        "Elex Media",
-        "m&c!",
-        "PGI"
-      ],
-      "pagesFetched": 24,
-      "productsFetched": 1520,
-      "productsAccepted": 1320,
-      "productsRejected": 624,
-      "productsUpdated": 846,
-      "productsInserted": 2,
-      "duplicatesResolved": 0,
-      "errors": [],
-      "durationMs": 510741,
       "success": true
     }
   ]
