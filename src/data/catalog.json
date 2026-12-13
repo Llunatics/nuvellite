@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-12T21:49:14.000Z",
+  "lastUpdated": "2026-12-13T12:03:56.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -48876,7 +48876,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "originalPrice": 110000,
       "isBindUp": true,
       "bindUpKind": "CURATED",
@@ -49012,7 +49012,7 @@
       "status": "RELEASED",
       "releaseDate": "2023-11-08",
       "isWednesdayRelease": true,
-      "currentPrice": 92400,
+      "currentPrice": 77000,
       "authors": [
         "Yoshiyuki Sadamoto/khara/ Gainax"
       ],
@@ -49029,7 +49029,7 @@
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
       "availability": "AVAILABLE",
-      "originalPrice": 132000,
+      "originalPrice": 110000,
       "isBindUp": true,
       "bindUpKind": "CURATED",
       "bindUpLabel": "Collector's Edition"
@@ -66604,7 +66604,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "originalPrice": 42000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -94435,7 +94435,7 @@
       "publisherShortName": "Elex Media",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/rr-litrc8v.jpg",
       "status": "RELEASED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2025-11-17",
       "isWednesdayRelease": false,
       "currentPrice": 59500,
@@ -259847,6 +259847,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_akasha__neon_genesis_evangelion__collectors_edition_06_1797163061",
+      "bookId": "pub_akasha__neon_genesis_evangelion__collectors_edition_06",
+      "price": 77000,
+      "currentPrice": 77000,
+      "originalPrice": 110000,
+      "previousPrice": 77000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-13",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_akasha__neon_genesis_evangelion__collectors_edition_05_edisi_revisi_init",
       "bookId": "pub_akasha__neon_genesis_evangelion__collectors_edition_05_edisi_revisi",
       "price": 99000,
@@ -260305,6 +260316,17 @@
       "previousPrice": 77000,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-12",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_akasha_neon_genesis_evangelion_collectors_edition_02_1797163062",
+      "bookId": "pub_akasha_neon_genesis_evangelion_collectors_edition_02",
+      "price": 77000,
+      "currentPrice": 77000,
+      "originalPrice": 110000,
+      "previousPrice": 92400,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-13",
       "source": "gramedia_api_refresh"
     },
     {
@@ -325904,6 +325926,17 @@
       "previousPrice": 12600,
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-01",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_kindaichi_37_tahun_12_1797163146",
+      "bookId": "pub_kindaichi_37_tahun_12",
+      "price": 21000,
+      "currentPrice": 21000,
+      "originalPrice": 42000,
+      "previousPrice": 21000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-13",
       "source": "gramedia_api_refresh"
     },
     {
@@ -461288,6 +461321,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_level_comic_jojos_bizarre_adventure_17__part_3_stardust_crusaders_1797163272",
+      "bookId": "pub_level_comic_jojos_bizarre_adventure_17__part_3_stardust_crusaders",
+      "price": 59500,
+      "currentPrice": 59500,
+      "originalPrice": 85000,
+      "previousPrice": 59500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-13",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_level_comic_jojos_bizarre_adventure_18__part_4_diamond_is_unbreakable_init",
       "bookId": "pub_level_comic_jojos_bizarre_adventure_18__part_4_diamond_is_unbreakable",
       "price": 63750,
@@ -482026,6 +482070,26 @@
   ],
   "syncRuns": [
     {
+      "id": "sync_1797163436",
+      "startedAt": "2026-12-13T11:53:40.000Z",
+      "finishedAt": "2026-12-13T12:03:56.000Z",
+      "sources": [
+        "Elex Media",
+        "m&c!",
+        "PGI"
+      ],
+      "pagesFetched": 24,
+      "productsFetched": 1520,
+      "productsAccepted": 1321,
+      "productsRejected": 628,
+      "productsUpdated": 842,
+      "productsInserted": 2,
+      "duplicatesResolved": 0,
+      "errors": [],
+      "durationMs": 615891,
+      "success": true
+    },
+    {
       "id": "sync_1797112154",
       "startedAt": "2026-12-12T21:39:03.000Z",
       "finishedAt": "2026-12-12T21:49:14.000Z",
@@ -482403,26 +482467,6 @@
       "duplicatesResolved": 0,
       "errors": [],
       "durationMs": 582274,
-      "success": true
-    },
-    {
-      "id": "sync_1795996345",
-      "startedAt": "2026-11-29T23:43:56.000Z",
-      "finishedAt": "2026-11-29T23:52:25.000Z",
-      "sources": [
-        "Elex Media",
-        "m&c!",
-        "PGI"
-      ],
-      "pagesFetched": 24,
-      "productsFetched": 1520,
-      "productsAccepted": 1320,
-      "productsRejected": 624,
-      "productsUpdated": 846,
-      "productsInserted": 2,
-      "duplicatesResolved": 0,
-      "errors": [],
-      "durationMs": 508938,
       "success": true
     }
   ]
