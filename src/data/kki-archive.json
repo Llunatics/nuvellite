@@ -4472,11 +4472,11 @@
   "mangaupdatesUrl": "https://www.mangaupdates.com/series/org2ez4/vs-otokonoko-3",
   "pranala": "https://www.mncgramedia.id/books/1361/anti-boys-tamat",
   "notes": null,
-  "pranalaStatus": "miss",
   "mu": {
    "status": "blocked",
    "fetchedAt": "2026-12-11"
-  }
+  },
+  "pranalaStatus": "miss"
  },
  {
   "id": "kki_anti-chocolate",
@@ -4576,7 +4576,11 @@
   "publisherJp": "BB Comics",
   "mangaupdatesUrl": "https://www.mangaupdates.com/series/9jr0exk/anuki",
   "pranala": null,
-  "notes": null
+  "notes": null,
+  "mu": {
+   "status": "blocked",
+   "fetchedAt": "2026-12-15"
+  }
  },
  {
   "id": "kki_anything-and-something",
@@ -4598,7 +4602,11 @@
   "publisherJp": "Enterbrain",
   "mangaupdatesUrl": "https://www.mangaupdates.com/series/3mvjn3s/kaoru-mori-shuuishuu",
   "pranala": null,
-  "notes": "Kumpulan Short-story, Trivia referensi seri buatan Kaoru Mori, ilustrasi"
+  "notes": "Kumpulan Short-story, Trivia referensi seri buatan Kaoru Mori, ilustrasi",
+  "mu": {
+   "status": "blocked",
+   "fetchedAt": "2026-12-15"
+  }
  },
  {
   "id": "kki_anything-for-you",
@@ -4622,7 +4630,11 @@
   "pranala": "https://www.mncgramedia.id/books/1594/anything-for-you",
   "notes": null,
   "pranalaCover": "https://media.mncgramedia.id/images/books/1594/9786022662563_1678952226.jpg",
-  "pranalaCoverSource": "https://www.mncgramedia.id/books/1594/anything-for-you"
+  "pranalaCoverSource": "https://www.mncgramedia.id/books/1594/anything-for-you",
+  "mu": {
+   "status": "blocked",
+   "fetchedAt": "2026-12-15"
+  }
  },
  {
   "id": "kki_aoba-bicycle-shop",
@@ -4644,7 +4656,11 @@
   "publisherJp": "Shonen Gahosha",
   "mangaupdatesUrl": "https://www.mangaupdates.com/series/pwngzf7/aoba-jitenshaten",
   "pranala": null,
-  "notes": null
+  "notes": null,
+  "mu": {
+   "status": "blocked",
+   "fetchedAt": "2026-12-15"
+  }
  },
  {
   "id": "kki_aoizaka-baseball-club",
