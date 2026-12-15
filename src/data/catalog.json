@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-14T03:31:02.000Z",
+  "lastUpdated": "2026-12-15T00:50:08.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -10355,7 +10355,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "originalPrice": 65000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -34990,7 +34990,7 @@
       "status": "RELEASED",
       "releaseDate": "2025-11-14",
       "isWednesdayRelease": false,
-      "currentPrice": 58500,
+      "currentPrice": 62550,
       "authors": [
         "Yuto Sano"
       ],
@@ -35018,8 +35018,8 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
-      "originalPrice": 65000,
+      "availability": "AVAILABLE",
+      "originalPrice": 69500,
       "isBindUp": false,
       "bindUpKind": null,
       "bindUpLabel": null,
@@ -49012,7 +49012,7 @@
       "status": "RELEASED",
       "releaseDate": "2023-11-08",
       "isWednesdayRelease": true,
-      "currentPrice": 77000,
+      "currentPrice": 92400,
       "authors": [
         "Yoshiyuki Sadamoto/khara/ Gainax"
       ],
@@ -49029,7 +49029,7 @@
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
       "availability": "AVAILABLE",
-      "originalPrice": 110000,
+      "originalPrice": 132000,
       "isBindUp": true,
       "bindUpKind": "CURATED",
       "bindUpLabel": "Collector's Edition"
@@ -80039,7 +80039,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "originalPrice": 40000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -95168,7 +95168,7 @@
       "publisherShortName": "Elex Media",
       "coverImage": "",
       "status": "RELEASED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2020-02-12",
       "isWednesdayRelease": false,
       "currentPrice": 20000,
@@ -99857,7 +99857,7 @@
       "publisherShortName": "PGI",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/gnutasm-2e.jpeg",
       "status": "PUBLISHED",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "releaseDate": "2026-07-23",
       "isWednesdayRelease": false,
       "currentPrice": 58500,
@@ -104967,6 +104967,44 @@
       "bindUpLabel": null
     },
     {
+      "id": "pub_vagabond_bind_up_vol_04",
+      "slug": "vagabond-bind-up-vol-04",
+      "title": "Vagabond Bind Up Vol. 04",
+      "originalTitle": "Vagabond Bind Up",
+      "seriesId": "ser_vagabond-bind-up",
+      "seriesName": "Vagabond Bind Up",
+      "volume": 4,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_elex",
+      "publisherName": "Elex Media Komputindo",
+      "publisherShortName": "Elex Media",
+      "imprint": null,
+      "categorySlugs": "buku/komik/manga/petualangan",
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/uod4b25vbp.jfif",
+      "status": "PREORDER",
+      "availability": "OUT_OF_STOCK",
+      "releaseDate": "2026-12-30",
+      "isWednesdayRelease": true,
+      "currentPrice": 138000,
+      "originalPrice": 138000,
+      "authors": [
+        "Inoue Takehiko"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "isbn13": "9786230081163",
+      "synopsis": "Musashi dan Inshun kembali berduel. Rasa takut akan kematian tidak bisa dihindari. Saat perasaan itu bisa diredam, dalam diri Musashi terjadi suatu perubahan. Sementara itu, Inshun menyadari bahwa ilmu bela diri bukan sekedar teknik mengalahkan musuh, tapi juga ujian mental penaklukan diri sendiri. Dan kali ini, ia merasakan perubahan dalam diri Musashi. Akhirnya duel hidup dan mati antara mereka berdua mencapai klimaksnya!\n\nSelling Point:\n\n- Diangkat dari novel Musashi karya Eiji Yoshikawa, tentang pendekar pedang paling legendaris di Jepang.\n\n- Salah satu manga dengan artwork terbaik sepanjang masa.\n\n- Manga ini terkenal dengan karya seni yang luar biasa dan eksplorasi mendalam tentang filosofi samurai dan pencarian jati diri.",
+      "gramediaUrl": "https://www.gramedia.com/products/vagabond-bind-up-vol-04",
+      "classificationStatus": "ACCEPTED",
+      "classificationConfidence": 0.95,
+      "classificationReason": "Verified Manga from Elex Media",
+      "isBindUp": true,
+      "bindUpKind": "BIND_UP",
+      "bindUpLabel": "Bind Up"
+    },
+    {
       "id": "pub_akasha_mountain_ghost_stories",
       "slug": "akasha-mountain-ghost-stories",
       "title": "Akasha : Mountain Ghost Stories",
@@ -109918,7 +109956,7 @@
       "slug": "movie-doraemon-nobitas-earth-symphony",
       "title": "Movie Doraemon: Nobita's Earth Symphony",
       "originalTitle": "Movie Doraemon: Nobita's Earth Symphony",
-      "seriesId": "ser_doraemon-nobitas-earth-symphony",
+      "seriesId": "ser_doraemon-nobitas-earth-symphony-movie",
       "seriesName": "Doraemon: Nobita's Earth Symphony Movie",
       "volume": null,
       "category": "Manga",
@@ -110023,6 +110061,44 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Verified Manga from PGI",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null
+    },
+    {
+      "id": "pub_light_novel_doraemon_nobitas_earth_symphony",
+      "slug": "light-novel-doraemon-nobitas-earth-symphony",
+      "title": "Light Novel: Doraemon Nobita`s Earth Symphony",
+      "originalTitle": "Doraemon Nobita`s Earth Symphony",
+      "seriesId": "ser_doraemon-nobitas-earth-symphony-ln",
+      "seriesName": "Doraemon: Nobita's Earth Symphony (Novel)",
+      "volume": null,
+      "category": "Light Novel",
+      "format": "LIGHT_NOVEL",
+      "publisherId": "pub_elex",
+      "publisherName": "Elex Media Komputindo",
+      "publisherShortName": "Elex Media",
+      "imprint": null,
+      "categorySlugs": "buku/komik/manga/novel-6",
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/gmn3ln3-tr.jpg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "releaseDate": "2026-12-14",
+      "isWednesdayRelease": false,
+      "currentPrice": 85000,
+      "originalPrice": 85000,
+      "authors": [
+        "Fujiko F. Fujio"
+      ],
+      "genres": [
+        "Light Novel"
+      ],
+      "isbn13": "9786230080951",
+      "synopsis": "Saat sedang latihan rekorder karena sebentar lagi akan ada resital sekolah, seorang anak perempuan misterius yang memiliki suara indah muncul di depan Nobita. Anak perempuan bernama Micca itu menyukai bunyi rekorder Nobita yang konyol dan mengundang rombongan Doraemon ke Aula Agung Farre tempat ia tinggal. Aula Agung dalam keadaan tertidur akibat kekurangan energi, oleh karena itu Micca mencari Virtuoso—eksper musik—yang akan melakukan pertunjukan musik bersamanya demi membangunkan Aula Agung dengan energi musik. Rombongan Doraemon pun melantunkan musik bersama Micca dan pelan-pelan membangunkan Aula Agung, tetapi….\n\nSelling Point:\n\n1. Tema yang segar dan unik. Berbeda dengan tema petualangan fiksi ilmiah (sci-fi) tradisional Doraemon, cerita kali ini membawa konsep baru yang menyegarkan, yaitu dunia musik.\n\n2. Kualitas narasi seri ini sangat terjamin karena ditulis oleh penulis skenario papan atas Jepang.\n\n3. Pesan universal yang menyentuh hati untuk pembaca. Mengusung pesan moral yang mendalam tentang persahabatan, kerja sama tim, dan bagaimana musik dapat menyatukan perbedaan di alam semesta.",
+      "gramediaUrl": "https://www.gramedia.com/products/light-novel-doraemon-nobitas-earth-symphony",
+      "classificationStatus": "ACCEPTED",
+      "classificationConfidence": 0.95,
+      "classificationReason": "Verified Light Novel from Elex Media",
       "isBindUp": false,
       "bindUpKind": null,
       "bindUpLabel": null
@@ -113236,8 +113312,25 @@
       "description": "Kisah nyata seorang komikus muda yang sangat menyukai Doraemon dan Fujiko F. Fujio, komikus yang menciptakan Doraemon. Komikus muda ini banyak belajar dari tokoh idolanya dengan bekerja sebagai asisten Fujiko F. Fujio.\n\nSelling Point:\n\nKisah ini menceritakan kisah Shintaro Mugiwara yang ingin menjadi komikus legendaris seperti Fujiko F. Fujio.\n\n*****\n\nDi antara jenis buku lainnya, komik memang disukai oleh semua kalangan mulai dari anak kecil hingga orang dewasa. Alasan komik lebih disukai oleh banyak orang karena disajikan dengan penuh dengan gambar dan cerita yang mengasyikan sehingga mampu menghilangkan rasa bosan di kala waktu senggang.\n\nKomik seringkali dijadikan sebagai koleksi dan diburu oleh penggemarnya karena serinya yang cukup terkenal dan kepopulerannya terus berlanjut sampai saat ini. Dalam memilih jenis komik, ada baiknya perhatikan terlebih dahulu ringkasan cerita komik di sampul bagian belakang sehingga sesuai dengan preferensi pribadi pembaca.\n\nProfil Penulis:\n\nShintaro Mugiwara (むぎわら しんたろう) adalah seorang mangaka (penulis dan ilustrator komik Jepang) yang lahir pada 12 Juli 1968 di Tokyo, Jepang. Beliau dikenal karena karya-karyanya yang populer seperti:\n\nDorabase: Seri manga tentang baseball yang menggunakan robot.\n\nBaseball Star Metman: Seri manga tentang baseball yang telah diadaptasi ke dalam bahasa Indonesia.\n\nTsuri Spirits: Seri manga tentang memancing yang telah diadaptasi menjadi anime dan video game.\n\nKarya-karyanya sering kali bertemakan olahraga dan ditujukan untuk pembaca muda. Manga-manga Shintaro Mugiwara dikenal karena ceritanya yang seru, karakter-karakter yang menarik, dan gaya gambar yang khas."
     },
     {
-      "id": "ser_doraemon-nobitas-earth-symphony",
-      "slug": "doraemon-nobitas-earth-symphony",
+      "id": "ser_doraemon-nobitas-earth-symphony-ln",
+      "slug": "doraemon-nobitas-earth-symphony-ln",
+      "name": "Doraemon: Nobita's Earth Symphony (Novel)",
+      "originalTitle": "Doraemon: Nobita's Earth Symphony (Novel)",
+      "publisherId": "pub_elex",
+      "publisherName": "Elex Media Komputindo",
+      "author": "Fujiko F. Fujio",
+      "type": "LIGHT_NOVEL",
+      "status": "ONGOING",
+      "totalVolumes": 1,
+      "latestVolume": 1,
+      "availableVolumes": [],
+      "missingVolumes": [],
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/gmn3ln3-tr.jpg",
+      "description": "Saat sedang latihan rekorder karena sebentar lagi akan ada resital sekolah, seorang anak perempuan misterius yang memiliki suara indah muncul di depan Nobita. Anak perempuan bernama Micca itu menyukai bunyi rekorder Nobita yang konyol dan mengundang rombongan Doraemon ke Aula Agung Farre tempat ia tinggal. Aula Agung dalam keadaan tertidur akibat kekurangan energi, oleh karena itu Micca mencari Virtuoso—eksper musik—yang akan melakukan pertunjukan musik bersamanya demi membangunkan Aula Agung dengan energi musik. Rombongan Doraemon pun melantunkan musik bersama Micca dan pelan-pelan membangunkan Aula Agung, tetapi….\n\nSelling Point:\n\n1. Tema yang segar dan unik. Berbeda dengan tema petualangan fiksi ilmiah (sci-fi) tradisional Doraemon, cerita kali ini membawa konsep baru yang menyegarkan, yaitu dunia musik.\n\n2. Kualitas narasi seri ini sangat terjamin karena ditulis oleh penulis skenario papan atas Jepang.\n\n3. Pesan universal yang menyentuh hati untuk pembaca. Mengusung pesan moral yang mendalam tentang persahabatan, kerja sama tim, dan bagaimana musik dapat menyatukan perbedaan di alam semesta."
+    },
+    {
+      "id": "ser_doraemon-nobitas-earth-symphony-movie",
+      "slug": "doraemon-nobitas-earth-symphony-movie",
       "name": "Doraemon: Nobita's Earth Symphony Movie",
       "originalTitle": "Doraemon: Nobita's Earth Symphony Movie",
       "publisherId": "pub_elex",
@@ -122425,12 +122518,13 @@
       "author": "Inoue Takehiko",
       "type": "MANGA",
       "status": "ONGOING",
-      "totalVolumes": 3,
-      "latestVolume": 3,
+      "totalVolumes": 4,
+      "latestVolume": 4,
       "availableVolumes": [
         1,
         2,
-        3
+        3,
+        4
       ],
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/-3053dnn0o.jpeg",
@@ -157070,6 +157164,17 @@
       "previousPrice": 58500,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-14",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_wistoria_wand_and_sword_vol_11_1797295807",
+      "bookId": "pub_wistoria_wand_and_sword_vol_11",
+      "price": 58500,
+      "currentPrice": 58500,
+      "originalPrice": 65000,
+      "previousPrice": 58500,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-15",
       "source": "gramedia_api"
     },
     {
@@ -215943,6 +216048,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_gokurakugai_vol_4_1797295807",
+      "bookId": "pub_gokurakugai_vol_4",
+      "price": 62550,
+      "currentPrice": 62550,
+      "originalPrice": 69500,
+      "previousPrice": 58500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-15",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_ichi_the_witch_01_init",
       "bookId": "pub_ichi_the_witch_01",
       "price": 40500,
@@ -260360,6 +260476,17 @@
       "previousPrice": 92400,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-13",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_akasha_neon_genesis_evangelion_collectors_edition_02_1797295509",
+      "bookId": "pub_akasha_neon_genesis_evangelion_collectors_edition_02",
+      "price": 92400,
+      "currentPrice": 92400,
+      "originalPrice": 132000,
+      "previousPrice": 77000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-15",
       "source": "gramedia_api_refresh"
     },
     {
@@ -384767,6 +384894,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_a_man_his_cat_03_1797295629",
+      "bookId": "pub_a_man_his_cat_03",
+      "price": 20000,
+      "currentPrice": 20000,
+      "originalPrice": 40000,
+      "previousPrice": 20000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-15",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_level_comic_gokushufudo_the_way_of_house_husband_03_init",
       "bookId": "pub_level_comic_gokushufudo_the_way_of_house_husband_03",
       "price": 36000,
@@ -434711,6 +434849,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_100_pacar_yang_sangat_sangat_sangat_sangat_sangat_mencintaimu_12_1797295807",
+      "bookId": "pub_100_pacar_yang_sangat_sangat_sangat_sangat_sangat_mencintaimu_12",
+      "price": 58500,
+      "currentPrice": 58500,
+      "originalPrice": 65000,
+      "previousPrice": 58500,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-15",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_100_pacar_yang_sangat_sangat_sangat_sangat_sangat_mencintaimu_11_init",
       "bookId": "pub_100_pacar_yang_sangat_sangat_sangat_sangat_sangat_mencintaimu_11",
       "price": 58500,
@@ -464689,6 +464838,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_edens_zero_2_1797295680",
+      "bookId": "pub_edens_zero_2",
+      "price": 20000,
+      "currentPrice": 20000,
+      "originalPrice": 40000,
+      "previousPrice": 20000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-15",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_edens_zero_03_init",
       "bookId": "pub_edens_zero_03",
       "price": 26000,
@@ -482748,9 +482908,49 @@
       "availability": "AVAILABLE",
       "observedAt": "2026-12-14",
       "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_vagabond_bind_up_vol_04_init",
+      "bookId": "pub_vagabond_bind_up_vol_04",
+      "price": 138000,
+      "currentPrice": 138000,
+      "originalPrice": 138000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-30",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_light_novel_doraemon_nobitas_earth_symphony_init",
+      "bookId": "pub_light_novel_doraemon_nobitas_earth_symphony",
+      "price": 85000,
+      "currentPrice": 85000,
+      "originalPrice": 85000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-14",
+      "source": "gramedia_api"
     }
   ],
   "syncRuns": [
+    {
+      "id": "sync_1797295808",
+      "startedAt": "2026-12-15T00:41:49.000Z",
+      "finishedAt": "2026-12-15T00:50:08.000Z",
+      "sources": [
+        "Elex Media",
+        "m&c!",
+        "PGI"
+      ],
+      "pagesFetched": 24,
+      "productsFetched": 1520,
+      "productsAccepted": 1321,
+      "productsRejected": 629,
+      "productsUpdated": 841,
+      "productsInserted": 4,
+      "duplicatesResolved": 0,
+      "errors": [],
+      "durationMs": 498545,
+      "success": true
+    },
     {
       "id": "sync_1797219062",
       "startedAt": "2026-12-14T03:21:30.000Z",
@@ -483129,26 +483329,6 @@
       "duplicatesResolved": 0,
       "errors": [],
       "durationMs": 567751,
-      "success": true
-    },
-    {
-      "id": "sync_1796087985",
-      "startedAt": "2026-12-01T01:11:47.000Z",
-      "finishedAt": "2026-12-01T01:19:45.000Z",
-      "sources": [
-        "Elex Media",
-        "m&c!",
-        "PGI"
-      ],
-      "pagesFetched": 24,
-      "productsFetched": 1520,
-      "productsAccepted": 1320,
-      "productsRejected": 624,
-      "productsUpdated": 846,
-      "productsInserted": 2,
-      "duplicatesResolved": 0,
-      "errors": [],
-      "durationMs": 478092,
       "success": true
     }
   ]
