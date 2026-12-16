@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-16T16:54:07.000Z",
+  "lastUpdated": "2026-12-16T23:55:50.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -85406,7 +85406,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "originalPrice": 28000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -411044,6 +411044,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_haikyu_fly_high_volleyball_18_1797465186",
+      "bookId": "pub_haikyu_fly_high_volleyball_18",
+      "price": 8400,
+      "currentPrice": 8400,
+      "originalPrice": 28000,
+      "previousPrice": 8400,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-16",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_my_hero_academia_10_init",
       "bookId": "pub_my_hero_academia_10",
       "price": 40500,
@@ -483411,6 +483422,26 @@
   ],
   "syncRuns": [
     {
+      "id": "sync_1797465350",
+      "startedAt": "2026-12-16T23:46:47.000Z",
+      "finishedAt": "2026-12-16T23:55:50.000Z",
+      "sources": [
+        "Elex Media",
+        "m&c!",
+        "PGI"
+      ],
+      "pagesFetched": 24,
+      "productsFetched": 1520,
+      "productsAccepted": 1322,
+      "productsRejected": 624,
+      "productsUpdated": 861,
+      "productsInserted": 0,
+      "duplicatesResolved": 0,
+      "errors": [],
+      "durationMs": 543271,
+      "success": true
+    },
+    {
       "id": "sync_1797440047",
       "startedAt": "2026-12-16T16:45:13.000Z",
       "finishedAt": "2026-12-16T16:54:07.000Z",
@@ -483788,26 +483819,6 @@
       "duplicatesResolved": 0,
       "errors": [],
       "durationMs": 600184,
-      "success": true
-    },
-    {
-      "id": "sync_1796370154",
-      "startedAt": "2026-12-04T07:33:10.000Z",
-      "finishedAt": "2026-12-04T07:42:34.000Z",
-      "sources": [
-        "Elex Media",
-        "m&c!",
-        "PGI"
-      ],
-      "pagesFetched": 24,
-      "productsFetched": 1520,
-      "productsAccepted": 1320,
-      "productsRejected": 628,
-      "productsUpdated": 839,
-      "productsInserted": 5,
-      "duplicatesResolved": 0,
-      "errors": [],
-      "durationMs": 564332,
       "success": true
     }
   ]

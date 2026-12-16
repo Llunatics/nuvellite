@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-16T16:54:07.000Z",
+  "lastUpdated": "2026-12-16T23:55:50.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -73083,7 +73083,7 @@
       "publisherShortName": "m&c!",
       "coverImage": "https://cdn.gramedia.com/uploads/items/9786024802202_Haikyu_Fly-High-Volleyball-18.jpg",
       "status": "RELEASED",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "currentPrice": 8400,
       "originalPrice": 28000,
       "releaseDate": "2019-05-01",
