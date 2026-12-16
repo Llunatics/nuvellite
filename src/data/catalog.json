@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-16T02:06:20.000Z",
+  "lastUpdated": "2026-12-16T16:54:07.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -103463,7 +103463,7 @@
       "categorySlugs": "buku/komik/manga/horor-1",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/hzxv960cm5.jpg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2026-11-11",
       "isWednesdayRelease": true,
       "currentPrice": 75000,
@@ -482172,6 +482172,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_level_comic_choujin_x_04_1797440047",
+      "bookId": "pub_level_comic_choujin_x_04",
+      "price": 75000,
+      "currentPrice": 75000,
+      "originalPrice": 75000,
+      "previousPrice": 75000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-16",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_master_keaton_special_edition_03_init",
       "bookId": "pub_master_keaton_special_edition_03",
       "price": 138000,
@@ -483400,6 +483411,26 @@
   ],
   "syncRuns": [
     {
+      "id": "sync_1797440047",
+      "startedAt": "2026-12-16T16:45:13.000Z",
+      "finishedAt": "2026-12-16T16:54:07.000Z",
+      "sources": [
+        "Elex Media",
+        "m&c!",
+        "PGI"
+      ],
+      "pagesFetched": 24,
+      "productsFetched": 1520,
+      "productsAccepted": 1322,
+      "productsRejected": 624,
+      "productsUpdated": 861,
+      "productsInserted": 0,
+      "duplicatesResolved": 0,
+      "errors": [],
+      "durationMs": 534395,
+      "success": true
+    },
+    {
       "id": "sync_1797386780",
       "startedAt": "2026-12-16T01:56:51.000Z",
       "finishedAt": "2026-12-16T02:06:20.000Z",
@@ -483777,26 +483808,6 @@
       "duplicatesResolved": 0,
       "errors": [],
       "durationMs": 564332,
-      "success": true
-    },
-    {
-      "id": "sync_1796279426",
-      "startedAt": "2026-12-03T06:22:04.000Z",
-      "finishedAt": "2026-12-03T06:30:26.000Z",
-      "sources": [
-        "Elex Media",
-        "m&c!",
-        "PGI"
-      ],
-      "pagesFetched": 24,
-      "productsFetched": 1520,
-      "productsAccepted": 1320,
-      "productsRejected": 628,
-      "productsUpdated": 839,
-      "productsInserted": 5,
-      "duplicatesResolved": 0,
-      "errors": [],
-      "durationMs": 502209,
       "success": true
     }
   ]

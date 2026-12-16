@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-16T02:06:20.000Z",
+  "lastUpdated": "2026-12-16T16:54:07.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -89003,7 +89003,7 @@
       "imprint": null,
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/hzxv960cm5.jpg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "currentPrice": 75000,
       "originalPrice": 75000,
       "releaseDate": "2026-11-11",
