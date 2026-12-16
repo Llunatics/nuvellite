@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-15T00:50:08.000Z",
+  "lastUpdated": "2026-12-16T02:06:20.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -14156,6 +14156,44 @@
       "categorySlugs": "buku/komik/romansa"
     },
     {
+      "id": "pub_light_novel_alya_sometimes_hides_her_feelings_in_russian_7_special_set",
+      "slug": "light-novel-alya-sometimes-hides-her-feelings-in-russian-7-special-set",
+      "title": "Light Novel: Alya Sometimes Hides Her Feelings in Russian 7 Special Set",
+      "originalTitle": "Alya Sometimes Hides Her Feelings in Russian",
+      "seriesId": "ser_alya-sometimes-hides-her-feelings-in-russian-ln",
+      "seriesName": "Alya Sometimes Hides Her Feeling in Russian (Novel)",
+      "volume": 7,
+      "category": "Light Novel",
+      "format": "LIGHT_NOVEL",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "publisherShortName": "PGI",
+      "imprint": null,
+      "categorySlugs": "buku/komik/manga/romance-2",
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/8c-71-9elt.png",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "releaseDate": "2026-04-29",
+      "isWednesdayRelease": true,
+      "currentPrice": 256500,
+      "originalPrice": 285000,
+      "authors": [
+        "Sunsunsun "
+      ],
+      "genres": [
+        "Light Novel"
+      ],
+      "isbn13": "",
+      "synopsis": "Festival sekolah yang dipenuhi berbagai peristiwa akhirnya berakhir berkat usaha gigih Masachika —\n\nmeskipun orangnya sendiri menyebut kejadian itu sebagai sejarah gelap—dan menjadi lembaran baru bagi Alya-san.\n\nLihat aku lagi, cuma aku. Jadilah pasanganku.\n\nMenyimpan perasaan yang semakin tumbuh di dalam dirinya, Alya-san mulai bergerak maju bersama Masachika menuju ke panggung berikutnya, yakni festival olahraga!\n\nDi tengah itu, sebuah insiden mendekatkan Masachika pada cinta pertamanya—\n\n“Aku ingin kau menghadapi perasaan Alya-chan. Tapi ….”\n\nTiba-tiba, Masha mengakui perasaannya yang sebenarnya. Ketulusannya yang tak terduga membuat hati Masachika berdebar?!\n\nKomedi romantis popular dengan tokoh utama gadis remaja dari Rusia ini mulai memasuki cerita festival olahraga!\n\nKeunggulan :\n\n- Light Novel bertema rom-com best seller di tahun 2024 di Jepang.\n\n- Memiliki karakter-karakter heroin yang menarik, dengan ilustrasi yang memikat.\n\n- Ceritanya yang ringan dan mengundang gelak tawa, dijamin dapat menghibur pembaca.\n\n- Telah diadaptasi menjadi komik yang juga merupakan best seller di Jepang.\n\n- Memiliki adaptasi season 1 anime yang telah tayang pada 2024, dan akan segera disusul dengan penayangan season 2 pada tahun 2025.",
+      "gramediaUrl": "https://www.gramedia.com/products/light-novel-alya-sometimes-hides-her-feelings-in-russian-7-special-set",
+      "classificationStatus": "ACCEPTED",
+      "classificationConfidence": 0.95,
+      "classificationReason": "Verified Light Novel from PGI",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null
+    },
+    {
       "id": "pub_witch_watch_7",
       "slug": "witch-watch-7",
       "title": "Witch Watch 7",
@@ -22813,7 +22851,7 @@
       "status": "RELEASED",
       "releaseDate": "2026-03-09",
       "isWednesdayRelease": false,
-      "currentPrice": 90300,
+      "currentPrice": 64500,
       "authors": [
         "Eiko Mustuhana"
       ],
@@ -64836,7 +64874,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "originalPrice": 45000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -83870,7 +83908,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "originalPrice": 28000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -100833,7 +100871,7 @@
       "publisherShortName": "m&c!",
       "coverImage": "https://cdn.gramedia.com/uploads/items/9786024285104_Haikyu-Fly-High-Volleyball-10.jpg",
       "status": "PUBLISHED",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "releaseDate": "2018-01-08",
       "isWednesdayRelease": false,
       "currentPrice": 9600,
@@ -103713,9 +103751,9 @@
       "bindUpLabel": null
     },
     {
-      "id": "pub_phantom_busters_vol_6_special_set",
-      "slug": "phantom-busters-vol-6-special-set",
-      "title": "Phantom Busters Vol. 6 – Special Set",
+      "id": "pub_phantom_busters_vol_6",
+      "slug": "phantom-busters-vol-6",
+      "title": "Phantom Busters Vol. 6",
       "originalTitle": "Phantom Busters",
       "seriesId": "ser_phantom-busters",
       "seriesName": "Phantom Busters",
@@ -103727,28 +103765,43 @@
       "publisherShortName": "PGI",
       "imprint": null,
       "categorySlugs": "buku/komik/manga/komedi",
-      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/ctcmhz-4e-.jpg",
-      "status": "PREORDER",
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/40a6eccoao.jpg",
+      "status": "PUBLISHED",
       "availability": "OUT_OF_STOCK",
-      "releaseDate": "2026-12-23",
-      "isWednesdayRelease": true,
-      "currentPrice": 270000,
-      "originalPrice": 270000,
+      "releaseDate": "2026-12-14",
+      "isWednesdayRelease": false,
+      "currentPrice": 69500,
+      "originalPrice": 69500,
       "authors": [
         "Neoshoco "
       ],
       "genres": [
         "Manga"
       ],
-      "isbn13": "",
-      "synopsis": "Kamakura sedang berada di puncak musim panas! Tanpa terasa, liburan musim panas pun segera berakhir. Mogari, yang menjalani keseharian seperti “manusia gagal”, bergegas menciptakan memori indah, tapi...!?\n\nSementara itu, terjadi kesalahpahaman antara Ketua OSIS dan Nika! Dengan suasana yang canggung, lomba estafet antarklub di festival olahraga semakin dekat!?\n\nKeunggulan Buku:\n\nPeringkat 2 di daftar rekomendasi pegawai toko buku 2025, peringkat 4 di polling AnimeJapan 2025, serta 2 kali masuk nominasi Next Manga Award (peringkat 19 pada 2024 dan 14 pada 2025).\n\nCerita komedi sekelompok pelajar remaja berlatar Kamakura yang fresh dan kekinian\n\nAnimenya tayang di 2027\n\nPre-order Special Set Phantom Busters Vol. 6\n\nTerdiri dari:\n\n✨ Komik Phantom Busters Vol. 6 (Bahasa Indonesia)\n\n✨ Acrylic Standee Eugene\n\n✨ Acrylic Keychain Pak Guru Noir\n\n✨ Art Print\n\n✨ Sticker Sheet",
-      "gramediaUrl": "https://www.gramedia.com/products/phantom-busters-vol-6-special-set",
+      "isbn13": "9786347811714",
+      "synopsis": "Kamakura sedang berada di puncak musim panas! Tanpa terasa, liburan musim panas pun segera berakhir. Mogari, yang menjalani keseharian seperti “manusia gagal”, bergegas menciptakan memori indah, tapi...!?\n\nSementara itu, terjadi kesalahpahaman antara Ketua OSIS dan Nika! Dengan suasana yang canggung, lomba estafet antarklub di festival olahraga semakin dekat!?\n\nKeunggulan Buku:\n\nPeringkat 2 di daftar rekomendasi pegawai toko buku 2025, peringkat 4 di polling AnimeJapan 2025, serta 2 kali masuk nominasi Next Manga Award (peringkat 19 pada 2024 dan 14 pada 2025).\n\nCerita komedi sekelompok pelajar remaja berlatar Kamakura yang fresh dan kekinian\n\nAnimenya tayang di 2027\n\nPilihan Edisi & Set Resmi: Special Set, Regular",
+      "gramediaUrl": "https://www.gramedia.com/products/phantom-busters-vol-6",
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Verified Manga from PGI",
       "isBindUp": false,
       "bindUpKind": null,
-      "bindUpLabel": null
+      "bindUpLabel": null,
+      "availableEditions": [
+        {
+          "name": "Special Set",
+          "price": 270000,
+          "gramediaUrl": "https://www.gramedia.com/products/phantom-busters-vol-6-special-set"
+        },
+        {
+          "name": "Regular",
+          "price": 69500,
+          "gramediaUrl": "https://www.gramedia.com/products/phantom-busters-vol-6"
+        }
+      ],
+      "foldedVariantSlugs": [
+        "phantom-busters-vol-6-special-set"
+      ]
     },
     {
       "id": "pub_the_fragrant_flower_blooms_with_dignity_kaoru_rin_17",
@@ -104983,7 +105036,7 @@
       "categorySlugs": "buku/komik/manga/petualangan",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/uod4b25vbp.jfif",
       "status": "PREORDER",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2026-12-30",
       "isWednesdayRelease": true,
       "currentPrice": 138000,
@@ -105003,6 +105056,272 @@
       "isBindUp": true,
       "bindUpKind": "BIND_UP",
       "bindUpLabel": "Bind Up"
+    },
+    {
+      "id": "pub_mashle_17",
+      "slug": "mashle-17",
+      "title": "Mashle 17",
+      "originalTitle": "Mashle",
+      "seriesId": "ser_mashle",
+      "seriesName": "Mashle",
+      "volume": 17,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_elex",
+      "publisherName": "Elex Media Komputindo",
+      "publisherShortName": "Elex Media",
+      "imprint": null,
+      "categorySlugs": "buku/komik/manga/petualangan",
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/8a37v2x--l.jpg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "releaseDate": "2026-12-14",
+      "isWednesdayRelease": false,
+      "currentPrice": 45000,
+      "originalPrice": 45000,
+      "authors": [
+        "Hajime Komoto"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "isbn13": "9786230081460",
+      "synopsis": "Domina, sang ‘putra’ yang harusnya sudah lenyap tertelan lava, kini mengadang Innocent Zero yang berniat mengejar Mash!! Demi membalas kebaikan hati Mash yang bersedia berteman dengannya, Domina menantang sang ‘ayah’ yang diseganinya!! Di sisi lain, teman-teman Mash terus berlari dengan kesiapan menantang maut untuk mengantar Mash yang telah kehilangan jantung ke tempat Meliadoul. Mampukah mereka yang sudah babak belur itu lolos dari ancaman musuh yang semakin dekat!? Dan siapakah sosok yang dijumpai Mash di ambang kematian!?",
+      "gramediaUrl": "https://www.gramedia.com/products/mashle-17",
+      "classificationStatus": "ACCEPTED",
+      "classificationConfidence": 0.95,
+      "classificationReason": "Verified Manga from Elex Media",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null
+    },
+    {
+      "id": "pub_level_comic_the_tale_of_dororo_and_hyakkimaru_08",
+      "slug": "level-comic-the-tale-of-dororo-and-hyakkimaru-08",
+      "title": "Level Comic: The Tale of Dororo and Hyakkimaru 08",
+      "originalTitle": "The Tale of Dororo and Hyakkimaru",
+      "seriesId": "ser_the-tale-of-dororo-and-hyakkimaru",
+      "seriesName": "The Tale of Dororo and Hyakkimaru",
+      "volume": 8,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_elex",
+      "publisherName": "Elex Media Komputindo",
+      "publisherShortName": "Elex Media",
+      "imprint": null,
+      "categorySlugs": "buku/komik/manga/petualangan",
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/alao6zlk9m.jpg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "releaseDate": "2026-12-14",
+      "isWednesdayRelease": false,
+      "currentPrice": 45000,
+      "originalPrice": 45000,
+      "authors": [
+        "Shiki Satoshi"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "isbn13": "9786230080937",
+      "synopsis": "Dororo dan Hyakkimaru tiba di desa yang penuh ngengat. Tempat yang tak terjangkau sinar matahari itu begitu aneh. Apa yang menanti mereka di sana?\n\nProfil Penulis:\n\nShiki Satoshi adalah seorang mangaka (penulis manga) dan ilustrator asal Jepang yang dikenal dengan gaya visualnya yang khas dan cerita-cerita yang menarik. Karya-karyanya, seperti Riot, Kamikaze, dan Daphne in the Brilliant Blue, telah memikat hati banyak penggemar manga di seluruh dunia.\n\nGaya Seni yang Mencolok Salah satu ciri khas karya Shiki Satoshi adalah gaya seni yang sangat detail dan penuh ekspresi. Karakter-karakternya seringkali memiliki desain yang unik dan mencolok, dengan mata yang besar dan ekspresi wajah yang dramatis. Latar belakang yang ia gambar juga sangat kaya detail, menciptakan atmosfer yang kuat dalam setiap panel.",
+      "gramediaUrl": "https://www.gramedia.com/products/level-comic-the-tale-of-dororo-and-hyakkimaru-08",
+      "classificationStatus": "ACCEPTED",
+      "classificationConfidence": 0.95,
+      "classificationReason": "Verified Manga from Elex Media",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null
+    },
+    {
+      "id": "pub_jugatsudo_tempat_buku_dan_takdir_bertemu_vol_3",
+      "slug": "jugatsudo-tempat-buku-dan-takdir-bertemu-vol-3",
+      "title": "Jugatsudo - Tempat Buku dan Takdir Bertemu Vol. 3",
+      "originalTitle": "Jugatsudo - Tempat Buku dan Takdir Bertemu",
+      "seriesId": "ser_jugatsudo-tempat-buku-dan-takdir-bertemu",
+      "seriesName": "Jugatsudo - Tempat Buku dan Takdir Bertemu",
+      "volume": 3,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "publisherShortName": "PGI",
+      "imprint": null,
+      "categorySlugs": "buku/komik/manga",
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/tiar5tnauu.jpg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "releaseDate": "2026-12-15",
+      "isWednesdayRelease": false,
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "authors": [
+        "Ao Kojima"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "isbn13": "9786347811882",
+      "synopsis": "Mengakrabkan diri dengan induk semang, dipusingkan oleh bocah-bocah pengunjung yang dewasa sebelum waktunya, bertemu kembali dengan pengunjung lama... Suka dan duka silih berganti menyambangi si pemilik toko buku bekas yang mengelola toko seorang diri. Inilah jilid ketiga dari catatan operasional Toko Buku Bekas Jugatsudo, yang perlahan mendekatkan dirinya ke hati Anda.\n\nKeunggulan Buku:\n\n- Dinominasikan dalam Next Manga Award 2025 kategori cetak.\n\n- Serial ini juga menempati peringkat pertama dalam daftar komik terbaik untuk pembaca pria di Kono Manga ga Sugoi! terbitan Takarajimasha edisi 2026.\n\n- Serial ini meraih peringkat ke-2 dalam Komik Rekomendasi Karyawan Toko Buku Seluruh Negeri dan menempati peringkat pertama dalam daftar Komik Rekomendasi Penerbit Seluruh Negeri tahun 2026.\n\n- Serial ini memenangkan Manga Taisho ke-19 tahun 2026.\n\n- Serial ini memenangkan penghargaan utama dalam Tezuka Osamu Cultural Prize ke-30 tahun 2026.",
+      "gramediaUrl": "https://www.gramedia.com/products/jugatsudo-tempat-buku-dan-takdir-bertemu-vol-3",
+      "classificationStatus": "ACCEPTED",
+      "classificationConfidence": 0.95,
+      "classificationReason": "Verified Manga from PGI",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null
+    },
+    {
+      "id": "pub_bahaya_dalam_hatiku_vol_1",
+      "slug": "bahaya-dalam-hatiku-vol-1",
+      "title": "Bahaya dalam Hatiku Vol. 1",
+      "originalTitle": "Bahaya dalam Hatiku",
+      "seriesId": "ser_bahaya-dalam-hatiku",
+      "seriesName": "Bahaya dalam Hatiku",
+      "volume": 1,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "publisherShortName": "PGI",
+      "imprint": null,
+      "categorySlugs": "buku/komik/manga/romance-2",
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/-t2mvyi3a6.jpg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "releaseDate": "2026-12-15",
+      "isWednesdayRelease": false,
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "authors": [
+        "Norio Sakurai"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "isbn13": "9786347811837",
+      "synopsis": "Kyotaro Ichikawa, seorang penyendiri yang sedang berada di puncak fase chunibyo-nya sering tersenyum sinis sambil berkhayal ingin membunuh Anna Yamada, gadis cantik yang menduduki kasta tertinggi di sekolahnya.\n\nTapi setelah mengetahui sisi aneh Yamada yang sangat jauh dari citra ‘gadis cantik’ pada umumnya, hati Kyotaro mulai goyah dan kacau tanpa kehendaknya sendiri!?\n\nMasa muda Kyotaro pun mulai bergerak sedikit demi sedikit!\n\nKeunggulan Buku:\n\n- Komik bertema komedi romansa tentang bagaimana seorang pengidap chunibyo menjalani kesehariannya dan berusaha berkembang menjadi seseorang yang lebih baik.\n\n- Telah diadaptasi menjadi anime. Musim pertama tayang pada tahun 2023, musim kedua tayang pada tahun 2024, dan musim ketiga yang akan tayang pada tahun 2027\n\n- Menduduki peringkat ke-4 pada Next Manga Award di tahun 2019, dan peringkat pertama pada penghargaan yang sama di tahun 2020.",
+      "gramediaUrl": "https://www.gramedia.com/products/bahaya-dalam-hatiku-vol-1",
+      "classificationStatus": "ACCEPTED",
+      "classificationConfidence": 0.95,
+      "classificationReason": "Verified Manga from PGI",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null
+    },
+    {
+      "id": "pub_ghost_fixers_6",
+      "slug": "ghost-fixers-6",
+      "title": "Ghost Fixers 6",
+      "originalTitle": "Ghost Fixers",
+      "seriesId": "ser_ghost-fixers",
+      "seriesName": "Ghost Fixers",
+      "volume": 6,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "publisherShortName": "PGI",
+      "imprint": null,
+      "categorySlugs": "buku/komik/manga/petualangan",
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/27-szhg1tc.jpg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "releaseDate": "2026-12-15",
+      "isWednesdayRelease": false,
+      "currentPrice": 65000,
+      "originalPrice": 65000,
+      "authors": [
+        "Yasuki Tanaka"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "isbn13": "9786347811806",
+      "synopsis": "Saat kencan pertama di bioskop, Hifumi dan Karin bertemu dengan musuh. Mereka diseret ke dalam film, lalu dipaksa mengalami kembali masa lalu. Sementara itu, Moka yang tiba di tkp pun terjebak teknik musuh dan terpental ke tempat asalnya, Tokyo di masa depan. Tempat itu adalah dunia yang hancur dipenuhi worker dalam jumlah banyak. Namun kakak Moka, Shuka dan Uka jadi inti untuk melindungi penyintas, dan membangun “home” sebagai markas!\n\nKeunggulan Buku:\n\n- Mengangkat tema aksi dan misteri yang menarik dan disertai teori-teori yang tajam.\n\n- Memiliki karakter-karakter beraneka ragam.\n\n- Memiliki dunia yang unik disertai berbagai macam alat untuk mengoreksi ghost.\n\n- Memiliki pengarang yang sama dengan Summer Time Rendering.\n\n- Peringkat ke-10 untuk kategori Web-Manga dalam Next Manga Awards pada tahun 2025.",
+      "gramediaUrl": "https://www.gramedia.com/products/ghost-fixers-6",
+      "classificationStatus": "ACCEPTED",
+      "classificationConfidence": 0.95,
+      "classificationReason": "Verified Manga from PGI",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null
+    },
+    {
+      "id": "pub_hirayasumi_vol_2",
+      "slug": "hirayasumi-vol-2",
+      "title": "Hirayasumi Vol. 2",
+      "originalTitle": "Hirayasumi",
+      "seriesId": "ser_hirayasumi",
+      "seriesName": "Hirayasumi",
+      "volume": 2,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "publisherShortName": "PGI",
+      "imprint": null,
+      "categorySlugs": "buku/komik/manga/petualangan",
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/ayrv7-xcy9.jpg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "releaseDate": "2026-12-15",
+      "isWednesdayRelease": false,
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "authors": [
+        "Keigo Shinzo"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "isbn13": "9786347811875",
+      "synopsis": "Hiroto Ikuta (29 tahun), seorang pekerja lepas. Dia tinggal berdua bersama sepupunya yang berumur 17 tahun di rumah yang didapatnya.\n\nHideki, sahabat Hiroto yang sebentar lagi akan jadi ayah. Yomogi, karyawan real estat yang bekerja terlalu keras. Akari, teman Natsumi yang merasa tak percaya diri. Seraya memikul keresahan mereka masing-masing, mereka berkumpul di rumah satu lantai... Serta kekacauan yang terjadi di festival Tanabata Asagaya!?\n\nInilah kehidupan rumah satu lantai penuh kilauan musim panas di mana kepedihan di masa lalu pun niscaya akan berubah menjadi kenangan bahagia.\n\nKeunggulan Buku:\n\n- Sudah diangkat jadi Live Action dan adaptasi animenya akan muncul di tahun 2027.\n\n- Pemenang 71st Shogakukan Manga Award 2026.\n\n- Ceritanya ringan dan sangat menyenangkan untuk dibaca.\n\n- Memiliki artstyle yang bagus dan memikat.",
+      "gramediaUrl": "https://www.gramedia.com/products/hirayasumi-vol-2",
+      "classificationStatus": "ACCEPTED",
+      "classificationConfidence": 0.95,
+      "classificationReason": "Verified Manga from PGI",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null
+    },
+    {
+      "id": "pub_light_novel_makeine_heroine_yang_patah_hati_ternyata_banyak_vol_2",
+      "slug": "light-novel-makeine-heroine-yang-patah-hati-ternyata-banyak-vol-2",
+      "title": "Light Novel: Makeine - Heroine yang Patah Hati Ternyata Banyak! Vol. 2",
+      "originalTitle": "Makeine - Heroine yang Patah Hati Ternyata Banyak!",
+      "seriesId": "ser_makeine-heroine-yang-patah-hati-ternyata-banyak-ln",
+      "seriesName": "Makeine - Heroine yang Patah Hati Ternyata Banyak! (Novel)",
+      "volume": 2,
+      "category": "Light Novel",
+      "format": "LIGHT_NOVEL",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "publisherShortName": "PGI",
+      "imprint": null,
+      "categorySlugs": "buku/komik/romansa",
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/xhe-lreci6.jpg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "releaseDate": "2026-12-14",
+      "isWednesdayRelease": false,
+      "currentPrice": 118000,
+      "originalPrice": 118000,
+      "authors": [
+        "Takibi Amamori"
+      ],
+      "genres": [
+        "Light Novel"
+      ],
+      "isbn13": "9786347811905",
+      "synopsis": "Memasuki paruh akhir liburan musim panas. Secara kebetulan, saat aku dan Yanami sedang bersantai di sebuah kedai kopi, kami menyaksikan pemandangan yang mengejutkan.\n\nYakishio-bersama orang yang ia cintai, Ayano—sedang bertemu berdua saja. Lebih dari itu, kami nyaris berpapasan dengan pacar Ayano—\"heroine yang menang,\" Chihaya Asagumo—yang tengah membuntuti mereka.\n\n\"Aku curiga kalau Mitsuki-san dan Yakishio-san berselingkuh.\"\n\nTanpa sempat menolak, kami pun terseret ke dalam situasi tersebut, dan bersama Asagumo mulai menyelidiki kebenaran di baliknya.\n\nAku tidak percaya Yakishio akan melakukan hal seperti itu. Namun, ekspresi yang sempat kulihat saat ia berdua dengannya itu—wajah yang memancarkan perasaan itu—malahan---!!\n\nKomedi romantis tentang \"heroine yang patah hati\" yang tengah meroket popularitasnya, kini hadir dalam volume kedua yang telah lama dinantikan!\n\nKeunggulan Buku:\n\n- Mengusung genre romcom yang banyak digemari pembaca.\n\n- Menyajikan karakter yang menarik dengan interaksi beragam, memberikan kesan kuat, menjadikannya favorit penggemar.\n\n- Unsur drama percintaan dengan bumbu komedi dalam keseharian anak sekolah membuat ceritanya ringan dan mudah dinikmati.\n\n- Memiliki adaptasi anime satu musim yang sukses ditayangkan di tahun 2024.\n\n- Salah satu LN yang dinantikan, terbukti dari penjualan volume 1-nya.",
+      "gramediaUrl": "https://www.gramedia.com/products/light-novel-makeine-heroine-yang-patah-hati-ternyata-banyak-vol-2",
+      "classificationStatus": "ACCEPTED",
+      "classificationConfidence": 0.95,
+      "classificationReason": "Verified Light Novel from PGI",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null
     },
     {
       "id": "pub_akasha_mountain_ghost_stories",
@@ -110863,6 +111182,25 @@
       "description": "Sinopsis Buku:\n\nDunia ini dikuasai oleh Titan. Orang-orang yang menjadi mangsa para Titan membangun tembok, menukar kebebasan mereka pergi ke dunia luar demi menghindari serangan Titan. Tapi, ketenangan itu hilang karena datangnya Titan besar yang menghancurkan tembok. Lalu, dari keputusasaan itu dimulailah perang...\n\nSelling Point:\n\n- Telah terjual puluhan juta eksemplar di seluruh dunia.\n\n- Meraih penghargaan Kodansha Manga Award Ke-35 untuk kategori komik bagi pembaca remaja pria.\n\n- Pada paruh pertama 2014, meraih peringkat pertama komik best seller di Jepang.\n\n- Telah diangkat ke berbagai media, antara lain serial animasi TV, game, light novel, berbagai komik spin off, serta film bioskop.\n\n- Musim terakhir animasinya tayang pada akhir 2023.\n\nDi antara jenis buku lainnya, komik memang disukai oleh semua kalangan mulai dari anak kecil hingga orang dewasa. Alasan komik lebih disukai oleh banyak orang karena disajikan dengan penuh dengan gambar dan cerita yang mengasyikan sehingga mampu menghilangkan rasa bosan di kala waktu senggang.\n\nKomik seringkali dijadikan sebagai koleksi dan diburu oleh penggemarnya karena serinya yang cukup terkenal dan kepopulerannya terus berlanjut sampai saat ini. Dalam memilih jenis komik, ada baiknya perhatikan terlebih dahulu ringkasan cerita komik di sampul bagian belakang sehingga sesuai dengan preferensi pribadi pembaca."
     },
     {
+      "id": "ser_bahaya-dalam-hatiku",
+      "slug": "bahaya-dalam-hatiku",
+      "name": "Bahaya dalam Hatiku",
+      "originalTitle": "Bahaya dalam Hatiku",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "author": "Norio Sakurai",
+      "type": "MANGA",
+      "status": "ONGOING",
+      "totalVolumes": 1,
+      "latestVolume": 1,
+      "availableVolumes": [
+        1
+      ],
+      "missingVolumes": [],
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/-t2mvyi3a6.jpg",
+      "description": "Kyotaro Ichikawa, seorang penyendiri yang sedang berada di puncak fase chunibyo-nya sering tersenyum sinis sambil berkhayal ingin membunuh Anna Yamada, gadis cantik yang menduduki kasta tertinggi di sekolahnya.\n\nTapi setelah mengetahui sisi aneh Yamada yang sangat jauh dari citra ‘gadis cantik’ pada umumnya, hati Kyotaro mulai goyah dan kacau tanpa kehendaknya sendiri!?\n\nMasa muda Kyotaro pun mulai bergerak sedikit demi sedikit!\n\nKeunggulan Buku:\n\n- Komik bertema komedi romansa tentang bagaimana seorang pengidap chunibyo menjalani kesehariannya dan berusaha berkembang menjadi seseorang yang lebih baik.\n\n- Telah diadaptasi menjadi anime. Musim pertama tayang pada tahun 2023, musim kedua tayang pada tahun 2024, dan musim ketiga yang akan tayang pada tahun 2027\n\n- Menduduki peringkat ke-4 pada Next Manga Award di tahun 2019, dan peringkat pertama pada penghargaan yang sama di tahun 2020."
+    },
+    {
       "id": "ser_bakemonogatari",
       "slug": "bakemonogatari",
       "name": "Bakemonogatari",
@@ -114187,14 +114525,15 @@
       "author": "Yasuki Tanaka",
       "type": "MANGA",
       "status": "ONGOING",
-      "totalVolumes": 5,
-      "latestVolume": 5,
+      "totalVolumes": 6,
+      "latestVolume": 6,
       "availableVolumes": [
         1,
         2,
         3,
         4,
-        5
+        5,
+        6
       ],
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/et4x-cg-94.jpg",
@@ -114909,10 +115248,11 @@
       "author": "Keigo Shinzo",
       "type": "MANGA",
       "status": "ONGOING",
-      "totalVolumes": 1,
-      "latestVolume": 1,
+      "totalVolumes": 2,
+      "latestVolume": 2,
       "availableVolumes": [
-        1
+        1,
+        2
       ],
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/8xuv9mi9s5.jpeg",
@@ -115561,11 +115901,12 @@
       "author": "Ao Kojima",
       "type": "MANGA",
       "status": "ONGOING",
-      "totalVolumes": 2,
-      "latestVolume": 2,
+      "totalVolumes": 3,
+      "latestVolume": 3,
       "availableVolumes": [
         1,
-        2
+        2,
+        3
       ],
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/uat-9bger-.jpeg",
@@ -117171,10 +117512,11 @@
       "author": "Takibi Amamori",
       "type": "LIGHT_NOVEL",
       "status": "ONGOING",
-      "totalVolumes": 1,
-      "latestVolume": 1,
+      "totalVolumes": 2,
+      "latestVolume": 2,
       "availableVolumes": [
-        1
+        1,
+        2
       ],
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/v-3lkah-vc.jpeg",
@@ -117217,8 +117559,8 @@
       "author": "Hajime Komoto",
       "type": "MANGA",
       "status": "ONGOING",
-      "totalVolumes": 16,
-      "latestVolume": 16,
+      "totalVolumes": 17,
+      "latestVolume": 17,
       "availableVolumes": [
         1,
         2,
@@ -117235,7 +117577,8 @@
         13,
         14,
         15,
-        16
+        16,
+        17
       ],
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/-476sxa-56.jpg",
@@ -122307,8 +122650,8 @@
       "author": "Shiki Satoshi",
       "type": "MANGA",
       "status": "ONGOING",
-      "totalVolumes": 7,
-      "latestVolume": 7,
+      "totalVolumes": 8,
+      "latestVolume": 8,
       "availableVolumes": [
         1,
         2,
@@ -122316,7 +122659,8 @@
         4,
         5,
         6,
-        7
+        7,
+        8
       ],
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/-fo5eallam.jpg",
@@ -186222,6 +186566,17 @@
       "previousPrice": 96750,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-01",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_ingatan_untuk_menyelamatkanmu_1_1797386780",
+      "bookId": "pub_ingatan_untuk_menyelamatkanmu_1",
+      "price": 64500,
+      "currentPrice": 64500,
+      "originalPrice": 129000,
+      "previousPrice": 90300,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-16",
       "source": "gramedia_api"
     },
     {
@@ -318772,6 +319127,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_blue_box_03_1797386508",
+      "bookId": "pub_blue_box_03",
+      "price": 22500,
+      "currentPrice": 22500,
+      "originalPrice": 45000,
+      "previousPrice": 22500,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-16",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_reon_and_friends_vol_2_init",
       "bookId": "pub_reon_and_friends_vol_2",
       "price": 80100,
@@ -402848,6 +403214,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_kungfu_boy_legends_25_1797386593",
+      "bookId": "pub_kungfu_boy_legends_25",
+      "price": 14000,
+      "currentPrice": 14000,
+      "originalPrice": 28000,
+      "previousPrice": 14000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-16",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_lc_attack_on_titan_before_the_fall_16_init",
       "bookId": "pub_lc_attack_on_titan_before_the_fall_16",
       "price": 27000,
@@ -445366,6 +445743,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_haikyu_fly_high_volleyball_10_1797386652",
+      "bookId": "pub_haikyu_fly_high_volleyball_10",
+      "price": 9600,
+      "currentPrice": 9600,
+      "originalPrice": 32000,
+      "previousPrice": 9600,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-16",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_haikyu_fly_high_volleyball_11_init",
       "bookId": "pub_haikyu_fly_high_volleyball_11",
       "price": 32000,
@@ -481931,27 +482319,6 @@
       "source": "gramedia_api"
     },
     {
-      "id": "snap_pub_phantom_busters_vol_6_special_set_init",
-      "bookId": "pub_phantom_busters_vol_6_special_set",
-      "price": 270000,
-      "currentPrice": 270000,
-      "originalPrice": 270000,
-      "availability": "AVAILABLE",
-      "observedAt": "2026-12-23",
-      "source": "gramedia_api"
-    },
-    {
-      "id": "snap_pub_phantom_busters_vol_6_special_set_1795996345",
-      "bookId": "pub_phantom_busters_vol_6_special_set",
-      "price": 270000,
-      "currentPrice": 270000,
-      "originalPrice": 270000,
-      "previousPrice": 270000,
-      "availability": "OUT_OF_STOCK",
-      "observedAt": "2026-11-29",
-      "source": "gramedia_api"
-    },
-    {
       "id": "snap_pub_magic_knight_rayearth_box_set_init",
       "bookId": "pub_magic_knight_rayearth_box_set",
       "price": 485000,
@@ -482920,6 +483287,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_vagabond_bind_up_vol_04_1797386780",
+      "bookId": "pub_vagabond_bind_up_vol_04",
+      "price": 138000,
+      "currentPrice": 138000,
+      "originalPrice": 138000,
+      "previousPrice": 138000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-16",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_light_novel_doraemon_nobitas_earth_symphony_init",
       "bookId": "pub_light_novel_doraemon_nobitas_earth_symphony",
       "price": 85000,
@@ -482928,9 +483306,119 @@
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-14",
       "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_mashle_17_init",
+      "bookId": "pub_mashle_17",
+      "price": 45000,
+      "currentPrice": 45000,
+      "originalPrice": 45000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-14",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_level_comic_the_tale_of_dororo_and_hyakkimaru_08_init",
+      "bookId": "pub_level_comic_the_tale_of_dororo_and_hyakkimaru_08",
+      "price": 45000,
+      "currentPrice": 45000,
+      "originalPrice": 45000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-14",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_jugatsudo_tempat_buku_dan_takdir_bertemu_vol_3_init",
+      "bookId": "pub_jugatsudo_tempat_buku_dan_takdir_bertemu_vol_3",
+      "price": 69500,
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-15",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_bahaya_dalam_hatiku_vol_1_init",
+      "bookId": "pub_bahaya_dalam_hatiku_vol_1",
+      "price": 69500,
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-15",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_ghost_fixers_6_init",
+      "bookId": "pub_ghost_fixers_6",
+      "price": 65000,
+      "currentPrice": 65000,
+      "originalPrice": 65000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-15",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_hirayasumi_vol_2_init",
+      "bookId": "pub_hirayasumi_vol_2",
+      "price": 69500,
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-15",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_phantom_busters_vol_6_init",
+      "bookId": "pub_phantom_busters_vol_6",
+      "price": 69500,
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-14",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_light_novel_makeine_heroine_yang_patah_hati_ternyata_banyak_vol_2_init",
+      "bookId": "pub_light_novel_makeine_heroine_yang_patah_hati_ternyata_banyak_vol_2",
+      "price": 118000,
+      "currentPrice": 118000,
+      "originalPrice": 118000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-14",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_light_novel_alya_sometimes_hides_her_feelings_in_russian_7_special_set_init",
+      "bookId": "pub_light_novel_alya_sometimes_hides_her_feelings_in_russian_7_special_set",
+      "price": 256500,
+      "currentPrice": 256500,
+      "originalPrice": 285000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-04-29",
+      "source": "gramedia_api"
     }
   ],
   "syncRuns": [
+    {
+      "id": "sync_1797386780",
+      "startedAt": "2026-12-16T01:56:51.000Z",
+      "finishedAt": "2026-12-16T02:06:20.000Z",
+      "sources": [
+        "Elex Media",
+        "m&c!",
+        "PGI"
+      ],
+      "pagesFetched": 24,
+      "productsFetched": 1520,
+      "productsAccepted": 1322,
+      "productsRejected": 624,
+      "productsUpdated": 853,
+      "productsInserted": 9,
+      "duplicatesResolved": 0,
+      "errors": [],
+      "durationMs": 569209,
+      "success": true
+    },
     {
       "id": "sync_1797295808",
       "startedAt": "2026-12-15T00:41:49.000Z",
@@ -483309,26 +483797,6 @@
       "duplicatesResolved": 0,
       "errors": [],
       "durationMs": 502209,
-      "success": true
-    },
-    {
-      "id": "sync_1796175081",
-      "startedAt": "2026-12-02T01:21:53.000Z",
-      "finishedAt": "2026-12-02T01:31:21.000Z",
-      "sources": [
-        "Elex Media",
-        "m&c!",
-        "PGI"
-      ],
-      "pagesFetched": 24,
-      "productsFetched": 1520,
-      "productsAccepted": 1320,
-      "productsRejected": 628,
-      "productsUpdated": 837,
-      "productsInserted": 7,
-      "duplicatesResolved": 0,
-      "errors": [],
-      "durationMs": 567751,
       "success": true
     }
   ]

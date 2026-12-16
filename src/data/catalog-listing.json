@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-15T00:50:08.000Z",
+  "lastUpdated": "2026-12-16T02:06:20.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -11891,6 +11891,40 @@
       "gramediaUrl": "https://www.gramedia.com/products/light-novel-alya-sometimes-hides-her-feeling-in-russian-7"
     },
     {
+      "id": "pub_light_novel_alya_sometimes_hides_her_feelings_in_russian_7_special_set",
+      "slug": "light-novel-alya-sometimes-hides-her-feelings-in-russian-7-special-set",
+      "title": "Light Novel: Alya Sometimes Hides Her Feelings in Russian 7 Special Set",
+      "originalTitle": "Alya Sometimes Hides Her Feelings in Russian",
+      "isbn13": "",
+      "volume": 7,
+      "category": "Light Novel",
+      "format": "LIGHT_NOVEL",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "publisherShortName": "PGI",
+      "imprint": null,
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/8c-71-9elt.png",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "currentPrice": 256500,
+      "originalPrice": 285000,
+      "releaseDate": "2026-04-29",
+      "isWednesdayRelease": true,
+      "seriesId": "ser_alya-sometimes-hides-her-feelings-in-russian-ln",
+      "seriesName": "Alya Sometimes Hides Her Feeling in Russian (Novel)",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null,
+      "authors": [
+        "Sunsunsun "
+      ],
+      "genres": [
+        "Light Novel"
+      ],
+      "classificationStatus": "ACCEPTED",
+      "gramediaUrl": "https://www.gramedia.com/products/light-novel-alya-sometimes-hides-her-feelings-in-russian-7-special-set"
+    },
+    {
       "id": "pub_witch_watch_7",
       "slug": "witch-watch-7",
       "title": "Witch Watch 7",
@@ -19091,7 +19125,7 @@
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/ni76n8c3ng.jpg",
       "status": "RELEASED",
       "availability": "AVAILABLE",
-      "currentPrice": 90300,
+      "currentPrice": 64500,
       "originalPrice": 129000,
       "releaseDate": "2026-03-09",
       "isWednesdayRelease": false,
@@ -54799,7 +54833,7 @@
       "publisherShortName": "Elex Media",
       "coverImage": "https://cdn.gramedia.com/uploads/picture_meta/2023/11/8/qm93wqsb87yjtb8hbdhpql.jpg",
       "status": "RELEASED",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "currentPrice": 22500,
       "originalPrice": 45000,
       "releaseDate": "2023-11-15",
@@ -71710,7 +71744,7 @@
       "publisherShortName": "Elex Media",
       "coverImage": "https://cdn.gramedia.com/uploads/items/9786230013638_Cov_Kungfu_Boy_Legends_25.jpg",
       "status": "RELEASED",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "currentPrice": 14000,
       "originalPrice": 28000,
       "releaseDate": "2020-02-19",
@@ -86746,7 +86780,7 @@
       "publisherShortName": "m&c!",
       "coverImage": "https://cdn.gramedia.com/uploads/items/9786024285104_Haikyu-Fly-High-Volleyball-10.jpg",
       "status": "PUBLISHED",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "currentPrice": 9600,
       "originalPrice": 32000,
       "releaseDate": "2018-01-08",
@@ -89227,11 +89261,11 @@
       "gramediaUrl": "https://www.gramedia.com/products/reliving-my-life-to-save-you-vol-2"
     },
     {
-      "id": "pub_phantom_busters_vol_6_special_set",
-      "slug": "phantom-busters-vol-6-special-set",
-      "title": "Phantom Busters Vol. 6 – Special Set",
+      "id": "pub_phantom_busters_vol_6",
+      "slug": "phantom-busters-vol-6",
+      "title": "Phantom Busters Vol. 6",
       "originalTitle": "Phantom Busters",
-      "isbn13": "",
+      "isbn13": "9786347811714",
       "volume": 6,
       "category": "Manga",
       "format": "MANGA",
@@ -89239,13 +89273,13 @@
       "publisherName": "Phoenix Gramedia Indonesia",
       "publisherShortName": "PGI",
       "imprint": null,
-      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/ctcmhz-4e-.jpg",
-      "status": "PREORDER",
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/40a6eccoao.jpg",
+      "status": "PUBLISHED",
       "availability": "OUT_OF_STOCK",
-      "currentPrice": 270000,
-      "originalPrice": 270000,
-      "releaseDate": "2026-12-23",
-      "isWednesdayRelease": true,
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "releaseDate": "2026-12-14",
+      "isWednesdayRelease": false,
       "seriesId": "ser_phantom-busters",
       "seriesName": "Phantom Busters",
       "isBindUp": false,
@@ -89258,7 +89292,7 @@
         "Manga"
       ],
       "classificationStatus": "ACCEPTED",
-      "gramediaUrl": "https://www.gramedia.com/products/phantom-busters-vol-6-special-set"
+      "gramediaUrl": "https://www.gramedia.com/products/phantom-busters-vol-6"
     },
     {
       "id": "pub_the_fragrant_flower_blooms_with_dignity_kaoru_rin_17",
@@ -90363,7 +90397,7 @@
       "imprint": null,
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/uod4b25vbp.jfif",
       "status": "PREORDER",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "currentPrice": 138000,
       "originalPrice": 138000,
       "releaseDate": "2026-12-30",
@@ -90381,6 +90415,244 @@
       ],
       "classificationStatus": "ACCEPTED",
       "gramediaUrl": "https://www.gramedia.com/products/vagabond-bind-up-vol-04"
+    },
+    {
+      "id": "pub_mashle_17",
+      "slug": "mashle-17",
+      "title": "Mashle 17",
+      "originalTitle": "Mashle",
+      "isbn13": "9786230081460",
+      "volume": 17,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_elex",
+      "publisherName": "Elex Media Komputindo",
+      "publisherShortName": "Elex Media",
+      "imprint": null,
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/8a37v2x--l.jpg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "currentPrice": 45000,
+      "originalPrice": 45000,
+      "releaseDate": "2026-12-14",
+      "isWednesdayRelease": false,
+      "seriesId": "ser_mashle",
+      "seriesName": "Mashle",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null,
+      "authors": [
+        "Hajime Komoto"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "classificationStatus": "ACCEPTED",
+      "gramediaUrl": "https://www.gramedia.com/products/mashle-17"
+    },
+    {
+      "id": "pub_level_comic_the_tale_of_dororo_and_hyakkimaru_08",
+      "slug": "level-comic-the-tale-of-dororo-and-hyakkimaru-08",
+      "title": "Level Comic: The Tale of Dororo and Hyakkimaru 08",
+      "originalTitle": "The Tale of Dororo and Hyakkimaru",
+      "isbn13": "9786230080937",
+      "volume": 8,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_elex",
+      "publisherName": "Elex Media Komputindo",
+      "publisherShortName": "Elex Media",
+      "imprint": null,
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/alao6zlk9m.jpg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "currentPrice": 45000,
+      "originalPrice": 45000,
+      "releaseDate": "2026-12-14",
+      "isWednesdayRelease": false,
+      "seriesId": "ser_the-tale-of-dororo-and-hyakkimaru",
+      "seriesName": "The Tale of Dororo and Hyakkimaru",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null,
+      "authors": [
+        "Shiki Satoshi"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "classificationStatus": "ACCEPTED",
+      "gramediaUrl": "https://www.gramedia.com/products/level-comic-the-tale-of-dororo-and-hyakkimaru-08"
+    },
+    {
+      "id": "pub_jugatsudo_tempat_buku_dan_takdir_bertemu_vol_3",
+      "slug": "jugatsudo-tempat-buku-dan-takdir-bertemu-vol-3",
+      "title": "Jugatsudo - Tempat Buku dan Takdir Bertemu Vol. 3",
+      "originalTitle": "Jugatsudo - Tempat Buku dan Takdir Bertemu",
+      "isbn13": "9786347811882",
+      "volume": 3,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "publisherShortName": "PGI",
+      "imprint": null,
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/tiar5tnauu.jpg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "releaseDate": "2026-12-15",
+      "isWednesdayRelease": false,
+      "seriesId": "ser_jugatsudo-tempat-buku-dan-takdir-bertemu",
+      "seriesName": "Jugatsudo - Tempat Buku dan Takdir Bertemu",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null,
+      "authors": [
+        "Ao Kojima"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "classificationStatus": "ACCEPTED",
+      "gramediaUrl": "https://www.gramedia.com/products/jugatsudo-tempat-buku-dan-takdir-bertemu-vol-3"
+    },
+    {
+      "id": "pub_bahaya_dalam_hatiku_vol_1",
+      "slug": "bahaya-dalam-hatiku-vol-1",
+      "title": "Bahaya dalam Hatiku Vol. 1",
+      "originalTitle": "Bahaya dalam Hatiku",
+      "isbn13": "9786347811837",
+      "volume": 1,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "publisherShortName": "PGI",
+      "imprint": null,
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/-t2mvyi3a6.jpg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "releaseDate": "2026-12-15",
+      "isWednesdayRelease": false,
+      "seriesId": "ser_bahaya-dalam-hatiku",
+      "seriesName": "Bahaya dalam Hatiku",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null,
+      "authors": [
+        "Norio Sakurai"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "classificationStatus": "ACCEPTED",
+      "gramediaUrl": "https://www.gramedia.com/products/bahaya-dalam-hatiku-vol-1"
+    },
+    {
+      "id": "pub_ghost_fixers_6",
+      "slug": "ghost-fixers-6",
+      "title": "Ghost Fixers 6",
+      "originalTitle": "Ghost Fixers",
+      "isbn13": "9786347811806",
+      "volume": 6,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "publisherShortName": "PGI",
+      "imprint": null,
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/27-szhg1tc.jpg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "currentPrice": 65000,
+      "originalPrice": 65000,
+      "releaseDate": "2026-12-15",
+      "isWednesdayRelease": false,
+      "seriesId": "ser_ghost-fixers",
+      "seriesName": "Ghost Fixers",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null,
+      "authors": [
+        "Yasuki Tanaka"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "classificationStatus": "ACCEPTED",
+      "gramediaUrl": "https://www.gramedia.com/products/ghost-fixers-6"
+    },
+    {
+      "id": "pub_hirayasumi_vol_2",
+      "slug": "hirayasumi-vol-2",
+      "title": "Hirayasumi Vol. 2",
+      "originalTitle": "Hirayasumi",
+      "isbn13": "9786347811875",
+      "volume": 2,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "publisherShortName": "PGI",
+      "imprint": null,
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/ayrv7-xcy9.jpg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "releaseDate": "2026-12-15",
+      "isWednesdayRelease": false,
+      "seriesId": "ser_hirayasumi",
+      "seriesName": "Hirayasumi",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null,
+      "authors": [
+        "Keigo Shinzo"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "classificationStatus": "ACCEPTED",
+      "gramediaUrl": "https://www.gramedia.com/products/hirayasumi-vol-2"
+    },
+    {
+      "id": "pub_light_novel_makeine_heroine_yang_patah_hati_ternyata_banyak_vol_2",
+      "slug": "light-novel-makeine-heroine-yang-patah-hati-ternyata-banyak-vol-2",
+      "title": "Light Novel: Makeine - Heroine yang Patah Hati Ternyata Banyak! Vol. 2",
+      "originalTitle": "Makeine - Heroine yang Patah Hati Ternyata Banyak!",
+      "isbn13": "9786347811905",
+      "volume": 2,
+      "category": "Light Novel",
+      "format": "LIGHT_NOVEL",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "publisherShortName": "PGI",
+      "imprint": null,
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/xhe-lreci6.jpg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "currentPrice": 118000,
+      "originalPrice": 118000,
+      "releaseDate": "2026-12-14",
+      "isWednesdayRelease": false,
+      "seriesId": "ser_makeine-heroine-yang-patah-hati-ternyata-banyak-ln",
+      "seriesName": "Makeine - Heroine yang Patah Hati Ternyata Banyak! (Novel)",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null,
+      "authors": [
+        "Takibi Amamori"
+      ],
+      "genres": [
+        "Light Novel"
+      ],
+      "classificationStatus": "ACCEPTED",
+      "gramediaUrl": "https://www.gramedia.com/products/light-novel-makeine-heroine-yang-patah-hati-ternyata-banyak-vol-2"
     },
     {
       "id": "pub_akasha_mountain_ghost_stories",
@@ -95389,6 +95661,25 @@
       "description": "Sinopsis Buku:\n\nDunia ini dikuasai oleh Titan. Orang-orang yang menjadi mangsa para Titan membangun tembok, menukar kebebasan mereka pergi ke dunia luar demi menghindari serangan Titan. Tapi, ketenangan itu hilang karena datangnya Titan besar yang menghancurkan tembok. Lalu, dari keputusasaan itu dimulailah perang...\n\nSelling Point:\n\n- Telah terjual puluhan juta eksemplar di seluruh dunia.\n\n- Meraih penghargaan Kodansha Manga Award Ke-35 untuk kategori komik bagi pembaca remaja pria.\n\n- Pada paruh pertama 2014, meraih peringkat pertama komik best seller di Jepang.\n\n- Telah diangkat ke berbagai media, antara lain serial animasi TV, game, light novel, berbagai komik spin off, serta film bioskop.\n\n- Musim terakhir animasinya tayang pada akhir 2023.\n\nDi antara jenis buku lainnya, komik memang disukai oleh semua kalangan mulai dari anak kecil hingga orang dewasa. Alasan komik lebih disukai oleh banyak orang karena disajikan dengan penuh dengan gambar dan cerita yang mengasyikan sehingga mampu menghilangkan rasa bosan di kala waktu senggang.\n\nKomik seringkali dijadikan sebagai koleksi dan diburu oleh penggemarnya karena serinya yang cukup terkenal dan kepopulerannya terus berlanjut sampai saat ini. Dalam memilih jenis komik, ada baiknya perhatikan terlebih dahulu ringkasan cerita komik di sampul bagian belakang sehingga sesuai dengan preferensi pribadi pembaca."
     },
     {
+      "id": "ser_bahaya-dalam-hatiku",
+      "slug": "bahaya-dalam-hatiku",
+      "name": "Bahaya dalam Hatiku",
+      "originalTitle": "Bahaya dalam Hatiku",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "author": "Norio Sakurai",
+      "type": "MANGA",
+      "status": "ONGOING",
+      "totalVolumes": 1,
+      "latestVolume": 1,
+      "availableVolumes": [
+        1
+      ],
+      "missingVolumes": [],
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/-t2mvyi3a6.jpg",
+      "description": "Kyotaro Ichikawa, seorang penyendiri yang sedang berada di puncak fase chunibyo-nya sering tersenyum sinis sambil berkhayal ingin membunuh Anna Yamada, gadis cantik yang menduduki kasta tertinggi di sekolahnya.\n\nTapi setelah mengetahui sisi aneh Yamada yang sangat jauh dari citra ‘gadis cantik’ pada umumnya, hati Kyotaro mulai goyah dan kacau tanpa kehendaknya sendiri!?\n\nMasa muda Kyotaro pun mulai bergerak sedikit demi sedikit!\n\nKeunggulan Buku:\n\n- Komik bertema komedi romansa tentang bagaimana seorang pengidap chunibyo menjalani kesehariannya dan berusaha berkembang menjadi seseorang yang lebih baik.\n\n- Telah diadaptasi menjadi anime. Musim pertama tayang pada tahun 2023, musim kedua tayang pada tahun 2024, dan musim ketiga yang akan tayang pada tahun 2027\n\n- Menduduki peringkat ke-4 pada Next Manga Award di tahun 2019, dan peringkat pertama pada penghargaan yang sama di tahun 2020."
+    },
+    {
       "id": "ser_bakemonogatari",
       "slug": "bakemonogatari",
       "name": "Bakemonogatari",
@@ -98713,14 +99004,15 @@
       "author": "Yasuki Tanaka",
       "type": "MANGA",
       "status": "ONGOING",
-      "totalVolumes": 5,
-      "latestVolume": 5,
+      "totalVolumes": 6,
+      "latestVolume": 6,
       "availableVolumes": [
         1,
         2,
         3,
         4,
-        5
+        5,
+        6
       ],
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/et4x-cg-94.jpg",
@@ -99435,10 +99727,11 @@
       "author": "Keigo Shinzo",
       "type": "MANGA",
       "status": "ONGOING",
-      "totalVolumes": 1,
-      "latestVolume": 1,
+      "totalVolumes": 2,
+      "latestVolume": 2,
       "availableVolumes": [
-        1
+        1,
+        2
       ],
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/8xuv9mi9s5.jpeg",
@@ -100087,11 +100380,12 @@
       "author": "Ao Kojima",
       "type": "MANGA",
       "status": "ONGOING",
-      "totalVolumes": 2,
-      "latestVolume": 2,
+      "totalVolumes": 3,
+      "latestVolume": 3,
       "availableVolumes": [
         1,
-        2
+        2,
+        3
       ],
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/uat-9bger-.jpeg",
@@ -101697,10 +101991,11 @@
       "author": "Takibi Amamori",
       "type": "LIGHT_NOVEL",
       "status": "ONGOING",
-      "totalVolumes": 1,
-      "latestVolume": 1,
+      "totalVolumes": 2,
+      "latestVolume": 2,
       "availableVolumes": [
-        1
+        1,
+        2
       ],
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/v-3lkah-vc.jpeg",
@@ -101743,8 +102038,8 @@
       "author": "Hajime Komoto",
       "type": "MANGA",
       "status": "ONGOING",
-      "totalVolumes": 16,
-      "latestVolume": 16,
+      "totalVolumes": 17,
+      "latestVolume": 17,
       "availableVolumes": [
         1,
         2,
@@ -101761,7 +102056,8 @@
         13,
         14,
         15,
-        16
+        16,
+        17
       ],
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/-476sxa-56.jpg",
@@ -106833,8 +107129,8 @@
       "author": "Shiki Satoshi",
       "type": "MANGA",
       "status": "ONGOING",
-      "totalVolumes": 7,
-      "latestVolume": 7,
+      "totalVolumes": 8,
+      "latestVolume": 8,
       "availableVolumes": [
         1,
         2,
@@ -106842,7 +107138,8 @@
         4,
         5,
         6,
-        7
+        7,
+        8
       ],
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/-fo5eallam.jpg",
