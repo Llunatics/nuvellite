@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-17T04:57:02.000Z",
+  "lastUpdated": "2026-12-17T12:37:57.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -2388,8 +2388,8 @@
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/2i-xou-o5e.jpg",
       "status": "RELEASED",
       "availability": "OUT_OF_STOCK",
-      "currentPrice": 47200,
-      "originalPrice": 59000,
+      "currentPrice": 45000,
+      "originalPrice": 45000,
       "releaseDate": "2026-08-27",
       "isWednesdayRelease": false,
       "seriesId": "ser_the-fragrant-flower-blooms-with-dignity-kaoru-rin",
@@ -80048,7 +80048,7 @@
       "publisherShortName": "Elex Media",
       "coverImage": "",
       "status": "RELEASED",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "currentPrice": 9600,
       "originalPrice": 32000,
       "releaseDate": "2016-08-10",

@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-17T04:57:02.000Z",
+  "lastUpdated": "2026-12-17T12:37:57.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -2788,7 +2788,7 @@
       "status": "RELEASED",
       "releaseDate": "2026-08-27",
       "isWednesdayRelease": false,
-      "currentPrice": 47200,
+      "currentPrice": 45000,
       "authors": [
         "Saka Mikami"
       ],
@@ -2805,7 +2805,7 @@
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
       "availability": "OUT_OF_STOCK",
-      "originalPrice": 59000,
+      "originalPrice": 45000,
       "isBindUp": false,
       "bindUpKind": null,
       "bindUpLabel": null,
@@ -93212,7 +93212,7 @@
       "publisherShortName": "Elex Media",
       "coverImage": "",
       "status": "RELEASED",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "releaseDate": "2016-08-10",
       "isWednesdayRelease": false,
       "currentPrice": 9600,
@@ -135151,6 +135151,17 @@
       "previousPrice": 59000,
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-01",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_the_fragrant_flower_blooms_with_dignity_kaoru_rin_16_1797511077",
+      "bookId": "pub_the_fragrant_flower_blooms_with_dignity_kaoru_rin_16",
+      "price": 45000,
+      "currentPrice": 45000,
+      "originalPrice": 45000,
+      "previousPrice": 47200,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-17",
       "source": "gramedia_api"
     },
     {
@@ -456095,6 +456106,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_one_punch_man_01_1797510914",
+      "bookId": "pub_one_punch_man_01",
+      "price": 9600,
+      "currentPrice": 9600,
+      "originalPrice": 32000,
+      "previousPrice": 9600,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-17",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_one_punch_man_07_init",
       "bookId": "pub_one_punch_man_07",
       "price": 20800,
@@ -483422,6 +483444,26 @@
   ],
   "syncRuns": [
     {
+      "id": "sync_1797511077",
+      "startedAt": "2026-12-17T12:28:01.000Z",
+      "finishedAt": "2026-12-17T12:37:57.000Z",
+      "sources": [
+        "Elex Media",
+        "m&c!",
+        "PGI"
+      ],
+      "pagesFetched": 24,
+      "productsFetched": 1520,
+      "productsAccepted": 1322,
+      "productsRejected": 624,
+      "productsUpdated": 861,
+      "productsInserted": 0,
+      "duplicatesResolved": 0,
+      "errors": [],
+      "durationMs": 596709,
+      "success": true
+    },
+    {
       "id": "sync_1797483422",
       "startedAt": "2026-12-17T04:48:32.000Z",
       "finishedAt": "2026-12-17T04:57:02.000Z",
@@ -483799,26 +483841,6 @@
       "duplicatesResolved": 0,
       "errors": [],
       "durationMs": 501974,
-      "success": true
-    },
-    {
-      "id": "sync_1796451887",
-      "startedAt": "2026-12-05T06:16:32.000Z",
-      "finishedAt": "2026-12-05T06:24:47.000Z",
-      "sources": [
-        "Elex Media",
-        "m&c!",
-        "PGI"
-      ],
-      "pagesFetched": 24,
-      "productsFetched": 1520,
-      "productsAccepted": 1320,
-      "productsRejected": 628,
-      "productsUpdated": 842,
-      "productsInserted": 2,
-      "duplicatesResolved": 0,
-      "errors": [],
-      "durationMs": 494807,
       "success": true
     }
   ]
