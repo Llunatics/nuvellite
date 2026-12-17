@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-17T12:37:57.000Z",
+  "lastUpdated": "2026-12-17T21:59:28.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -104846,7 +104846,7 @@
       "categorySlugs": "buku/komik/manga/fantasi-1",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/evko4es912.jfif",
       "status": "PREORDER",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "releaseDate": "2026-12-23",
       "isWednesdayRelease": true,
       "currentPrice": 55000,
@@ -483237,6 +483237,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_tokyo_aliens_09_1797544767",
+      "bookId": "pub_tokyo_aliens_09",
+      "price": 55000,
+      "currentPrice": 55000,
+      "originalPrice": 55000,
+      "previousPrice": 55000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-17",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_magic_knight_rayearth_vol_3_init",
       "bookId": "pub_magic_knight_rayearth_vol_3",
       "price": 85000,
@@ -483443,6 +483454,26 @@
     }
   ],
   "syncRuns": [
+    {
+      "id": "sync_1797544768",
+      "startedAt": "2026-12-17T21:49:10.000Z",
+      "finishedAt": "2026-12-17T21:59:28.000Z",
+      "sources": [
+        "Elex Media",
+        "m&c!",
+        "PGI"
+      ],
+      "pagesFetched": 24,
+      "productsFetched": 1520,
+      "productsAccepted": 1322,
+      "productsRejected": 624,
+      "productsUpdated": 861,
+      "productsInserted": 0,
+      "duplicatesResolved": 0,
+      "errors": [],
+      "durationMs": 617435,
+      "success": true
+    },
     {
       "id": "sync_1797511077",
       "startedAt": "2026-12-17T12:28:01.000Z",
@@ -483821,26 +483852,6 @@
       "duplicatesResolved": 0,
       "errors": [],
       "durationMs": 564422,
-      "success": true
-    },
-    {
-      "id": "sync_1796501037",
-      "startedAt": "2026-12-05T19:55:35.000Z",
-      "finishedAt": "2026-12-05T20:03:57.000Z",
-      "sources": [
-        "Elex Media",
-        "m&c!",
-        "PGI"
-      ],
-      "pagesFetched": 24,
-      "productsFetched": 1520,
-      "productsAccepted": 1320,
-      "productsRejected": 628,
-      "productsUpdated": 842,
-      "productsInserted": 2,
-      "duplicatesResolved": 0,
-      "errors": [],
-      "durationMs": 501974,
       "success": true
     }
   ]
