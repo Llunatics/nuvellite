@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-18T04:16:59.000Z",
+  "lastUpdated": "2026-12-18T12:11:31.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -15025,7 +15025,7 @@
       "publisherShortName": "Elex Media",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/vr5m903tx0.jpg",
       "status": "RELEASED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "currentPrice": 24000,
       "originalPrice": 32000,
       "releaseDate": "2026-05-12",
@@ -16559,7 +16559,7 @@
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/o-xo-13e4c.jpg",
       "status": "RELEASED",
       "availability": "AVAILABLE",
-      "currentPrice": 33750,
+      "currentPrice": 40500,
       "originalPrice": 45000,
       "releaseDate": "2026-05-05",
       "isWednesdayRelease": false,
@@ -58355,7 +58355,7 @@
       "publisherShortName": "Elex Media",
       "coverImage": "https://cdn.gramedia.com/uploads/picture_meta/2023/6/20/n8drpfvrf9ipamj9ysqetx.jpg",
       "status": "RELEASED",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "currentPrice": 16000,
       "originalPrice": 32000,
       "releaseDate": "2023-06-20",
@@ -62903,7 +62903,7 @@
       "publisherShortName": "Elex Media",
       "coverImage": "https://cdn.gramedia.com/uploads/items/722010440_cover_Komi_Sulit_Berkomunikasi_13.jpg",
       "status": "RELEASED",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "currentPrice": 16000,
       "originalPrice": 32000,
       "releaseDate": "2022-08-21",

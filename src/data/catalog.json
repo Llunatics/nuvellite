@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-18T04:16:59.000Z",
+  "lastUpdated": "2026-12-18T12:11:31.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -18039,7 +18039,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "originalPrice": 32000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -19782,7 +19782,7 @@
       "status": "RELEASED",
       "releaseDate": "2026-05-05",
       "isWednesdayRelease": false,
-      "currentPrice": 33750,
+      "currentPrice": 40500,
       "authors": [
         "Masashi Kishimoto"
       ],
@@ -68847,7 +68847,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "originalPrice": 32000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -73956,7 +73956,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "originalPrice": 32000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -171932,6 +171932,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_moriarty_the_patriot_20_1797595523",
+      "bookId": "pub_moriarty_the_patriot_20",
+      "price": 24000,
+      "currentPrice": 24000,
+      "originalPrice": 32000,
+      "previousPrice": 24000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-18",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_arakawa_under_the_bridge_13_init",
       "bookId": "pub_arakawa_under_the_bridge_13",
       "price": 45000,
@@ -177899,6 +177910,17 @@
       "previousPrice": 45000,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-01",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_boruto__two_blue_vortex_05_1797595529",
+      "bookId": "pub_boruto__two_blue_vortex_05",
+      "price": 40500,
+      "currentPrice": 40500,
+      "originalPrice": 45000,
+      "previousPrice": 33750,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-18",
       "source": "gramedia_api_refresh"
     },
     {
@@ -335425,6 +335447,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_memoir_of_vanitas_10_1797595668",
+      "bookId": "pub_memoir_of_vanitas_10",
+      "price": 16000,
+      "currentPrice": 16000,
+      "originalPrice": 32000,
+      "previousPrice": 16000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-18",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_youth_x_machinegun_aoharu_x_kikanju_06_init",
       "bookId": "pub_youth_x_machinegun_aoharu_x_kikanju_06",
       "price": 40500,
@@ -357332,6 +357365,17 @@
       "originalPrice": 32000,
       "previousPrice": 16000,
       "availability": "AVAILABLE",
+      "observedAt": "2026-12-18",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_komi_sulit_berkomunikasi_13_1797595688",
+      "bookId": "pub_komi_sulit_berkomunikasi_13",
+      "price": 16000,
+      "currentPrice": 16000,
+      "originalPrice": 32000,
+      "previousPrice": 16000,
+      "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-18",
       "source": "gramedia_api_refresh"
     },
@@ -483653,6 +483697,26 @@
   ],
   "syncRuns": [
     {
+      "id": "sync_1797595891",
+      "startedAt": "2026-12-18T12:03:02.000Z",
+      "finishedAt": "2026-12-18T12:11:31.000Z",
+      "sources": [
+        "Elex Media",
+        "m&c!",
+        "PGI"
+      ],
+      "pagesFetched": 24,
+      "productsFetched": 1520,
+      "productsAccepted": 1322,
+      "productsRejected": 624,
+      "productsUpdated": 861,
+      "productsInserted": 0,
+      "duplicatesResolved": 0,
+      "errors": [],
+      "durationMs": 509102,
+      "success": true
+    },
+    {
       "id": "sync_1797567419",
       "startedAt": "2026-12-18T04:07:43.000Z",
       "finishedAt": "2026-12-18T04:16:59.000Z",
@@ -484030,26 +484094,6 @@
       "duplicatesResolved": 0,
       "errors": [],
       "durationMs": 504195,
-      "success": true
-    },
-    {
-      "id": "sync_1796587498",
-      "startedAt": "2026-12-06T19:54:45.000Z",
-      "finishedAt": "2026-12-06T20:04:58.000Z",
-      "sources": [
-        "Elex Media",
-        "m&c!",
-        "PGI"
-      ],
-      "pagesFetched": 24,
-      "productsFetched": 1520,
-      "productsAccepted": 1320,
-      "productsRejected": 628,
-      "productsUpdated": 842,
-      "productsInserted": 2,
-      "duplicatesResolved": 0,
-      "errors": [],
-      "durationMs": 612858,
       "success": true
     }
   ]
