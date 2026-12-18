@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-17T21:59:28.000Z",
+  "lastUpdated": "2026-12-18T04:16:59.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -2804,7 +2804,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "originalPrice": 45000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -68223,7 +68223,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "originalPrice": 32000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -70070,7 +70070,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "originalPrice": 45000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -73956,7 +73956,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "originalPrice": 32000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -76701,7 +76701,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "originalPrice": 45000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -85597,7 +85597,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "originalPrice": 40000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -85890,7 +85890,7 @@
       "status": "RELEASED",
       "releaseDate": "2019-01-16",
       "isWednesdayRelease": true,
-      "currentPrice": 13500,
+      "currentPrice": 15000,
       "authors": [
         "Kohei Horikoshi"
       ],
@@ -85906,8 +85906,8 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
-      "originalPrice": 45000,
+      "availability": "AVAILABLE",
+      "originalPrice": 50000,
       "isBindUp": false,
       "bindUpKind": null,
       "bindUpLabel": null
@@ -86482,7 +86482,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "originalPrice": 50000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -92922,7 +92922,7 @@
       "publisherShortName": "m&c!",
       "coverImage": "https://cdn.gramedia.com/uploads/picture_meta/2023/2/17/tz99wsevkxfdykwz779zpt.jpg",
       "status": "RELEASED",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "releaseDate": "2023-02-24",
       "isWednesdayRelease": false,
       "currentPrice": 16000,
@@ -103767,7 +103767,7 @@
       "categorySlugs": "buku/komik/manga/komedi",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/40a6eccoao.jpg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2026-12-14",
       "isWednesdayRelease": false,
       "currentPrice": 69500,
@@ -104542,7 +104542,7 @@
       "categorySlugs": "buku/komik/manga/petualangan",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/e1aew2nxoz.jpeg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2026-12-02",
       "isWednesdayRelease": true,
       "currentPrice": 69500,
@@ -104694,7 +104694,7 @@
       "categorySlugs": "buku/komik/sejarah-2",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/7vd39f2i5a.jpg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2026-12-07",
       "isWednesdayRelease": false,
       "currentPrice": 72000,
@@ -105074,7 +105074,7 @@
       "categorySlugs": "buku/komik/manga/petualangan",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/8a37v2x--l.jpg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2026-12-14",
       "isWednesdayRelease": false,
       "currentPrice": 45000,
@@ -105112,7 +105112,7 @@
       "categorySlugs": "buku/komik/manga/petualangan",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/alao6zlk9m.jpg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2026-12-14",
       "isWednesdayRelease": false,
       "currentPrice": 45000,
@@ -105188,7 +105188,7 @@
       "categorySlugs": "buku/komik/manga/romance-2",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/-t2mvyi3a6.jpg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2026-12-15",
       "isWednesdayRelease": false,
       "currentPrice": 69500,
@@ -105264,7 +105264,7 @@
       "categorySlugs": "buku/komik/manga/petualangan",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/ayrv7-xcy9.jpg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2026-12-15",
       "isWednesdayRelease": false,
       "currentPrice": 69500,
@@ -105302,7 +105302,7 @@
       "categorySlugs": "buku/komik/romansa",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/xhe-lreci6.jpg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2026-12-14",
       "isWednesdayRelease": false,
       "currentPrice": 118000,
@@ -110401,7 +110401,7 @@
       "categorySlugs": "buku/komik/manga/novel-6",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/gmn3ln3-tr.jpg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2026-12-14",
       "isWednesdayRelease": false,
       "currentPrice": 85000,
@@ -135162,6 +135162,17 @@
       "previousPrice": 47200,
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-17",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_the_fragrant_flower_blooms_with_dignity_kaoru_rin_16_1797567418",
+      "bookId": "pub_the_fragrant_flower_blooms_with_dignity_kaoru_rin_16",
+      "price": 45000,
+      "currentPrice": 45000,
+      "originalPrice": 45000,
+      "previousPrice": 45000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-18",
       "source": "gramedia_api"
     },
     {
@@ -332778,6 +332789,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_yona_the_girl_standing_in_the_blush_of_dawn_36_1797567182",
+      "bookId": "pub_yona_the_girl_standing_in_the_blush_of_dawn_36",
+      "price": 16000,
+      "currentPrice": 16000,
+      "originalPrice": 32000,
+      "previousPrice": 16000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-18",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_mob_psycho_100_15_init",
       "bookId": "pub_mob_psycho_100_15",
       "price": 36000,
@@ -340650,6 +340672,17 @@
       "previousPrice": 28000,
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-02",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_jujutsu_kaisen_09_1797567188",
+      "bookId": "pub_jujutsu_kaisen_09",
+      "price": 31500,
+      "currentPrice": 31500,
+      "originalPrice": 45000,
+      "previousPrice": 31500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-18",
       "source": "gramedia_api_refresh"
     },
     {
@@ -357292,6 +357325,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_komi_sulit_berkomunikasi_13_1797567204",
+      "bookId": "pub_komi_sulit_berkomunikasi_13",
+      "price": 16000,
+      "currentPrice": 16000,
+      "originalPrice": 32000,
+      "previousPrice": 16000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-18",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_boruto_naruto_next_generation_vol_13_init",
       "bookId": "pub_boruto_naruto_next_generation_vol_13",
       "price": 36000,
@@ -369654,6 +369698,17 @@
       "previousPrice": 13500,
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-01",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_youth_x_machinegun_aoharu_x_kikanju_01_1797567215",
+      "bookId": "pub_youth_x_machinegun_aoharu_x_kikanju_01",
+      "price": 22500,
+      "currentPrice": 22500,
+      "originalPrice": 45000,
+      "previousPrice": 22500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-18",
       "source": "gramedia_api_refresh"
     },
     {
@@ -411997,6 +412052,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_black_clover_03_1797567252",
+      "bookId": "pub_black_clover_03",
+      "price": 12000,
+      "currentPrice": 12000,
+      "originalPrice": 40000,
+      "previousPrice": 12000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-18",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_haikyu_fly_high_volleyball_17_init",
       "bookId": "pub_haikyu_fly_high_volleyball_17",
       "price": 25200,
@@ -413719,6 +413785,17 @@
       "previousPrice": 22500,
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-12",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_my_hero_academia_08_1797567253",
+      "bookId": "pub_my_hero_academia_08",
+      "price": 15000,
+      "currentPrice": 15000,
+      "originalPrice": 50000,
+      "previousPrice": 13500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-18",
       "source": "gramedia_api_refresh"
     },
     {
@@ -416177,6 +416254,17 @@
       "previousPrice": 32500,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-12",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_my_hero_academia_06_1797567255",
+      "bookId": "pub_my_hero_academia_06",
+      "price": 15000,
+      "currentPrice": 15000,
+      "originalPrice": 50000,
+      "previousPrice": 15000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-18",
       "source": "gramedia_api_refresh"
     },
     {
@@ -454870,6 +454958,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_yona_the_girl_standing_in_the_blush_of_dawn_34_1797567272",
+      "bookId": "pub_yona_the_girl_standing_in_the_blush_of_dawn_34",
+      "price": 16000,
+      "currentPrice": 16000,
+      "originalPrice": 32000,
+      "previousPrice": 16000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-18",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_yona_the_girl_standing_in_the_blush_of_dawn_35_init",
       "bookId": "pub_yona_the_girl_standing_in_the_blush_of_dawn_35",
       "price": 20800,
@@ -483081,6 +483180,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_wind_breaker_vol_23_1797567418",
+      "bookId": "pub_wind_breaker_vol_23",
+      "price": 69500,
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "previousPrice": 69500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-18",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_witch_watch_11_init",
       "bookId": "pub_witch_watch_11",
       "price": 69500,
@@ -483150,6 +483260,17 @@
       "originalPrice": 72000,
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-07",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_bandits_of_batavia_vol_2_1797567418",
+      "bookId": "pub_bandits_of_batavia_vol_2",
+      "price": 72000,
+      "currentPrice": 72000,
+      "originalPrice": 72000,
+      "previousPrice": 72000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-18",
       "source": "gramedia_api"
     },
     {
@@ -483363,6 +483484,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_light_novel_doraemon_nobitas_earth_symphony_1797567418",
+      "bookId": "pub_light_novel_doraemon_nobitas_earth_symphony",
+      "price": 85000,
+      "currentPrice": 85000,
+      "originalPrice": 85000,
+      "previousPrice": 85000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-18",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_mashle_17_init",
       "bookId": "pub_mashle_17",
       "price": 45000,
@@ -483373,6 +483505,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_mashle_17_1797567418",
+      "bookId": "pub_mashle_17",
+      "price": 45000,
+      "currentPrice": 45000,
+      "originalPrice": 45000,
+      "previousPrice": 45000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-18",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_level_comic_the_tale_of_dororo_and_hyakkimaru_08_init",
       "bookId": "pub_level_comic_the_tale_of_dororo_and_hyakkimaru_08",
       "price": 45000,
@@ -483380,6 +483523,17 @@
       "originalPrice": 45000,
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-14",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_level_comic_the_tale_of_dororo_and_hyakkimaru_08_1797567418",
+      "bookId": "pub_level_comic_the_tale_of_dororo_and_hyakkimaru_08",
+      "price": 45000,
+      "currentPrice": 45000,
+      "originalPrice": 45000,
+      "previousPrice": 45000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-18",
       "source": "gramedia_api"
     },
     {
@@ -483403,6 +483557,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_bahaya_dalam_hatiku_vol_1_1797567418",
+      "bookId": "pub_bahaya_dalam_hatiku_vol_1",
+      "price": 69500,
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "previousPrice": 69500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-18",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_ghost_fixers_6_init",
       "bookId": "pub_ghost_fixers_6",
       "price": 65000,
@@ -483423,6 +483588,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_hirayasumi_vol_2_1797567418",
+      "bookId": "pub_hirayasumi_vol_2",
+      "price": 69500,
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "previousPrice": 69500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-18",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_phantom_busters_vol_6_init",
       "bookId": "pub_phantom_busters_vol_6",
       "price": 69500,
@@ -483433,6 +483609,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_phantom_busters_vol_6_1797567418",
+      "bookId": "pub_phantom_busters_vol_6",
+      "price": 69500,
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "previousPrice": 69500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-18",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_light_novel_makeine_heroine_yang_patah_hati_ternyata_banyak_vol_2_init",
       "bookId": "pub_light_novel_makeine_heroine_yang_patah_hati_ternyata_banyak_vol_2",
       "price": 118000,
@@ -483440,6 +483627,17 @@
       "originalPrice": 118000,
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-14",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_light_novel_makeine_heroine_yang_patah_hati_ternyata_banyak_vol_2_1797567418",
+      "bookId": "pub_light_novel_makeine_heroine_yang_patah_hati_ternyata_banyak_vol_2",
+      "price": 118000,
+      "currentPrice": 118000,
+      "originalPrice": 118000,
+      "previousPrice": 118000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-18",
       "source": "gramedia_api"
     },
     {
@@ -483454,6 +483652,26 @@
     }
   ],
   "syncRuns": [
+    {
+      "id": "sync_1797567419",
+      "startedAt": "2026-12-18T04:07:43.000Z",
+      "finishedAt": "2026-12-18T04:16:59.000Z",
+      "sources": [
+        "Elex Media",
+        "m&c!",
+        "PGI"
+      ],
+      "pagesFetched": 24,
+      "productsFetched": 1520,
+      "productsAccepted": 1322,
+      "productsRejected": 624,
+      "productsUpdated": 861,
+      "productsInserted": 0,
+      "duplicatesResolved": 0,
+      "errors": [],
+      "durationMs": 555760,
+      "success": true
+    },
     {
       "id": "sync_1797544768",
       "startedAt": "2026-12-17T21:49:10.000Z",
@@ -483832,26 +484050,6 @@
       "duplicatesResolved": 0,
       "errors": [],
       "durationMs": 612858,
-      "success": true
-    },
-    {
-      "id": "sync_1796537373",
-      "startedAt": "2026-12-06T06:00:09.000Z",
-      "finishedAt": "2026-12-06T06:09:33.000Z",
-      "sources": [
-        "Elex Media",
-        "m&c!",
-        "PGI"
-      ],
-      "pagesFetched": 24,
-      "productsFetched": 1520,
-      "productsAccepted": 1320,
-      "productsRejected": 628,
-      "productsUpdated": 842,
-      "productsInserted": 2,
-      "duplicatesResolved": 0,
-      "errors": [],
-      "durationMs": 564422,
       "success": true
     }
   ]
