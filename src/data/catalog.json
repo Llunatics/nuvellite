@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-18T21:47:02.000Z",
+  "lastUpdated": "2026-12-19T04:10:55.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -6512,7 +6512,7 @@
       "status": "RELEASED",
       "releaseDate": "2026-04-21",
       "isWednesdayRelease": false,
-      "currentPrice": 141000,
+      "currentPrice": 150400,
       "authors": [
         "Naoki Urasawa"
       ],
@@ -6626,7 +6626,7 @@
       "status": "RELEASED",
       "releaseDate": "2025-04-29",
       "isWednesdayRelease": false,
-      "currentPrice": 131600,
+      "currentPrice": 150400,
       "authors": [
         "Naoki Urasawa"
       ],
@@ -7777,7 +7777,7 @@
       "status": "RELEASED",
       "releaseDate": "2026-07-15",
       "isWednesdayRelease": true,
-      "currentPrice": 42000,
+      "currentPrice": 48000,
       "authors": [
         "Inoue Kenji, Yosioka Kimitake"
       ],
@@ -8613,7 +8613,7 @@
       "status": "RELEASED",
       "releaseDate": "2026-06-26",
       "isWednesdayRelease": false,
-      "currentPrice": 52500,
+      "currentPrice": 56250,
       "authors": [
         "Sui Ishida"
       ],
@@ -10929,7 +10929,7 @@
       "status": "RELEASED",
       "releaseDate": "2026-06-03",
       "isWednesdayRelease": true,
-      "currentPrice": 108500,
+      "currentPrice": 116250,
       "authors": [
         "Sho Makura"
       ],
@@ -11047,7 +11047,7 @@
       "status": "RELEASED",
       "releaseDate": "2026-06-02",
       "isWednesdayRelease": false,
-      "currentPrice": 31500,
+      "currentPrice": 33750,
       "authors": [
         "Riichiro Inagaki"
       ],
@@ -14037,7 +14037,7 @@
       "status": "RELEASED",
       "releaseDate": "2026-05-28",
       "isWednesdayRelease": false,
-      "currentPrice": 35000,
+      "currentPrice": 37500,
       "authors": [
         "Inoue Toshiki"
       ],
@@ -17318,7 +17318,7 @@
       "status": "RELEASED",
       "releaseDate": "2026-05-20",
       "isWednesdayRelease": true,
-      "currentPrice": 52500,
+      "currentPrice": 56250,
       "authors": [
         "Naoki Urasawa"
       ],
@@ -18039,7 +18039,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "originalPrice": 32000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -18190,7 +18190,7 @@
       "status": "RELEASED",
       "releaseDate": "2026-05-12",
       "isWednesdayRelease": false,
-      "currentPrice": 31500,
+      "currentPrice": 33750,
       "authors": [
         "Satsuki Yoshino"
       ],
@@ -20686,7 +20686,7 @@
       "status": "RELEASED",
       "releaseDate": "2026-04-21",
       "isWednesdayRelease": false,
-      "currentPrice": 33750,
+      "currentPrice": 36000,
       "authors": [
         "Kamome Shirahama"
       ],
@@ -30480,7 +30480,7 @@
       "status": "RELEASED",
       "releaseDate": "2026-01-15",
       "isWednesdayRelease": false,
-      "currentPrice": 33750,
+      "currentPrice": 36000,
       "authors": [
         "Saka Mikami"
       ],
@@ -34989,7 +34989,7 @@
       "status": "RELEASED",
       "releaseDate": "2025-11-24",
       "isWednesdayRelease": false,
-      "currentPrice": 35000,
+      "currentPrice": 37500,
       "authors": [
         "Tatsu Yukinobu"
       ],
@@ -38411,7 +38411,7 @@
       "status": "RELEASED",
       "releaseDate": "2025-09-18",
       "isWednesdayRelease": false,
-      "currentPrice": 37500,
+      "currentPrice": 40000,
       "authors": [
         "Koyoharu Gotouge"
       ],
@@ -38878,7 +38878,7 @@
       "status": "RELEASED",
       "releaseDate": "2025-09-11",
       "isWednesdayRelease": false,
-      "currentPrice": 38500,
+      "currentPrice": 41250,
       "authors": [
         "Naoe"
       ],
@@ -39660,7 +39660,7 @@
       "status": "RELEASED",
       "releaseDate": "2025-08-22",
       "isWednesdayRelease": false,
-      "currentPrice": 28000,
+      "currentPrice": 32000,
       "authors": [
         "Akira Toriyama"
       ],
@@ -43531,7 +43531,7 @@
       "status": "RELEASED",
       "releaseDate": "2025-06-02",
       "isWednesdayRelease": false,
-      "currentPrice": 28000,
+      "currentPrice": 30000,
       "authors": [
         "Akira Toriyama"
       ],
@@ -44406,7 +44406,7 @@
       "status": "RELEASED",
       "releaseDate": "2025-05-14",
       "isWednesdayRelease": true,
-      "currentPrice": 31500,
+      "currentPrice": 33750,
       "authors": [
         "Ono Eriko"
       ],
@@ -50503,7 +50503,7 @@
       "status": "RELEASED",
       "releaseDate": "2025-01-15",
       "isWednesdayRelease": true,
-      "currentPrice": 66500,
+      "currentPrice": 71250,
       "authors": [
         "Ito Junji"
       ],
@@ -55019,7 +55019,7 @@
       "status": "RELEASED",
       "releaseDate": "2024-10-04",
       "isWednesdayRelease": false,
-      "currentPrice": 61600,
+      "currentPrice": 66000,
       "authors": [
         "TSUGUMI OHBA/TAKESHI OBATA"
       ],
@@ -56113,7 +56113,7 @@
       "status": "RELEASED",
       "releaseDate": "2024-09-10",
       "isWednesdayRelease": false,
-      "currentPrice": 31500,
+      "currentPrice": 33750,
       "authors": [
         "Aki Himazi"
       ],
@@ -56761,7 +56761,7 @@
       "status": "RELEASED",
       "releaseDate": "2024-08-13",
       "isWednesdayRelease": false,
-      "currentPrice": 33750,
+      "currentPrice": 36000,
       "authors": [
         "Ono Eriko"
       ],
@@ -58502,7 +58502,7 @@
       "status": "RELEASED",
       "releaseDate": "2024-06-25",
       "isWednesdayRelease": false,
-      "currentPrice": 35000,
+      "currentPrice": 36000,
       "authors": [
         "Tatsuki Fujimoto"
       ],
@@ -58520,7 +58520,7 @@
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
       "availability": "AVAILABLE",
-      "originalPrice": 50000,
+      "originalPrice": 48000,
       "isBindUp": false,
       "bindUpKind": null,
       "bindUpLabel": null
@@ -59704,7 +59704,7 @@
       "status": "RELEASED",
       "releaseDate": "2024-06-05",
       "isWednesdayRelease": true,
-      "currentPrice": 49000,
+      "currentPrice": 52500,
       "authors": [
         "Ito Junji"
       ],
@@ -61948,7 +61948,7 @@
       "status": "RELEASED",
       "releaseDate": "2024-03-01",
       "isWednesdayRelease": false,
-      "currentPrice": 31500,
+      "currentPrice": 33750,
       "authors": [
         "Ono Eriko"
       ],
@@ -63750,7 +63750,7 @@
       "status": "RELEASED",
       "releaseDate": "2024-01-02",
       "isWednesdayRelease": false,
-      "currentPrice": 68600,
+      "currentPrice": 73500,
       "authors": [
         "Ito Junji"
       ],
@@ -64704,7 +64704,7 @@
       "status": "RELEASED",
       "releaseDate": "2023-11-25",
       "isWednesdayRelease": false,
-      "currentPrice": 33600,
+      "currentPrice": 36000,
       "authors": [
         "Tatsuki Fujimoto"
       ],
@@ -65813,7 +65813,7 @@
       "status": "RELEASED",
       "releaseDate": "2023-10-11",
       "isWednesdayRelease": true,
-      "currentPrice": 28000,
+      "currentPrice": 30000,
       "authors": [
         "Koyoharu Gotouge"
       ],
@@ -66948,7 +66948,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "originalPrice": 40000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -68666,7 +68666,7 @@
       "status": "RELEASED",
       "releaseDate": "2023-06-27",
       "isWednesdayRelease": false,
-      "currentPrice": 28000,
+      "currentPrice": 30000,
       "authors": [
         "Gege Akutami"
       ],
@@ -69746,7 +69746,7 @@
       "status": "RELEASED",
       "releaseDate": "2023-05-12",
       "isWednesdayRelease": false,
-      "currentPrice": 31500,
+      "currentPrice": 33750,
       "authors": [
         "Yuto Suzuki"
       ],
@@ -70378,7 +70378,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "originalPrice": 45000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -77067,7 +77067,7 @@
       "status": "RELEASED",
       "releaseDate": "2022-01-19",
       "isWednesdayRelease": true,
-      "currentPrice": 31500,
+      "currentPrice": 33750,
       "authors": [
         "Natsu Hyuuga / Nekokurage"
       ],
@@ -85134,7 +85134,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "originalPrice": 32000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -85406,7 +85406,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "originalPrice": 28000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -85829,7 +85829,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "originalPrice": 28000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -92922,7 +92922,7 @@
       "publisherShortName": "m&c!",
       "coverImage": "https://cdn.gramedia.com/uploads/picture_meta/2023/2/17/tz99wsevkxfdykwz779zpt.jpg",
       "status": "RELEASED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2023-02-24",
       "isWednesdayRelease": false,
       "currentPrice": 22400,
@@ -105226,7 +105226,7 @@
       "categorySlugs": "buku/komik/manga/petualangan",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/27-szhg1tc.jpg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2026-12-15",
       "isWednesdayRelease": false,
       "currentPrice": 65000,
@@ -107304,7 +107304,7 @@
       "status": "RELEASED",
       "releaseDate": "2025-01-15",
       "isWednesdayRelease": true,
-      "currentPrice": 73500,
+      "currentPrice": 78750,
       "authors": [
         "Ito Junji"
       ],
@@ -107358,7 +107358,7 @@
       "status": "RELEASED",
       "releaseDate": "2025-01-15",
       "isWednesdayRelease": true,
-      "currentPrice": 52500,
+      "currentPrice": 56250,
       "authors": [
         "Ito Junji"
       ],
@@ -107994,7 +107994,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "originalPrice": 58000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -148016,6 +148016,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_level_comic_20th_century_boys_the_complete_edition_05_1797653013",
+      "bookId": "pub_level_comic_20th_century_boys_the_complete_edition_05",
+      "price": 150400,
+      "currentPrice": 150400,
+      "originalPrice": 188000,
+      "previousPrice": 141000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-19",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_level_comic_20th_century_boys_the_complete_edition_04_init",
       "bookId": "pub_level_comic_20th_century_boys_the_complete_edition_04",
       "price": 169200,
@@ -148323,6 +148334,17 @@
       "previousPrice": 188000,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-01",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_level_comic_20th_century_boys_the_complete_edition_02_1797653013",
+      "bookId": "pub_level_comic_20th_century_boys_the_complete_edition_02",
+      "price": 150400,
+      "currentPrice": 150400,
+      "originalPrice": 188000,
+      "previousPrice": 131600,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-19",
       "source": "gramedia_api_refresh"
     },
     {
@@ -150758,6 +150780,17 @@
       "previousPrice": 45000,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-01",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_akasha_grand_blue_dreaming_04_1797653454",
+      "bookId": "pub_akasha_grand_blue_dreaming_04",
+      "price": 48000,
+      "currentPrice": 48000,
+      "originalPrice": 60000,
+      "previousPrice": 42000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-19",
       "source": "gramedia_api"
     },
     {
@@ -153735,6 +153768,17 @@
       "previousPrice": 75000,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-01",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_level_comic_choujin_x_03_1797653454",
+      "bookId": "pub_level_comic_choujin_x_03",
+      "price": 56250,
+      "currentPrice": 56250,
+      "originalPrice": 75000,
+      "previousPrice": 52500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-19",
       "source": "gramedia_api"
     },
     {
@@ -160843,6 +160887,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_akasha__hell_teacher_nube_02_1797653454",
+      "bookId": "pub_akasha__hell_teacher_nube_02",
+      "price": 116250,
+      "currentPrice": 116250,
+      "originalPrice": 155000,
+      "previousPrice": 108500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-19",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_light_novel_aku_berteman_dengan_gadis_tercantik_ke2_di_kelas_vol_1_init",
       "bookId": "pub_light_novel_aku_berteman_dengan_gadis_tercantik_ke2_di_kelas_vol_1",
       "price": 88200,
@@ -161162,6 +161217,17 @@
       "availability": "AVAILABLE",
       "observedAt": "2026-12-01",
       "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_dr_stone_19_1797653017",
+      "bookId": "pub_dr_stone_19",
+      "price": 33750,
+      "currentPrice": 33750,
+      "originalPrice": 45000,
+      "previousPrice": 31500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-19",
+      "source": "gramedia_api_refresh"
     },
     {
       "id": "snap_pub_level_comic_bungo_stray_dogs_18_init",
@@ -166404,6 +166470,17 @@
       "previousPrice": 37500,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-01",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_akasha__kamen_rider_913_vol_2_1797653454",
+      "bookId": "pub_akasha__kamen_rider_913_vol_2",
+      "price": 37500,
+      "currentPrice": 37500,
+      "originalPrice": 50000,
+      "previousPrice": 35000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-19",
       "source": "gramedia_api"
     },
     {
@@ -172080,6 +172157,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_akasha__pluto_08__tamat_1797653454",
+      "bookId": "pub_akasha__pluto_08__tamat",
+      "price": 56250,
+      "currentPrice": 56250,
+      "originalPrice": 75000,
+      "previousPrice": 52500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-19",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_atelier_of_witch_hat_04_2026_init",
       "bookId": "pub_atelier_of_witch_hat_04_2026",
       "price": 40500,
@@ -174110,6 +174198,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_moriarty_the_patriot_20_1797653038",
+      "bookId": "pub_moriarty_the_patriot_20",
+      "price": 24000,
+      "currentPrice": 24000,
+      "originalPrice": 32000,
+      "previousPrice": 24000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-19",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_arakawa_under_the_bridge_13_init",
       "bookId": "pub_arakawa_under_the_bridge_13",
       "price": 45000,
@@ -174601,6 +174700,17 @@
       "previousPrice": 45000,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-01",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_18_eighteen_01_of_03_1797653038",
+      "bookId": "pub_18_eighteen_01_of_03",
+      "price": 33750,
+      "currentPrice": 33750,
+      "originalPrice": 45000,
+      "previousPrice": 31500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-19",
       "source": "gramedia_api_refresh"
     },
     {
@@ -183057,6 +183167,17 @@
       "previousPrice": 45000,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-01",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_atelier_of_witch_hat_03_2026_1797653045",
+      "bookId": "pub_atelier_of_witch_hat_03_2026",
+      "price": 36000,
+      "currentPrice": 36000,
+      "originalPrice": 45000,
+      "previousPrice": 33750,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-19",
       "source": "gramedia_api_refresh"
     },
     {
@@ -205279,6 +205400,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_the_fragrant_flower_blooms_with_dignity__kaoru__rin_12_1797653069",
+      "bookId": "pub_the_fragrant_flower_blooms_with_dignity__kaoru__rin_12",
+      "price": 36000,
+      "currentPrice": 36000,
+      "originalPrice": 45000,
+      "previousPrice": 33750,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-19",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_the_eminence_in_shadow_12_init",
       "bookId": "pub_the_eminence_in_shadow_12",
       "price": 58500,
@@ -220056,6 +220188,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_level_comic_dandadan_09_1797653076",
+      "bookId": "pub_level_comic_dandadan_09",
+      "price": 37500,
+      "currentPrice": 37500,
+      "originalPrice": 50000,
+      "previousPrice": 35000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-19",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_gokurakugai_vol_4_init",
       "bookId": "pub_gokurakugai_vol_4",
       "price": 58500,
@@ -231028,6 +231171,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_demon_slayer_kimetsu_no_yaiba_23_1797653081",
+      "bookId": "pub_demon_slayer_kimetsu_no_yaiba_23",
+      "price": 40000,
+      "currentPrice": 40000,
+      "originalPrice": 50000,
+      "previousPrice": 37500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-19",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_blue_box_10_init",
       "bookId": "pub_blue_box_10",
       "price": 40500,
@@ -232581,6 +232735,17 @@
       "previousPrice": 55000,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-01",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_tokyo_aliens_04_1797653082",
+      "bookId": "pub_tokyo_aliens_04",
+      "price": 41250,
+      "currentPrice": 41250,
+      "originalPrice": 55000,
+      "previousPrice": 38500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-19",
       "source": "gramedia_api_refresh"
     },
     {
@@ -236101,6 +236266,17 @@
       "previousPrice": 40000,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-01",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_dragon_ball_super_vol_22_1797653083",
+      "bookId": "pub_dragon_ball_super_vol_22",
+      "price": 32000,
+      "currentPrice": 32000,
+      "originalPrice": 40000,
+      "previousPrice": 28000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-19",
       "source": "gramedia_api_refresh"
     },
     {
@@ -250201,6 +250377,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_dragon_ball_super_vol_21_1797653094",
+      "bookId": "pub_dragon_ball_super_vol_21",
+      "price": 30000,
+      "currentPrice": 30000,
+      "originalPrice": 40000,
+      "previousPrice": 28000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-19",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_ragna_crimson_14_init",
       "bookId": "pub_ragna_crimson_14",
       "price": 49500,
@@ -252302,6 +252489,17 @@
       "previousPrice": 33750,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-01",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_hai_miiko_18__bookpaper_1797653096",
+      "bookId": "pub_hai_miiko_18__bookpaper",
+      "price": 33750,
+      "currentPrice": 33750,
+      "originalPrice": 45000,
+      "previousPrice": 31500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-19",
       "source": "gramedia_api_refresh"
     },
     {
@@ -272182,6 +272380,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_akasha_ito_junji_compilation_06_the_black_alley_1797653118",
+      "bookId": "pub_akasha_ito_junji_compilation_06_the_black_alley",
+      "price": 71250,
+      "currentPrice": 71250,
+      "originalPrice": 95000,
+      "previousPrice": 66500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-19",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_alya_sometimes_hides_her_feelings_in_russian_5_init",
       "bookId": "pub_alya_sometimes_hides_her_feelings_in_russian_5",
       "price": 58500,
@@ -274616,6 +274825,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_akasha_ito_junjis_selected_collection_crooked_1797653333",
+      "bookId": "pub_akasha_ito_junjis_selected_collection_crooked",
+      "price": 78750,
+      "currentPrice": 78750,
+      "originalPrice": 105000,
+      "previousPrice": 73500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-19",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_they_are_looking_at_me_init",
       "bookId": "pub_they_are_looking_at_me",
       "price": 56250,
@@ -274731,6 +274951,17 @@
       "previousPrice": 56250,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-01",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_they_are_looking_at_me_1797653333",
+      "bookId": "pub_they_are_looking_at_me",
+      "price": 56250,
+      "currentPrice": 56250,
+      "originalPrice": 75000,
+      "previousPrice": 52500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-19",
       "source": "gramedia_api_refresh"
     },
     {
@@ -287551,6 +287782,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_death_note_new_edition_07_tamat_1797653138",
+      "bookId": "pub_death_note_new_edition_07_tamat",
+      "price": 66000,
+      "currentPrice": 66000,
+      "originalPrice": 88000,
+      "previousPrice": 61600,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-19",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_akasha_record_of_ragnarok_16_init",
       "bookId": "pub_akasha_record_of_ragnarok_16",
       "price": 40500,
@@ -291968,6 +292210,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_bocchi_the_rock_03_1797653143",
+      "bookId": "pub_bocchi_the_rock_03",
+      "price": 33750,
+      "currentPrice": 33750,
+      "originalPrice": 45000,
+      "previousPrice": 31500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-19",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_farming_life_in_another_world_2_init",
       "bookId": "pub_farming_life_in_another_world_2",
       "price": 58500,
@@ -294664,6 +294917,17 @@
       "previousPrice": 36000,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-01",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_hai_miiko_34_bookpaper_1797653146",
+      "bookId": "pub_hai_miiko_34_bookpaper",
+      "price": 36000,
+      "currentPrice": 36000,
+      "originalPrice": 45000,
+      "previousPrice": 33750,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-19",
       "source": "gramedia_api_refresh"
     },
     {
@@ -301734,6 +301998,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_akasha_chainsaw_man_09_1797653154",
+      "bookId": "pub_akasha_chainsaw_man_09",
+      "price": 36000,
+      "currentPrice": 36000,
+      "originalPrice": 48000,
+      "previousPrice": 35000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-19",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_sword_art_online_the_movie_ordinal_scale_02_init",
       "bookId": "pub_sword_art_online_the_movie_ordinal_scale_02",
       "price": 49500,
@@ -306503,6 +306778,17 @@
       "previousPrice": 52500,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-01",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_akasha_the_liminal_zone_season_1_1797653159",
+      "bookId": "pub_akasha_the_liminal_zone_season_1",
+      "price": 52500,
+      "currentPrice": 52500,
+      "originalPrice": 70000,
+      "previousPrice": 49000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-19",
       "source": "gramedia_api_refresh"
     },
     {
@@ -313607,6 +313893,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_koloni_acoustic_feel_1797653335",
+      "bookId": "pub_koloni_acoustic_feel",
+      "price": 40600,
+      "currentPrice": 40600,
+      "originalPrice": 58000,
+      "previousPrice": 40600,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-19",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_dragon_ball_super_vol_19_init",
       "bookId": "pub_dragon_ball_super_vol_19",
       "price": 36000,
@@ -316888,6 +317185,17 @@
       "previousPrice": 33750,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-01",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_hai_miiko_31_bookpaper_1797653169",
+      "bookId": "pub_hai_miiko_31_bookpaper",
+      "price": 33750,
+      "currentPrice": 33750,
+      "originalPrice": 45000,
+      "previousPrice": 31500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-19",
       "source": "gramedia_api_refresh"
     },
     {
@@ -324453,6 +324761,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_akasha_ito_junji_compilation_04_lovesickness_1797653177",
+      "bookId": "pub_akasha_ito_junji_compilation_04_lovesickness",
+      "price": 73500,
+      "currentPrice": 73500,
+      "originalPrice": 98000,
+      "previousPrice": 68600,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-19",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_black_clover_23_init",
       "bookId": "pub_black_clover_23",
       "price": 36000,
@@ -328915,6 +329234,17 @@
       "previousPrice": 36000,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-01",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_akasha_chainsaw_man_05_1797653181",
+      "bookId": "pub_akasha_chainsaw_man_05",
+      "price": 36000,
+      "currentPrice": 36000,
+      "originalPrice": 48000,
+      "previousPrice": 33600,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-19",
       "source": "gramedia_api_refresh"
     },
     {
@@ -333874,6 +334204,17 @@
       "previousPrice": 40000,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-01",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_demon_slayer_kimetsu_no_yaiba_15_1797653187",
+      "bookId": "pub_demon_slayer_kimetsu_no_yaiba_15",
+      "price": 30000,
+      "currentPrice": 30000,
+      "originalPrice": 40000,
+      "previousPrice": 28000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-19",
       "source": "gramedia_api_refresh"
     },
     {
@@ -338869,6 +339210,17 @@
       "previousPrice": 20000,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-18",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_hiroshi_noharas_lunch_style_09_1797653192",
+      "bookId": "pub_hiroshi_noharas_lunch_style_09",
+      "price": 28000,
+      "currentPrice": 28000,
+      "originalPrice": 40000,
+      "previousPrice": 28000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-19",
       "source": "gramedia_api_refresh"
     },
     {
@@ -346305,6 +346657,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_jujutsu_kaisen_10_1797653200",
+      "bookId": "pub_jujutsu_kaisen_10",
+      "price": 30000,
+      "currentPrice": 30000,
+      "originalPrice": 40000,
+      "previousPrice": 28000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-19",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_hai_miiko_04_bookpaper_init",
       "bookId": "pub_hai_miiko_04_bookpaper",
       "price": 40500,
@@ -351204,6 +351567,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_sakamoto_days_03_1797653204",
+      "bookId": "pub_sakamoto_days_03",
+      "price": 33750,
+      "currentPrice": 33750,
+      "originalPrice": 45000,
+      "previousPrice": 31500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-19",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_one_room_of_happiness_10_init",
       "bookId": "pub_one_room_of_happiness_10",
       "price": 28800,
@@ -354021,6 +354395,17 @@
       "previousPrice": 22500,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-18",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_akasha_record_of_ragnarok_11_1797653207",
+      "bookId": "pub_akasha_record_of_ragnarok_11",
+      "price": 31500,
+      "currentPrice": 31500,
+      "originalPrice": 45000,
+      "previousPrice": 31500,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-19",
       "source": "gramedia_api_refresh"
     },
     {
@@ -385615,6 +386000,17 @@
       "previousPrice": 33750,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-01",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_the_apothecary_diaries_04_1797653238",
+      "bookId": "pub_the_apothecary_diaries_04",
+      "price": 33750,
+      "currentPrice": 33750,
+      "originalPrice": 45000,
+      "previousPrice": 31500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-19",
       "source": "gramedia_api_refresh"
     },
     {
@@ -425948,6 +426344,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_haikyu_fly_high_volleyball_19_1797653275",
+      "bookId": "pub_haikyu_fly_high_volleyball_19",
+      "price": 22400,
+      "currentPrice": 22400,
+      "originalPrice": 32000,
+      "previousPrice": 22400,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-19",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_lc_attack_on_titan_26_init",
       "bookId": "pub_lc_attack_on_titan_26",
       "price": 27000,
@@ -427409,6 +427816,17 @@
       "previousPrice": 8400,
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-18",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_haikyu_fly_high_volleyball_18_1797653276",
+      "bookId": "pub_haikyu_fly_high_volleyball_18",
+      "price": 19600,
+      "currentPrice": 19600,
+      "originalPrice": 28000,
+      "previousPrice": 19600,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-19",
       "source": "gramedia_api_refresh"
     },
     {
@@ -429730,6 +430148,17 @@
       "previousPrice": 8400,
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-18",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_haikyu_fly_high_volleyball_16_1797653278",
+      "bookId": "pub_haikyu_fly_high_volleyball_16",
+      "price": 19600,
+      "currentPrice": 19600,
+      "originalPrice": 28000,
+      "previousPrice": 19600,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-19",
       "source": "gramedia_api_refresh"
     },
     {
@@ -473746,6 +474175,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_yona_the_girl_standing_in_the_blush_of_dawn_34_1797653299",
+      "bookId": "pub_yona_the_girl_standing_in_the_blush_of_dawn_34",
+      "price": 22400,
+      "currentPrice": 22400,
+      "originalPrice": 32000,
+      "previousPrice": 22400,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-19",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_yona_the_girl_standing_in_the_blush_of_dawn_35_init",
       "bookId": "pub_yona_the_girl_standing_in_the_blush_of_dawn_35",
       "price": 20800,
@@ -504170,6 +504610,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_ghost_fixers_6_1797653454",
+      "bookId": "pub_ghost_fixers_6",
+      "price": 65000,
+      "currentPrice": 65000,
+      "originalPrice": 65000,
+      "previousPrice": 65000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-19",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_hirayasumi_vol_2_init",
       "bookId": "pub_hirayasumi_vol_2",
       "price": 69500,
@@ -504244,6 +504695,26 @@
     }
   ],
   "syncRuns": [
+    {
+      "id": "sync_1797653455",
+      "startedAt": "2026-12-19T04:01:25.000Z",
+      "finishedAt": "2026-12-19T04:10:55.000Z",
+      "sources": [
+        "Elex Media",
+        "m&c!",
+        "PGI"
+      ],
+      "pagesFetched": 24,
+      "productsFetched": 1520,
+      "productsAccepted": 1322,
+      "productsRejected": 628,
+      "productsUpdated": 857,
+      "productsInserted": 0,
+      "duplicatesResolved": 0,
+      "errors": [],
+      "durationMs": 569514,
+      "success": true
+    },
     {
       "id": "sync_1797630422",
       "startedAt": "2026-12-18T21:38:37.000Z",
@@ -504622,26 +505093,6 @@
       "duplicatesResolved": 0,
       "errors": [],
       "durationMs": 566058,
-      "success": true
-    },
-    {
-      "id": "sync_1796693523",
-      "startedAt": "2026-12-08T01:22:40.000Z",
-      "finishedAt": "2026-12-08T01:32:03.000Z",
-      "sources": [
-        "Elex Media",
-        "m&c!",
-        "PGI"
-      ],
-      "pagesFetched": 24,
-      "productsFetched": 1520,
-      "productsAccepted": 1320,
-      "productsRejected": 627,
-      "productsUpdated": 839,
-      "productsInserted": 6,
-      "duplicatesResolved": 0,
-      "errors": [],
-      "durationMs": 563217,
       "success": true
     }
   ]
