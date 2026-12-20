@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-19T21:03:51.000Z",
+  "lastUpdated": "2026-12-20T03:59:51.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -77563,7 +77563,7 @@
       "status": "RELEASED",
       "releaseDate": "2021-12-15",
       "isWednesdayRelease": true,
-      "currentPrice": 29050,
+      "currentPrice": 22400,
       "authors": [
         "Haruichi Furudate"
       ],
@@ -77581,7 +77581,7 @@
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
       "availability": "AVAILABLE",
-      "originalPrice": 41500,
+      "originalPrice": 32000,
       "isBindUp": false,
       "bindUpKind": null,
       "bindUpLabel": null
@@ -85134,7 +85134,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "originalPrice": 32000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -85406,7 +85406,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "originalPrice": 28000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -85829,7 +85829,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "originalPrice": 28000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -90567,7 +90567,7 @@
       "availability": "AVAILABLE",
       "releaseDate": "2023-09-01",
       "isWednesdayRelease": false,
-      "currentPrice": 33750,
+      "currentPrice": 31500,
       "originalPrice": 45000,
       "authors": [
         "Eiichiro Oda"
@@ -106988,7 +106988,7 @@
       "status": "RELEASED",
       "releaseDate": "2025-05-14",
       "isWednesdayRelease": true,
-      "currentPrice": 44000,
+      "currentPrice": 54400,
       "authors": [
         "FUJITA"
       ],
@@ -107006,7 +107006,7 @@
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
       "availability": "AVAILABLE",
-      "originalPrice": 55000,
+      "originalPrice": 68000,
       "isBindUp": false,
       "bindUpKind": null,
       "bindUpLabel": null
@@ -252805,6 +252805,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_akasha__wotakoi_love_is_hard_for_otaku__comic_anthology_1797739058",
+      "bookId": "pub_akasha__wotakoi_love_is_hard_for_otaku__comic_anthology",
+      "price": 54400,
+      "currentPrice": 54400,
+      "originalPrice": 68000,
+      "previousPrice": 44000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-20",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_overlord_vol_7_init",
       "bookId": "pub_overlord_vol_7",
       "price": 58500,
@@ -388362,6 +388373,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_haikyu_fly_high_volleyball_26_1797738959",
+      "bookId": "pub_haikyu_fly_high_volleyball_26",
+      "price": 22400,
+      "currentPrice": 22400,
+      "originalPrice": 32000,
+      "previousPrice": 29050,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-20",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_black_clover_17_init",
       "bookId": "pub_black_clover_17",
       "price": 36000,
@@ -426355,6 +426377,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_haikyu_fly_high_volleyball_19_1797738997",
+      "bookId": "pub_haikyu_fly_high_volleyball_19",
+      "price": 22400,
+      "currentPrice": 22400,
+      "originalPrice": 32000,
+      "previousPrice": 22400,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-20",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_lc_attack_on_titan_26_init",
       "bookId": "pub_lc_attack_on_titan_26",
       "price": 27000,
@@ -427827,6 +427860,17 @@
       "previousPrice": 19600,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-19",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_haikyu_fly_high_volleyball_18_1797738998",
+      "bookId": "pub_haikyu_fly_high_volleyball_18",
+      "price": 19600,
+      "currentPrice": 19600,
+      "originalPrice": 28000,
+      "previousPrice": 19600,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-20",
       "source": "gramedia_api_refresh"
     },
     {
@@ -430159,6 +430203,17 @@
       "previousPrice": 19600,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-19",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_haikyu_fly_high_volleyball_16_1797739000",
+      "bookId": "pub_haikyu_fly_high_volleyball_16",
+      "price": 19600,
+      "currentPrice": 19600,
+      "originalPrice": 28000,
+      "previousPrice": 19600,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-20",
       "source": "gramedia_api_refresh"
     },
     {
@@ -467929,6 +467984,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_one_piece_04_2023_1797739191",
+      "bookId": "pub_one_piece_04_2023",
+      "price": 31500,
+      "currentPrice": 31500,
+      "originalPrice": 45000,
+      "previousPrice": 33750,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-20",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_one_piece_06_2023_init",
       "bookId": "pub_one_piece_06_2023",
       "price": 29250,
@@ -504696,6 +504762,26 @@
   ],
   "syncRuns": [
     {
+      "id": "sync_1797739191",
+      "startedAt": "2026-12-20T03:49:45.000Z",
+      "finishedAt": "2026-12-20T03:59:51.000Z",
+      "sources": [
+        "Elex Media",
+        "m&c!",
+        "PGI"
+      ],
+      "pagesFetched": 24,
+      "productsFetched": 1520,
+      "productsAccepted": 1322,
+      "productsRejected": 628,
+      "productsUpdated": 857,
+      "productsInserted": 0,
+      "duplicatesResolved": 0,
+      "errors": [],
+      "durationMs": 605946,
+      "success": true
+    },
+    {
       "id": "sync_1797714231",
       "startedAt": "2026-12-19T20:54:51.000Z",
       "finishedAt": "2026-12-19T21:03:51.000Z",
@@ -505073,26 +505159,6 @@
       "duplicatesResolved": 0,
       "errors": [],
       "durationMs": 624108,
-      "success": true
-    },
-    {
-      "id": "sync_1796908978",
-      "startedAt": "2026-12-10T13:14:16.000Z",
-      "finishedAt": "2026-12-10T13:22:58.000Z",
-      "sources": [
-        "Elex Media",
-        "m&c!",
-        "PGI"
-      ],
-      "pagesFetched": 24,
-      "productsFetched": 1520,
-      "productsAccepted": 1321,
-      "productsRejected": 628,
-      "productsUpdated": 839,
-      "productsInserted": 5,
-      "duplicatesResolved": 0,
-      "errors": [],
-      "durationMs": 522158,
       "success": true
     }
   ]
