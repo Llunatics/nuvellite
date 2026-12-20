@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-20T03:59:51.000Z",
+  "lastUpdated": "2026-12-20T11:50:02.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -94473,7 +94473,7 @@
       "publisherShortName": "Elex Media",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/rr-litrc8v.jpg",
       "status": "RELEASED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2025-11-17",
       "isWednesdayRelease": false,
       "currentPrice": 63750,
@@ -482395,6 +482395,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_level_comic_jojos_bizarre_adventure_17__part_3_stardust_crusaders_1797767278",
+      "bookId": "pub_level_comic_jojos_bizarre_adventure_17__part_3_stardust_crusaders",
+      "price": 63750,
+      "currentPrice": 63750,
+      "originalPrice": 85000,
+      "previousPrice": 63750,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-20",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_level_comic_jojos_bizarre_adventure_18__part_4_diamond_is_unbreakable_init",
       "bookId": "pub_level_comic_jojos_bizarre_adventure_18__part_4_diamond_is_unbreakable",
       "price": 63750,
@@ -504762,6 +504773,26 @@
   ],
   "syncRuns": [
     {
+      "id": "sync_1797767402",
+      "startedAt": "2026-12-20T11:42:05.000Z",
+      "finishedAt": "2026-12-20T11:50:02.000Z",
+      "sources": [
+        "Elex Media",
+        "m&c!",
+        "PGI"
+      ],
+      "pagesFetched": 24,
+      "productsFetched": 1520,
+      "productsAccepted": 1322,
+      "productsRejected": 628,
+      "productsUpdated": 857,
+      "productsInserted": 0,
+      "duplicatesResolved": 0,
+      "errors": [],
+      "durationMs": 476705,
+      "success": true
+    },
+    {
       "id": "sync_1797739191",
       "startedAt": "2026-12-20T03:49:45.000Z",
       "finishedAt": "2026-12-20T03:59:51.000Z",
@@ -505139,26 +505170,6 @@
       "duplicatesResolved": 0,
       "errors": [],
       "durationMs": 621972,
-      "success": true
-    },
-    {
-      "id": "sync_1796979988",
-      "startedAt": "2026-12-11T08:56:04.000Z",
-      "finishedAt": "2026-12-11T09:06:28.000Z",
-      "sources": [
-        "Elex Media",
-        "m&c!",
-        "PGI"
-      ],
-      "pagesFetched": 24,
-      "productsFetched": 1520,
-      "productsAccepted": 1321,
-      "productsRejected": 628,
-      "productsUpdated": 841,
-      "productsInserted": 3,
-      "duplicatesResolved": 0,
-      "errors": [],
-      "durationMs": 624108,
       "success": true
     }
   ]
