@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-20T21:17:47.000Z",
+  "lastUpdated": "2026-12-21T04:22:15.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -94473,7 +94473,7 @@
       "publisherShortName": "Elex Media",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/rr-litrc8v.jpg",
       "status": "RELEASED",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "releaseDate": "2025-11-17",
       "isWednesdayRelease": false,
       "currentPrice": 59500,
@@ -104846,7 +104846,7 @@
       "categorySlugs": "buku/komik/manga/fantasi-1",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/evko4es912.jfif",
       "status": "PREORDER",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2026-12-23",
       "isWednesdayRelease": true,
       "currentPrice": 55000,
@@ -105319,6 +105319,44 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Verified Light Novel from PGI",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null
+    },
+    {
+      "id": "pub_akasha_record_of_ragnarok_22",
+      "slug": "akasha-record-of-ragnarok-22",
+      "title": "Akasha : Record of Ragnarok 22",
+      "originalTitle": "Record of Ragnarok",
+      "seriesId": "ser_record-of-ragnarok",
+      "seriesName": "Record of Ragnarok",
+      "volume": 22,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_mnc",
+      "publisherName": "m&c! Publishing",
+      "publisherShortName": "m&c!",
+      "imprint": null,
+      "categorySlugs": "buku/komik/manga/petualangan",
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/7-srncvvo2.jpg",
+      "status": "PREORDER",
+      "availability": "OUT_OF_STOCK",
+      "releaseDate": "2027-01-06",
+      "isWednesdayRelease": true,
+      "currentPrice": 50000,
+      "originalPrice": 50000,
+      "authors": [
+        "Azychika / Shinya Umemura"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "isbn13": "9786230321474",
+      "synopsis": "Dewa Pedang pertama, Susano’o-no-Mikoto\n\nKapten Unit 1 Shinsengumi, Okita Souji\n\nPertarungan antara Kapten Unit 1 Shinsengumi, Okita Soji melawan Dewa Pedang pertama, Susano’o-no-Mikoto akhirnya dimulai!! Okita langsung menyerang tanpa memberi waktu bagi Susano’o untuk menghunus pedangnya. Siapa sangka serangan itu berhasil menghancurkan sarung pedang Susano’o! Bagaimana wujud shinki yang digunakan Susano’o!? Pedang seperti apa yang berhasil membuat semua orang yang menyaksikannya tercengang!? Inilah pertarungan menegangkan antar ahli pedang!!\n\nPembantai terkuat dalam sejarah umat manusia vs pembantai terkuat di dunia dewa!!\n\nKeunggulan:\n\n- Terkenal di Jepang\n\n- Cocok untuk pembaca yang menyukai pertarungan para tokoh dalam sejarah maupun mitologi.\n\n- Ada versi animenya.\n\nDeskripsi Buku:\n\nDalam pertemuan untuk menentukan “keberlangsungan hidup umat manusia” yang diadakan di dunia langit setiap seribu tahun sekali, para dewa yang berkumpul di Valhalla telah memutuskan pemusnahan umat manusia. Akan tetapi, keputusan tersebut ditentang oleh seorang Valkyrie bernama Brynhildr. Dengan sengaja Brynhildr memancing emosi para dewa agar mereka mau memicu Ragnarok, pertarungan terakhir antara dewa melawan umat manusia.\n\nItulah klausa super spesial yang ada dalam undang-undang Valhalla, di mana 13 wakil umat manusia akan bertarung satu lawan satu dengan 13 wakil para dewa. Bila umat manusia berhasil memenangkan 7 pertarungan, maka mereka akan mendapat jaminan untuk hidup selama seribu tahun lagi.\n\nAkan tetapi, sejak lahirnya umat manusia, pasal ini belum pernah digunakan. Alasannya hanya satu, yakni manusia tidak akan pernah menang melawan dewa. Salah satu faktor yang menyebabkan itu adalah senjata umat manusia tidak akan bisa melukai dewa. Brynhidlr yang mengajukan Ragnarok jelas paham akan hal itu. Brynhildr pun mengatur siasat dengan mengajak para saudiri Valkyrie-nya untuk membantu umat manusia dengan mengubah wujud mereka menjadi senjata, sehingga manusia bisa bertarung sejajar dengan dewa.\n\nKisah Record of Ragnarok ini menghadirkan banyak tokoh yang berasal dari berbagai mitologi maupun sejarah. Beberapa contoh di antaranya adalah dewa petir Thor, Loki, Lu Bu, Jack the Ripper, Leonidas, dan masih banyak lagi yang lain.\n\nSetiap adegan pertarungan digambarkan dengan sangat seru sehingga membuat pembaca tanpa sadar akan menahan napas. Selain itu, para pembaca juga bisa belajar “sedikit” dari sejarah masing-masing tokoh yang bertarung. Sangat cocok bagi para pembaca yang menyukai komik aksi.\n\nDi Jepang, komik Record of Ragnarok atau yang juga dikenal dengan nama Shuumatsu no Walkure ini berhasil terjual sebanyak 4,3 juta eksemplar dan telah dikonfirmasi akan diadaptasi menjadi anime pada tahun 2021.\n\nPenerbit M&C menerbitkan komik ini di lini Akasha-lini khusus komik-komik dewasa- karena temanya yang cukup sensitif dan penggambaran adegan bertarung yang dahsyat.",
+      "gramediaUrl": "https://www.gramedia.com/products/akasha-record-of-ragnarok-22",
+      "classificationStatus": "ACCEPTED",
+      "classificationConfidence": 0.95,
+      "classificationReason": "Verified Manga from m&c!",
       "isBindUp": false,
       "bindUpKind": null,
       "bindUpLabel": null
@@ -110063,7 +110101,7 @@
       "availability": "AVAILABLE",
       "releaseDate": "2026-10-26",
       "isWednesdayRelease": false,
-      "currentPrice": 116100,
+      "currentPrice": 96750,
       "originalPrice": 129000,
       "authors": [
         "Sesuji"
@@ -110100,7 +110138,7 @@
       "availability": "AVAILABLE",
       "releaseDate": "2025-09-15",
       "isWednesdayRelease": false,
-      "currentPrice": 116100,
+      "currentPrice": 96750,
       "originalPrice": 129000,
       "authors": [
         "Sesuji"
@@ -119940,8 +119978,8 @@
       "author": "Azychika / Shinya Umemura",
       "type": "MANGA",
       "status": "ONGOING",
-      "totalVolumes": 21,
-      "latestVolume": 21,
+      "totalVolumes": 22,
+      "latestVolume": 22,
       "availableVolumes": [
         7,
         8,
@@ -119957,7 +119995,8 @@
         18,
         19,
         20,
-        21
+        21,
+        22
       ],
       "missingVolumes": [
         1,
@@ -501117,6 +501156,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_level_comic_jojos_bizarre_adventure_17__part_3_stardust_crusaders_1797826772",
+      "bookId": "pub_level_comic_jojos_bizarre_adventure_17__part_3_stardust_crusaders",
+      "price": 59500,
+      "currentPrice": 59500,
+      "originalPrice": 85000,
+      "previousPrice": 59500,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-21",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_level_comic_jojos_bizarre_adventure_18__part_4_diamond_is_unbreakable_init",
       "bookId": "pub_level_comic_jojos_bizarre_adventure_18__part_4_diamond_is_unbreakable",
       "price": 63750,
@@ -522608,6 +522658,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_novel_tentang_suatu_tempat_di_wilayah_kinki_new_cover_1797826934",
+      "bookId": "pub_novel_tentang_suatu_tempat_di_wilayah_kinki_new_cover",
+      "price": 96750,
+      "currentPrice": 96750,
+      "originalPrice": 129000,
+      "previousPrice": 116100,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-21",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_novel_tentang_ziarah_yang_terkutuk_init",
       "bookId": "pub_novel_tentang_ziarah_yang_terkutuk",
       "price": 108000,
@@ -522691,6 +522752,17 @@
       "previousPrice": 129000,
       "availability": "AVAILABLE",
       "observedAt": "2026-11-17",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_tentang_suatu_tempat_di_wilayah_kinki_1797826934",
+      "bookId": "pub_tentang_suatu_tempat_di_wilayah_kinki",
+      "price": 96750,
+      "currentPrice": 96750,
+      "originalPrice": 129000,
+      "previousPrice": 116100,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-21",
       "source": "gramedia_api"
     },
     {
@@ -524300,6 +524372,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_tokyo_aliens_09_1797826934",
+      "bookId": "pub_tokyo_aliens_09",
+      "price": 55000,
+      "currentPrice": 55000,
+      "originalPrice": 55000,
+      "previousPrice": 55000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-21",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_magic_knight_rayearth_vol_3_init",
       "bookId": "pub_magic_knight_rayearth_vol_3",
       "price": 85000,
@@ -524591,9 +524674,39 @@
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-04-29",
       "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_akasha_record_of_ragnarok_22_init",
+      "bookId": "pub_akasha_record_of_ragnarok_22",
+      "price": 50000,
+      "currentPrice": 50000,
+      "originalPrice": 50000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2027-01-06",
+      "source": "gramedia_api"
     }
   ],
   "syncRuns": [
+    {
+      "id": "sync_1797826935",
+      "startedAt": "2026-12-21T04:12:08.000Z",
+      "finishedAt": "2026-12-21T04:22:15.000Z",
+      "sources": [
+        "Elex Media",
+        "m&c!",
+        "PGI"
+      ],
+      "pagesFetched": 24,
+      "productsFetched": 1520,
+      "productsAccepted": 1322,
+      "productsRejected": 630,
+      "productsUpdated": 854,
+      "productsInserted": 1,
+      "duplicatesResolved": 0,
+      "errors": [],
+      "durationMs": 607029,
+      "success": true
+    },
     {
       "id": "sync_1797801467",
       "startedAt": "2026-12-20T21:08:36.000Z",
@@ -524972,26 +525085,6 @@
       "duplicatesResolved": 0,
       "errors": [],
       "durationMs": 572267,
-      "success": true
-    },
-    {
-      "id": "sync_1797163436",
-      "startedAt": "2026-12-13T11:53:40.000Z",
-      "finishedAt": "2026-12-13T12:03:56.000Z",
-      "sources": [
-        "Elex Media",
-        "m&c!",
-        "PGI"
-      ],
-      "pagesFetched": 24,
-      "productsFetched": 1520,
-      "productsAccepted": 1321,
-      "productsRejected": 628,
-      "productsUpdated": 842,
-      "productsInserted": 2,
-      "duplicatesResolved": 0,
-      "errors": [],
-      "durationMs": 615891,
       "success": true
     }
   ]

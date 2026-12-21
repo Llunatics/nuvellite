@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-20T21:17:47.000Z",
+  "lastUpdated": "2026-12-21T04:22:15.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -81203,7 +81203,7 @@
       "publisherShortName": "Elex Media",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/rr-litrc8v.jpg",
       "status": "RELEASED",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "currentPrice": 59500,
       "originalPrice": 85000,
       "releaseDate": "2025-11-17",
@@ -90227,7 +90227,7 @@
       "imprint": null,
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/evko4es912.jfif",
       "status": "PREORDER",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "currentPrice": 55000,
       "originalPrice": 55000,
       "releaseDate": "2026-12-23",
@@ -90653,6 +90653,40 @@
       ],
       "classificationStatus": "ACCEPTED",
       "gramediaUrl": "https://www.gramedia.com/products/light-novel-makeine-heroine-yang-patah-hati-ternyata-banyak-vol-2"
+    },
+    {
+      "id": "pub_akasha_record_of_ragnarok_22",
+      "slug": "akasha-record-of-ragnarok-22",
+      "title": "Akasha : Record of Ragnarok 22",
+      "originalTitle": "Record of Ragnarok",
+      "isbn13": "9786230321474",
+      "volume": 22,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_mnc",
+      "publisherName": "m&c! Publishing",
+      "publisherShortName": "m&c!",
+      "imprint": null,
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/7-srncvvo2.jpg",
+      "status": "PREORDER",
+      "availability": "OUT_OF_STOCK",
+      "currentPrice": 50000,
+      "originalPrice": 50000,
+      "releaseDate": "2027-01-06",
+      "isWednesdayRelease": true,
+      "seriesId": "ser_record-of-ragnarok",
+      "seriesName": "Record of Ragnarok",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null,
+      "authors": [
+        "Azychika / Shinya Umemura"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "classificationStatus": "ACCEPTED",
+      "gramediaUrl": "https://www.gramedia.com/products/akasha-record-of-ragnarok-22"
     },
     {
       "id": "pub_akasha_mountain_ghost_stories",
@@ -94579,7 +94613,7 @@
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/heg---0t93.jpeg",
       "status": "PUBLISHED",
       "availability": "AVAILABLE",
-      "currentPrice": 116100,
+      "currentPrice": 96750,
       "originalPrice": 129000,
       "releaseDate": "2026-10-26",
       "isWednesdayRelease": false,
@@ -94612,7 +94646,7 @@
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/i-cvlu7u7t.png",
       "status": "PUBLISHED",
       "availability": "AVAILABLE",
-      "currentPrice": 116100,
+      "currentPrice": 96750,
       "originalPrice": 129000,
       "releaseDate": "2025-09-15",
       "isWednesdayRelease": false,
@@ -104419,8 +104453,8 @@
       "author": "Azychika / Shinya Umemura",
       "type": "MANGA",
       "status": "ONGOING",
-      "totalVolumes": 21,
-      "latestVolume": 21,
+      "totalVolumes": 22,
+      "latestVolume": 22,
       "availableVolumes": [
         7,
         8,
@@ -104436,7 +104470,8 @@
         18,
         19,
         20,
-        21
+        21,
+        22
       ],
       "missingVolumes": [
         1,
