@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-21T04:22:15.000Z",
+  "lastUpdated": "2026-12-21T14:32:03.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -58967,7 +58967,7 @@
       "publisherShortName": "m&c!",
       "coverImage": "https://cdn.gramedia.com/uploads/picture_meta/2023/5/24/6unch9kh32gnag8hehn4ex.jpg",
       "status": "RELEASED",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "currentPrice": 31200,
       "originalPrice": 48000,
       "releaseDate": "2023-05-24",
@@ -90689,6 +90689,176 @@
       "gramediaUrl": "https://www.gramedia.com/products/akasha-record-of-ragnarok-22"
     },
     {
+      "id": "pub_one_punch_man_34",
+      "slug": "one-punch-man-34",
+      "title": "One Punch Man 34",
+      "originalTitle": "One Punch Man",
+      "isbn13": "9786230081064",
+      "volume": 34,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_elex",
+      "publisherName": "Elex Media Komputindo",
+      "publisherShortName": "Elex Media",
+      "imprint": null,
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/nx58n049-7.jpg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "currentPrice": 45000,
+      "originalPrice": 45000,
+      "releaseDate": "2026-12-21",
+      "isWednesdayRelease": false,
+      "seriesId": "ser_one-punch-man",
+      "seriesName": "One Punch Man",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null,
+      "authors": [
+        "One & Yusuke Murata"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "classificationStatus": "ACCEPTED",
+      "gramediaUrl": "https://www.gramedia.com/products/one-punch-man-34"
+    },
+    {
+      "id": "pub_youth_x_machinegun_aoharu_x_kikanju_14",
+      "slug": "youth-x-machinegun-aoharu-x-kikanju-14",
+      "title": "Youth x Machinegun Aoharu x Kikanju 14",
+      "originalTitle": "Youth x Machinegun Aoharu x Kikanju",
+      "isbn13": "9786230081477",
+      "volume": 14,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_elex",
+      "publisherName": "Elex Media Komputindo",
+      "publisherShortName": "Elex Media",
+      "imprint": null,
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/ajconn--ir.jpg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "currentPrice": 50000,
+      "originalPrice": 50000,
+      "releaseDate": "2026-12-21",
+      "isWednesdayRelease": false,
+      "seriesId": "ser_youth-x-machinegun-aoharu-x-kikanju",
+      "seriesName": "Youth x Machinegun Aoharu x Kikanju",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null,
+      "authors": [
+        "Naoe "
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "classificationStatus": "ACCEPTED",
+      "gramediaUrl": "https://www.gramedia.com/products/youth-x-machinegun-aoharu-x-kikanju-14"
+    },
+    {
+      "id": "pub_light_novel_overlord_6_the_men_in_the_kingdom_part_ii",
+      "slug": "light-novel-overlord-6-the-men-in-the-kingdom-part-ii",
+      "title": "Light Novel: Overlord 6 - The Men in The Kingdom Part II",
+      "originalTitle": "Overlord",
+      "isbn13": "9786347811912",
+      "volume": 6,
+      "category": "Light Novel",
+      "format": "LIGHT_NOVEL",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "publisherShortName": "PGI",
+      "imprint": null,
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/agt-k6tgv-.jpg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "currentPrice": 159000,
+      "originalPrice": 159000,
+      "releaseDate": "2026-12-21",
+      "isWednesdayRelease": false,
+      "seriesId": "ser_overlord-ln",
+      "seriesName": "Overlord (Novel)",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null,
+      "authors": [
+        "Kugane Maruyama"
+      ],
+      "genres": [
+        "Light Novel"
+      ],
+      "classificationStatus": "ACCEPTED",
+      "gramediaUrl": "https://www.gramedia.com/products/light-novel-overlord-6-the-men-in-the-kingdom-part-ii"
+    },
+    {
+      "id": "pub_fall_in_love_you_false_angels_vol_01",
+      "slug": "fall-in-love-you-false-angels-vol-01",
+      "title": "Fall in Love, You False Angels Vol. 01",
+      "originalTitle": "Fall in Love, You False Angels",
+      "isbn13": "9786347811899",
+      "volume": 1,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "publisherShortName": "PGI",
+      "imprint": null,
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/a-l-l-fnae.jpg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "releaseDate": "2026-12-21",
+      "isWednesdayRelease": false,
+      "seriesId": "ser_fall-in-love-you-false-angels",
+      "seriesName": "Fall in Love, You False Angels",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null,
+      "authors": [
+        "Coco Uzuki"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "classificationStatus": "ACCEPTED",
+      "gramediaUrl": "https://www.gramedia.com/products/fall-in-love-you-false-angels-vol-01"
+    },
+    {
+      "id": "pub_mana_hantunya_vol_01",
+      "slug": "mana-hantunya-vol-01",
+      "title": "Mana Hantunya!? Vol. 01",
+      "originalTitle": "Mana Hantunya!?",
+      "isbn13": "9786347811813",
+      "volume": 1,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "publisherShortName": "PGI",
+      "imprint": null,
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/5ah-6amcxa.jpg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "releaseDate": "2026-12-21",
+      "isWednesdayRelease": false,
+      "seriesId": "ser_mana-hantunya",
+      "seriesName": "Mana Hantunya!?",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null,
+      "authors": [
+        "Konoshimaruka"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "classificationStatus": "ACCEPTED",
+      "gramediaUrl": "https://www.gramedia.com/products/mana-hantunya-vol-01"
+    },
+    {
       "id": "pub_akasha_mountain_ghost_stories",
       "slug": "akasha-mountain-ghost-stories",
       "title": "Akasha : Mountain Ghost Stories",
@@ -94934,6 +95104,74 @@
       ],
       "classificationStatus": "ACCEPTED",
       "gramediaUrl": "https://www.gramedia.com/products/light-novel-doraemon-nobitas-earth-symphony"
+    },
+    {
+      "id": "pub_komik_sains_seru_penjelajahan_alam_semesta",
+      "slug": "komik-sains-seru-penjelajahan-alam-semesta",
+      "title": "Komik Sains Seru: Penjelajahan Alam Semesta",
+      "originalTitle": "Komik Sains Seru: Penjelajahan Alam Semesta",
+      "isbn13": "9786230081262",
+      "volume": null,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_elex",
+      "publisherName": "Elex Media Komputindo",
+      "publisherShortName": "Elex Media",
+      "imprint": null,
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/mar1aikn0-.jpg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "currentPrice": 129000,
+      "originalPrice": 129000,
+      "releaseDate": "2026-12-21",
+      "isWednesdayRelease": false,
+      "seriesId": "ser_sains-seru-penjelajahan-alam-semesta",
+      "seriesName": "Sains Seru: Penjelajahan Alam Semesta",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null,
+      "authors": [
+        "Yusup Somadinata"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "classificationStatus": "ACCEPTED",
+      "gramediaUrl": "https://www.gramedia.com/products/komik-sains-seru-penjelajahan-alam-semesta"
+    },
+    {
+      "id": "pub_tentang_suatu_tempat_di_wilayah_kinki_sisi_lain",
+      "slug": "tentang-suatu-tempat-di-wilayah-kinki-sisi-lain",
+      "title": "Tentang Suatu Tempat di Wilayah Kinki -Sisi Lain-",
+      "originalTitle": "Tentang Suatu Tempat di Wilayah Kinki -Sisi Lain",
+      "isbn13": "9786347811929",
+      "volume": null,
+      "category": "Light Novel",
+      "format": "LIGHT_NOVEL",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "publisherShortName": "PGI",
+      "imprint": null,
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/zw3inpimp5.jpg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "currentPrice": 129000,
+      "originalPrice": 129000,
+      "releaseDate": "2026-12-21",
+      "isWednesdayRelease": false,
+      "seriesId": "ser_tentang-suatu-tempat-di-wilayah-kinki-sisi-lain",
+      "seriesName": "Tentang Suatu Tempat di Wilayah Kinki -Sisi Lain",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null,
+      "authors": [
+        "Sesuji"
+      ],
+      "genres": [
+        "Light Novel"
+      ],
+      "classificationStatus": "ACCEPTED",
+      "gramediaUrl": "https://www.gramedia.com/products/tentang-suatu-tempat-di-wilayah-kinki-sisi-lain"
     }
   ],
   "series": [
@@ -98519,6 +98757,25 @@
       "description": "Happy terperangkap di dunia lain yang sama sekali berbeda. Dunia yang dipenuhi dengan binatang dan tidak ada manusia! Apakah Happy akan rindu kembali ke dunianya bersama Natsu dkk, atau Happy malah memilih tinggal di dunia lain selamanya!?\n\nFairy Tail Happy Adventure 1 ini merupakan karya dari mangaka Hiro Mashima. Komik ini bergenre fantasi. Dalam komik genre fantasi, penggambaran suasana dan tokoh keseluruhannya berkaitan dengan dunia fantasi. Adanya alur cerita yang magis dan latar tempatnya yang terlihat seolah tidak ada di dunia nyata. Contoh komik bergenre fantasi ini adalah Sailor Moon, Yugi-Oh, dan lain-lain.\n\nHiro Mashima (真島 , Mashima Hiro, lahir 3 Mei 1977) adalah seorang seniman manga Jepang. Ia meraih kesuksesan dengan serial pertamanya Rave Master, diterbitkan di Majalah Shonen Mingguan Kodansha dari 1999 hingga 2005. Karya terlarisnya, Fairy Tail, diterbitkan di majalah yang sama dari 2006 hingga 2017, menjadi salah satu seri manga terlaris dengan lebih dari 72 juta eksemplar dicetak. Mashima memulai Edens Zero yang sedang berlangsung pada tahun 2018.\n\nFairy Tail memenangkan Penghargaan Manga Kodansha untuk manga shōnen pada tahun 2009, dan Mashima diberi penghargaan Harvey Awards International Spotlight pada tahun 2017 dan Penghargaan Khusus Fauve di Festival Komik Internasional Angoulême 2018."
     },
     {
+      "id": "ser_fall-in-love-you-false-angels",
+      "slug": "fall-in-love-you-false-angels",
+      "name": "Fall in Love, You False Angels",
+      "originalTitle": "Fall in Love, You False Angels",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "author": "Coco Uzuki",
+      "type": "MANGA",
+      "status": "ONGOING",
+      "totalVolumes": 1,
+      "latestVolume": 1,
+      "availableVolumes": [
+        1
+      ],
+      "missingVolumes": [],
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/a-l-l-fnae.jpg",
+      "description": "Otogi Katsura selalu memerankan sosok gadis cantik sempurna demi mempertahankan citra dirinya yang diharapkan orang lain. Julukannya di sekolah adalah \"malaikat pemikat hati”. Namun, sisi lainnya yang seharusnya tidak diperlihatkan pada siapa pun justru diketahui Toki Ninomae, cowok sempurna yang selama ini menarik perhatian Otogi. Sebenarnya, Toki juga punya sisi lain sepertinya sehingga Otogi mulai jatuh hati pada Toki.\n\nSaat Otogi mengaku bahwa dirinya menyebut Toki sebagai “Ikkoku” di dalam hati, Toki justru menyukai nama panggilan itu!?\n\nKisah cinta dua orang yang saling mengelabui dengan berpura-pura sempurna ini menuai respons luar biasa dalam waktu singkat! ♡\n\nKeunggulan Buku:\n\n- Romansa dua karakter berkepribadian menarik dengan unsur komedi yang ringan dan menghibur.\n\n- Visual karakter yang ekspresif dan menawan.\n\n- Pemenang ke-49 Kodansha Manga Award 2025 kategori Shoujo; Peringkat ke-9 Next Manga Awards 2024 kategori komik cetak, sekaligus meraih U-NEXT Prize; Peringkat ke-5 Kono Manga ga Sugoi! 2025 kategori pembaca perempuan.\n\n- Mendapatkan adaptasi anime di 2027."
+    },
+    {
       "id": "ser_farming-life-in-another-world",
       "slug": "farming-life-in-another-world",
       "name": "Farming Life in Another World",
@@ -102036,6 +102293,25 @@
       "description": "Aku, Kazuhiko Nukumizu—seorang figuran di kelas—tanpa sengaja menyaksikan Anna Yanami si gadis populer ditolak oleh seorang lelaki.\n\n“Padahal dulu dia memintaku jadi istrinya, lho! Bukannya itu kejam?”\n\n“Memangnya itu kapan?”\n\n“Sekitar umur kami 4 atau 5 tahun.”\n\n… Lah. Itu, sih, sudah enggak valid.\n\nDengan peristiwa itu sebagai pemicunya … entah kenapa para gadis yang dipenuhi aura kekalahan dan patah hati—seperti Lemon Yakishio dari Klub Atletik dan Chika Komari dari Klub Literatur—malah bermunculan!\n\n“Nukumizu-kun. Gadis itu bisa dibagi jadi dua jenis. Teman masa kecil atau pelakor.”\n\n“Begitu, ya … Klasifikasimu cukup berani.”\n\n… Berbahagialah, wahai gadis-gadis yang justru bersinar setelah ditolak. Kisah masa muda misterius yang melibatkan para gadis yang patah hati—Makeine—dimulai di sini!\n\nKeunggulan:\n\n-Mengusung genre romcom yang banyak digemari pembaca.\n\n-Menyajikan karakter yang menarik dengan interaksi beragam, memberikan kesan kuat, menjadikannya favorit penggemar.\n\n-Unsur drama percintaan dengan bumbu komedi dalam keseharian anak sekolah membuat ceritanya ringan dan mudah dinikmati.\n\n-Memiliki adaptasi anime satu musim yang sukses ditayangkan di tahun 2024.\n\n***\n\nPernahkah Anda terpikir betapa menariknya dunia yang terbuka lebar melalui lembaran buku? Membaca bukan sekadar kegiatan rutin, melainkan sebuah petualangan tanpa batas ke dalam imajinasi dan pengetahuan. Aktivitas ini mampu mengasah pikiran, membuka wawasan, serta memperkaya kosakata. Membaca adalah pintu menuju dunia luas di luar diri kita.\n\nUntuk membangun kebiasaan membaca, tetapkan waktu khusus setiap hari. Anda bisa memulainya dengan membaca sebelum tidur atau menyempatkan waktu di pagi hari. Konsistensi adalah kunci utama.\n\nPilihlah buku yang sesuai dengan minat dan tingkat literasi Anda. Mulailah dari bacaan yang terasa nyaman dan menyenangkan agar kebiasaan ini dapat bertahan lama.\n\nDi antara jenis buku lainnya, komik memang disukai oleh semua kalangan mulai dari anak kecil hingga orang dewasa. Alasan komik lebih disukai oleh banyak orang karena disajikan dengan penuh dengan gambar dan cerita yang mengasyikan sehingga mampu menghilangkan rasa bosan di kala waktu senggang.\n\nKomik seringkali dijadikan sebagai koleksi dan diburu oleh penggemarnya karena serinya yang cukup terkenal dan kepopulerannya terus berlanjut sampai saat ini. Dalam memilih jenis komik, ada baiknya perhatikan terlebih dahulu ringkasan cerita komik di sampul bagian belakang sehingga sesuai dengan preferensi pribadi pembaca."
     },
     {
+      "id": "ser_mana-hantunya",
+      "slug": "mana-hantunya",
+      "name": "Mana Hantunya!?",
+      "originalTitle": "Mana Hantunya!?",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "author": "Konoshimaruka",
+      "type": "MANGA",
+      "status": "ONGOING",
+      "totalVolumes": 1,
+      "latestVolume": 1,
+      "availableVolumes": [
+        1
+      ],
+      "missingVolumes": [],
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/5ah-6amcxa.jpg",
+      "description": "Makoto Kurokiri adalah remaja dengan “aura pemikat roh” tinggi yang selalu menarik perhatian makhluk gaib yang seharusnya tak terlihat. Dunia Makoto mulai berubah total sejak bertemu Michiru Tachibana, gadis yang mendedikasikan seluruh ambisi dan energinya untuk Klub Okultisme.\n\nKisah menyegarkan bertema horor komedi masa muda antara pemuda yang selalu dikejar hantu dan gadis yang justru getol memburu hantu pun dimulai!!\n\nKeunggulan Buku:\n\n- Perpaduan horor dan komedi unik dengan karakter remaja yang ekspresif\n\n- Mendapat pujian dari sejumlah mangaka ternama, di antaranya Junji Ito (Uzumaki), Yama Wayama (Onna no Sono no Hoshi), dan Yusuke Murata (One-Punch Man).\n\n- Peringkat ke-4 kategori komik dalam Next Manga Awards 2025 dan peringkat ke-35 kategori shonen dalam Kono Manga ga Sugoi! 2025.\n\n- Ceritanya dapat dinikmati oleh penggemar horor, komedi, supernatural, maupun slice of life."
+    },
+    {
       "id": "ser_mao",
       "slug": "mao",
       "name": "MAO",
@@ -103402,8 +103678,8 @@
       "author": "One & Yusuke Murata",
       "type": "MANGA",
       "status": "ONGOING",
-      "totalVolumes": 33,
-      "latestVolume": 33,
+      "totalVolumes": 34,
+      "latestVolume": 34,
       "availableVolumes": [
         1,
         2,
@@ -103437,7 +103713,8 @@
         30,
         31,
         32,
-        33
+        33,
+        34
       ],
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/433ep5en32.jpg",
@@ -103700,14 +103977,15 @@
       "author": "Kugane Maruyama",
       "type": "LIGHT_NOVEL",
       "status": "ONGOING",
-      "totalVolumes": 5,
-      "latestVolume": 5,
+      "totalVolumes": 6,
+      "latestVolume": 6,
       "availableVolumes": [
         1,
         2,
         3,
         4,
-        5
+        5,
+        6
       ],
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/tn1idczoto.jpg",
@@ -104808,6 +105086,23 @@
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/items/9786020299297_saike_s-repeated-days-01.jpg",
       "description": "Apakah Anda penggemar komik atau kartun Jepang dengan cerita time loop seperti Steins: Gate, Puella Magi Madoka Magica, Re: Zero, dan sejenisnya?\n\nJika demikian, maka Anda pasti akan menyukai komik satu ini, Saike's Repeated Days 1.\n\nDalam Saike's Repeated Days, Anda akan mengikuti Saike, seorang remaja biasa yang tidak punya aspirasi apa-apa dalam hidup.\n\nSuatu hari, Saike menyaksikan teman masa kecilnya, Mikan, meninggal di depan matanya. Depresi ditinggal teman baik, Saike melompat ke kolam hanya untuk kemudian terbangun kembali di hari kematian Mikan. Hari pun itu pun terus berulang seraya Saike berusaha untuk menyelamatkan teman masa kecilnya dari kematiannya.\n\nKomik ini sangat seru untuk disimak berkat plot yang menarik dengan ending yang sulit diduga. Apalagi, insiden yang menimpa Mikan ini menjadi pembangkit kekuatan psikis dalam diri Saike yang tentunya akan membawa berbagai konsekuensi ke depannya.\n\nBagi Anda penggemar manga aksi yang menginginkan cerita di mana Anda harus sedikit memutar otak, inilah manga yang Anda cari.\n\nSinopsis\n\nSaike Kuzushiro siswa kelas tiga SMP pasaran tanpa kemampuan istimewa atau cita-cita. Saike bosan dengan rutinitasnya. Suatu hari, Mikan temannya sejak kecil meninggal dalam kecelakaan. Waktu Saike yang putus asa terjun ke kolam, hari kematian Mikan karena kecelakaan pun kembali berulang. Saike yang merasa wajib menolong Mikan pun berkali-kali mengulang ‘hari ini’?\n\nInformasi lain:\n\nFormat: Soft Cover\n\nTebal: 208 halaman\n\nTanggal Terbit: 11 Januari 2017\n\nPenerbit: Elex Media Komputindo\n\nBerat: 0.1300 kg\n\nLebar: 11.4 cm\n\nISBN: 9786020299297"
+    },
+    {
+      "id": "ser_sains-seru-penjelajahan-alam-semesta",
+      "slug": "sains-seru-penjelajahan-alam-semesta",
+      "name": "Sains Seru: Penjelajahan Alam Semesta",
+      "originalTitle": "Sains Seru: Penjelajahan Alam Semesta",
+      "publisherId": "pub_elex",
+      "publisherName": "Elex Media Komputindo",
+      "author": "Yusup Somadinata",
+      "type": "MANGA",
+      "status": "ONGOING",
+      "totalVolumes": 1,
+      "latestVolume": 1,
+      "availableVolumes": [],
+      "missingVolumes": [],
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/mar1aikn0-.jpg",
+      "description": "Dodi, Dewi, Robi si robot, dan Ali si alien menjalankan misi mustahil, yaitu mendarat dan menjelajahi tiap planet di tata surya. Tiap berhenti di satu planet, mereka harus menghadapi radiasi Matahari di Planet Merkurius, hujan asam di Planet Venus, dan bahaya ekstrem lainnya. Apakah mereka berhasil menyelesaikan misi dan kembali ke Bumi dengan selamat? Apakah mereka menemukan hal baru yang dapat mengubah pandangan manusia terhadap tata surya? Yuk, ikuti petualangan mereka!\n\nSelling Point:\n\n- Penulis banyak menulis buku dan aktif.\n\n- Beberapa bukunya selalu menjadi buku laris.\n\n- Tema luar angkasa merupakan salah satu tema yang disukai anak-anak."
     },
     {
       "id": "ser_saint-seiya-final-edition",
@@ -106273,6 +106568,23 @@
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/heg---0t93.jpeg",
       "description": "TEMAN SAYA MENGHILANG.\n\nJika Anda memiliki informasi, mohon hubungi saya.\n\nTeman saya adalah editor baru yang sempat memegang proyek untuk edisi khusus sebuah majalah okultisme. Karena tugas tersebut, ia mengumpulkan dokumen dan materi dari berbagai sumber hingga akhirnya menyadari keanehan yang tersembunyi di suatu tempat di wilayah Kinki ….\n\nBuku ini merangkum berbagai tulisan dari sejumlah media yang ia dan saya kumpulkan. Sebagian besar dari tulisan di dalamnya memiliki keterkaitan dengan “suatu tempat” di wilayah Kinki.\n\nOleh karena itu, saya butuh bantuan. Jika Anda memiliki informasi, mohon hubungi saya.\n\nKeunggulan Buku:\n\n- Salah satu novel horor mega best seller di Jepang yang sudah terjual sebanyak 800.000 eksemplar.\n\n- Novel genre horor mockumentary di mana batas antara fiksi dan nyata terasa kabur, membuat pembaca seolah ikut masuk ke dalam cerita.\n\n- Misteri yang disajikan menarik dan bisa mengajak pembaca untuk ikut berspekulasi.\n\n- Terdapat dokumen berupa foto-foto penunjang dari cerita yang ada di dalam novel ini.\n\n- Memiliki adaptasi film yang baru dirilis di tahun 2025 dan juga komik.\n\n***\n\nPernahkah Anda terpikir betapa menariknya dunia yang terbuka lebar melalui lembaran buku? Membaca bukan sekadar kegiatan rutin, melainkan sebuah petualangan tanpa batas ke dalam imajinasi dan pengetahuan. Aktivitas ini mampu mengasah pikiran, membuka wawasan, serta memperkaya kosakata. Membaca adalah pintu menuju dunia luas di luar diri kita.\n\nUntuk membangun kebiasaan membaca, tetapkan waktu khusus setiap hari. Anda bisa memulainya dengan membaca sebelum tidur atau menyempatkan waktu di pagi hari. Konsistensi adalah kunci utama.\n\nPilihlah buku yang sesuai dengan minat dan tingkat literasi Anda. Mulailah dari bacaan yang terasa nyaman dan menyenangkan agar kebiasaan ini dapat bertahan lama.\n\nDi antara jenis buku lainnya, komik memang disukai oleh semua kalangan mulai dari anak kecil hingga orang dewasa. Alasan komik lebih disukai oleh banyak orang karena disajikan dengan penuh dengan gambar dan cerita yang mengasyikan sehingga mampu menghilangkan rasa bosan di kala waktu senggang.\n\nKomik seringkali dijadikan sebagai koleksi dan diburu oleh penggemarnya karena serinya yang cukup terkenal dan kepopulerannya terus berlanjut sampai saat ini. Dalam memilih jenis komik, ada baiknya perhatikan terlebih dahulu ringkasan cerita komik di sampul bagian belakang sehingga sesuai dengan preferensi pribadi pembaca."
+    },
+    {
+      "id": "ser_tentang-suatu-tempat-di-wilayah-kinki-sisi-lain",
+      "slug": "tentang-suatu-tempat-di-wilayah-kinki-sisi-lain",
+      "name": "Tentang Suatu Tempat di Wilayah Kinki -Sisi Lain",
+      "originalTitle": "Tentang Suatu Tempat di Wilayah Kinki -Sisi Lain",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "author": "Sesuji",
+      "type": "LIGHT_NOVEL",
+      "status": "ONGOING",
+      "totalVolumes": 1,
+      "latestVolume": 1,
+      "availableVolumes": [],
+      "missingVolumes": [],
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/zw3inpimp5.jpg",
+      "description": "Jika Anda memiliki Informasi \"baru\" silakan hubungi saya.\n\nNama saya Yuya Ozawa, saya adalah editor buku Ini. Tulisan di dalamnya merupakan kutipan dari berbagai media, dan semuanya berkaitan dengan \"suatu tempat di wilayah Kinki\".\n\nAda beberapa alasan pribadi yang membuat saya sampai menerbitkan buku seperti ini.\n\nIzinkan saya untuk menceritakannya kepada Anda.\n\nSaya sedang mencari seseorang.\n\nJika Anda memiliki Informasi mengenai orang tersebut, mohon hubungi saya.\n\nKeunggulan Buku:\n\n- Sebuah karya komplimenter yang akan melengkapi kisah dari  novel Mega Best Best Seller, Tentang Suatu Tempat di Wilayah Kinki.\n\n- Novel genre horor mockumentary di mana batas antara fiksi dan nyata terasa kabur, membuat pembaca seolah ikut masuk ke dalam cerita.\n\n- Misteri yang disajikan menarik dan bisa mengajak pembaca untuk ikut berspekulasi.\n\n- Terdapat dokumen berupa foto-foto penunjang dari cerita yang ada di dalam novel.\n\n- Memiliki adaptasi film yang baru dirilis di tahun 2025 dan juga komik."
     },
     {
       "id": "ser_tentang-ziarah-yang-terkutuk-manga",
@@ -108097,8 +108409,8 @@
       "author": "Naoe",
       "type": "MANGA",
       "status": "ONGOING",
-      "totalVolumes": 13,
-      "latestVolume": 13,
+      "totalVolumes": 14,
+      "latestVolume": 14,
       "availableVolumes": [
         1,
         2,
@@ -108111,7 +108423,8 @@
         10,
         11,
         12,
-        13
+        13,
+        14
       ],
       "missingVolumes": [
         5
