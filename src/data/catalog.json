@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-21T14:32:03.000Z",
+  "lastUpdated": "2026-12-22T00:16:21.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -47943,7 +47943,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "originalPrice": 45000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -76914,7 +76914,7 @@
       "status": "RELEASED",
       "releaseDate": "2022-01-26",
       "isWednesdayRelease": true,
-      "currentPrice": 27300,
+      "currentPrice": 26000,
       "authors": [
         "YOICHI TSUKAHARA/YOSHITO USUI"
       ],
@@ -76931,7 +76931,7 @@
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
       "availability": "AVAILABLE",
-      "originalPrice": 42000,
+      "originalPrice": 40000,
       "isBindUp": false,
       "bindUpKind": null,
       "bindUpLabel": null
@@ -85890,7 +85890,7 @@
       "status": "RELEASED",
       "releaseDate": "2019-01-16",
       "isWednesdayRelease": true,
-      "currentPrice": 32500,
+      "currentPrice": 29250,
       "authors": [
         "Kohei Horikoshi"
       ],
@@ -85907,7 +85907,7 @@
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
       "availability": "AVAILABLE",
-      "originalPrice": 50000,
+      "originalPrice": 45000,
       "isBindUp": false,
       "bindUpKind": null,
       "bindUpLabel": null
@@ -271300,6 +271300,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_detektif_conan_spesial_48_1797898581",
+      "bookId": "pub_detektif_conan_spesial_48",
+      "price": 29250,
+      "currentPrice": 29250,
+      "originalPrice": 45000,
+      "previousPrice": 29250,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-22",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_level_comic_bakemonogatari_16_init",
       "bookId": "pub_level_comic_bakemonogatari_16",
       "price": 36000,
@@ -399353,6 +399364,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_hiroshi_noharas_lunch_style_03_1797898344",
+      "bookId": "pub_hiroshi_noharas_lunch_style_03",
+      "price": 26000,
+      "currentPrice": 26000,
+      "originalPrice": 40000,
+      "previousPrice": 27300,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-22",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_akasha__futo_detective_01_init",
       "bookId": "pub_akasha__futo_detective_01",
       "price": 40500,
@@ -447253,6 +447275,17 @@
       "previousPrice": 35000,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-20",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_my_hero_academia_08_1797898388",
+      "bookId": "pub_my_hero_academia_08",
+      "price": 29250,
+      "currentPrice": 29250,
+      "originalPrice": 45000,
+      "previousPrice": 32500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-22",
       "source": "gramedia_api_refresh"
     },
     {
@@ -525110,6 +525143,26 @@
   ],
   "syncRuns": [
     {
+      "id": "sync_1797898581",
+      "startedAt": "2026-12-22T00:06:02.000Z",
+      "finishedAt": "2026-12-22T00:16:21.000Z",
+      "sources": [
+        "Elex Media",
+        "m&c!",
+        "PGI"
+      ],
+      "pagesFetched": 24,
+      "productsFetched": 1520,
+      "productsAccepted": 1322,
+      "productsRejected": 629,
+      "productsUpdated": 856,
+      "productsInserted": 0,
+      "duplicatesResolved": 0,
+      "errors": [],
+      "durationMs": 619844,
+      "success": true
+    },
+    {
       "id": "sync_1797863523",
       "startedAt": "2026-12-21T14:22:54.000Z",
       "finishedAt": "2026-12-21T14:32:03.000Z",
@@ -525487,26 +525540,6 @@
       "duplicatesResolved": 0,
       "errors": [],
       "durationMs": 569209,
-      "success": true
-    },
-    {
-      "id": "sync_1797295808",
-      "startedAt": "2026-12-15T00:41:49.000Z",
-      "finishedAt": "2026-12-15T00:50:08.000Z",
-      "sources": [
-        "Elex Media",
-        "m&c!",
-        "PGI"
-      ],
-      "pagesFetched": 24,
-      "productsFetched": 1520,
-      "productsAccepted": 1321,
-      "productsRejected": 629,
-      "productsUpdated": 841,
-      "productsInserted": 4,
-      "duplicatesResolved": 0,
-      "errors": [],
-      "durationMs": 498545,
       "success": true
     }
   ]
