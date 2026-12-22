@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-22T00:16:21.000Z",
+  "lastUpdated": "2026-12-22T13:43:46.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -109,7 +109,7 @@
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/t-9y-8g172.jpg",
       "status": "PREORDER",
       "availability": "OUT_OF_STOCK",
-      "currentPrice": 238500,
+      "currentPrice": 265000,
       "originalPrice": 265000,
       "releaseDate": "2026-10-14",
       "isWednesdayRelease": true,
@@ -39077,7 +39077,7 @@
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/vccgnce--2.png",
       "status": "RELEASED",
       "availability": "OUT_OF_STOCK",
-      "currentPrice": 225000,
+      "currentPrice": 250000,
       "originalPrice": 250000,
       "releaseDate": "2025-03-19",
       "isWednesdayRelease": true,
@@ -58047,7 +58047,7 @@
       "publisherShortName": "Elex Media",
       "coverImage": "https://cdn.gramedia.com/uploads/picture_meta/2023/7/5/nmsjeeg4bcb7rd44zyryeh.jpg",
       "status": "RELEASED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "currentPrice": 29250,
       "originalPrice": 45000,
       "releaseDate": "2023-07-05",
@@ -58967,8 +58967,8 @@
       "publisherShortName": "m&c!",
       "coverImage": "https://cdn.gramedia.com/uploads/picture_meta/2023/5/24/6unch9kh32gnag8hehn4ex.jpg",
       "status": "RELEASED",
-      "availability": "OUT_OF_STOCK",
-      "currentPrice": 31200,
+      "availability": "AVAILABLE",
+      "currentPrice": 48000,
       "originalPrice": 48000,
       "releaseDate": "2023-05-24",
       "isWednesdayRelease": true,
@@ -73220,7 +73220,7 @@
       "publisherShortName": "Elex Media",
       "coverImage": "https://cdn.gramedia.com/uploads/items/9786020490618_memoarty5.jpg",
       "status": "RELEASED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "currentPrice": 20800,
       "originalPrice": 32000,
       "releaseDate": "2019-04-17",
@@ -90859,6 +90859,108 @@
       "gramediaUrl": "https://www.gramedia.com/products/mana-hantunya-vol-01"
     },
     {
+      "id": "pub_hai_miiko_vol_39_premium",
+      "slug": "hai-miiko-vol-39-premium",
+      "title": "Hai, Miiko! Vol. 39 - Premium",
+      "originalTitle": "Hai, Miiko!",
+      "isbn13": "9786230321634",
+      "volume": 39,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_mnc",
+      "publisherName": "m&c! Publishing",
+      "publisherShortName": "m&c!",
+      "imprint": null,
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/i-h090lao1.jpg",
+      "status": "PREORDER",
+      "availability": "OUT_OF_STOCK",
+      "currentPrice": 85000,
+      "originalPrice": 85000,
+      "releaseDate": "2027-01-27",
+      "isWednesdayRelease": true,
+      "seriesId": "ser_hai-miiko",
+      "seriesName": "Hai, Miiko",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null,
+      "authors": [
+        "Ono Eriko"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "classificationStatus": "ACCEPTED",
+      "gramediaUrl": "https://www.gramedia.com/products/hai-miiko-vol-39-premium"
+    },
+    {
+      "id": "pub_after_god_vol_01",
+      "slug": "after-god-vol-01",
+      "title": "After God Vol. 01",
+      "originalTitle": "After God",
+      "isbn13": "9786347811936",
+      "volume": 1,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "publisherShortName": "PGI",
+      "imprint": null,
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/aa91r165f5.jpeg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "releaseDate": "2026-12-22",
+      "isWednesdayRelease": false,
+      "seriesId": "ser_after-god",
+      "seriesName": "After God",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null,
+      "authors": [
+        "Sumi Eno"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "classificationStatus": "ACCEPTED",
+      "gramediaUrl": "https://www.gramedia.com/products/after-god-vol-01"
+    },
+    {
+      "id": "pub_bungo_stray_dogskisah_rahasia_berdirinya_agensi_detektif_vol_01",
+      "slug": "bungo-stray-dogskisah-rahasia-berdirinya-agensi-detektif-vol-01",
+      "title": "Bungo Stray Dogs-Kisah Rahasia Berdirinya Agensi Detektif Vol. 01",
+      "originalTitle": "Bungo Stray Dogs-Kisah Rahasia Berdirinya Agensi Detektif",
+      "isbn13": "9786347811868",
+      "volume": 1,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "publisherShortName": "PGI",
+      "imprint": null,
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/-50e-yeg-h.jpg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "releaseDate": "2026-12-22",
+      "isWednesdayRelease": false,
+      "seriesId": "ser_bungo-stray-dogs-kisah-rahasia-berdirinya-agensi-detektif",
+      "seriesName": "Bungo Stray Dogs-Kisah Rahasia Berdirinya Agensi Detektif",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null,
+      "authors": [
+        "Kafka Asagiri"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "classificationStatus": "ACCEPTED",
+      "gramediaUrl": "https://www.gramedia.com/products/bungo-stray-dogskisah-rahasia-berdirinya-agensi-detektif-vol-01"
+    },
+    {
       "id": "pub_akasha_mountain_ghost_stories",
       "slug": "akasha-mountain-ghost-stories",
       "title": "Akasha : Mountain Ghost Stories",
@@ -94486,7 +94588,7 @@
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/zsz1--9a80.png",
       "status": "PUBLISHED",
       "availability": "OUT_OF_STOCK",
-      "currentPrice": 268200,
+      "currentPrice": 298000,
       "originalPrice": 298000,
       "releaseDate": "2025-04-23",
       "isWednesdayRelease": true,
@@ -95458,6 +95560,25 @@
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/94yc3ogn0i.jpeg",
       "description": "Yui Hasegawa adalah seorang siswi SMA yang biasa-biasa saja dan tidak terlalu menonjol. Dia mempunyai abang bernama Yu yang atletis, cerdas, cool, dan dijuluki sebagai cowok paling tampan di sekolah.\n\nKarena wajah dan kepribadian keduanya sama sekali tidak mirip, sampai-sampai muncul rumor bahwa mereka sebenarnya bukan kakak-beradik. Yui yang mempunyai “abang sempurna” ternyata menyimpan sebuah kekhawatiran, yaitu...\n\n\"Maniis!!!\"\n\n\"Yui manis bangeeet!!!!\"\n\nSang abang yang tampan dan sempurna dalam akademis maupun olahraga sebenarnya seorang Siscon akut!\n\n'\n\nKisah komedi keluarga hangat (?) antara abang berkepribadian luar biasa bertolak belakang dengan sang adik yang bersikap dingin pun dimulai!?\n\nKeunggulan:\n\n•\tViral di TikTok dengan sekitar 8 juta views, kemudian dijadikan serialisasi\n\n•\tNominasi Next Manga Awards 2024 kategori Web Manga.\n\n•\tKomedi kuat dengan premis kakak siscon yang absurd dan adik yang cuek.\n\n•\tCharacter gap menarik: kakak populer dan sempurna di sekolah, tapi berubah total di depan adiknya.\n\n•\tCocok untuk penggemar school comedy, slice of life, sibling comedy, dan gap moe.\n\n•\tMendapat respons pembaca positif, dengan rating sekitar 4,5/5 di Comic Cmoa.\n\n***\n\nDi antara jenis buku lainnya, komik memang disukai oleh semua kalangan mulai dari anak kecil hingga orang dewasa. Alasan komik lebih disukai oleh banyak orang karena disajikan dengan penuh dengan gambar dan cerita yang mengasyikan sehingga mampu menghilangkan rasa bosan di kala waktu senggang.\n\nKomik seringkali dijadikan sebagai koleksi dan diburu oleh penggemarnya karena serinya yang cukup terkenal dan kepopulerannya terus berlanjut sampai saat ini. Dalam memilih jenis komik, ada baiknya perhatikan terlebih dahulu ringkasan cerita komik di sampul bagian belakang sehingga sesuai dengan preferensi pribadi pembaca."
+    },
+    {
+      "id": "ser_after-god",
+      "slug": "after-god",
+      "name": "After God",
+      "originalTitle": "After God",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "author": "Sumi Eno",
+      "type": "MANGA",
+      "status": "ONGOING",
+      "totalVolumes": 1,
+      "latestVolume": 1,
+      "availableVolumes": [
+        1
+      ],
+      "missingVolumes": [],
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/aa91r165f5.jpeg",
+      "description": "Kyotaro Ichikawa, seorang penyendiri yang sedang berada di puncak fase chunibyo-nya sering tersenyum sinis sambil berkhayal ingin membunuh Anna Yamada, gadis cantik yang menduduki kasta tertinggi di sekolahnya.\n\nTapi setelah mengetahui sisi aneh Yamada yang sangat jauh dari citra ‘gadis cantik’ pada umumnya, hati Kyotaro mulai goyah dan kacau tanpa kehendaknya sendiri!?\n\nMasa muda Kyotaro pun mulai bergerak sedikit demi sedikit!\n\nKeunggulan Buku:\n\n- Komik bertema komedi romansa tentang bagaimana seorang pengidap chunibyo menjalani kesehariannya dan berusaha berkembang menjadi seseorang yang lebih baik.\n\n- Telah diadaptasi menjadi anime. Musim pertama tayang pada tahun 2023, musim kedua tayang pada tahun 2024, dan musim ketiga yang akan tayang pada tahun 2027.\n\n- Menduduki peringkat ke-4 pada Next Manga Award di tahun 2019, dan peringkat pertama pada penghargaan yang sama di tahun 2020."
     },
     {
       "id": "ser_ajin-demi-human",
@@ -96759,6 +96880,25 @@
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/ihuvssj4iv.jpg",
       "description": "Yukito Ayatsuji adalah detektif jenius yang mampu melihat kebenaran di balik kasus pembunuhan.\n\nDengan kemampuan supranaturalnya, dia bisa membuat pelaku tewas dalam kecelakaan sehingga dijuluki “Detektif Pembunuh”. Akibat julukannya, Mizuki Tsujimura, agen baru Divisi Khusus Kemampuan Supranatural, ditugaskan untuk mengawasinya. Namun, Ayatsuji selalu mempermainkannya lewat kecerdasan dan mulutnya yang tajam.\n\nSuatu hari, keduanya diminta pemerintah untuk memecahkan teka-teki kasus pembunuhan yang janggal. Penyelidikan itu pun menjadi awal pertarungan mereka melawan Sang Penyihir Natsuhiko Kyogoku, musuh bebuyutan Ayatsuji sekaligus ancaman bagi masyarakat."
+    },
+    {
+      "id": "ser_bungo-stray-dogs-kisah-rahasia-berdirinya-agensi-detektif",
+      "slug": "bungo-stray-dogs-kisah-rahasia-berdirinya-agensi-detektif",
+      "name": "Bungo Stray Dogs-Kisah Rahasia Berdirinya Agensi Detektif",
+      "originalTitle": "Bungo Stray Dogs-Kisah Rahasia Berdirinya Agensi Detektif",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "author": "Kafka Asagiri",
+      "type": "MANGA",
+      "status": "ONGOING",
+      "totalVolumes": 1,
+      "latestVolume": 1,
+      "availableVolumes": [
+        1
+      ],
+      "missingVolumes": [],
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/-50e-yeg-h.jpg",
+      "description": "Fukuzawa, yang pernah bekerja sebagai ­pengawal­ di Yokohama, adalah seorang penyendiri yang men­jalankan tugas perlindungannya tanpa bekerja sama dengan siapa pun. Suatu hari, direktur perusahaan yang jadi kliennya di­bunuh. Fukuzawa merasakan kegelisahan yang aneh di tempat kejadian pembunuhan di mana pelaku­nya ­sudah ditahan. Lalu seorang anak laki-laki misterius bernama Ranpo Edogawa muncul. Wawasan­ Ranpo yang tajam kemudian membawa kasus ini ke arah yang tak terduga!?\n\nKeunggulan Buku:\n\n- Spin-off yang memperkuat latar belakang dari cerita utama Bungo Stray Dogs.\n\n- Dapat memperdalam tentang dunia dari seri Bungo Stray Dogs.\n\n- Ceritanya menarik dan sangat menyenangkan untuk dibaca.\n\n- Memiliki artstyle yang bagus dan memikat."
     },
     {
       "id": "ser_bungou-stray-dogs",
@@ -99677,8 +99817,8 @@
       "author": "Ono Eriko",
       "type": "MANGA",
       "status": "ONGOING",
-      "totalVolumes": 38,
-      "latestVolume": 38,
+      "totalVolumes": 39,
+      "latestVolume": 39,
       "availableVolumes": [
         1,
         2,
@@ -99717,7 +99857,8 @@
         35,
         36,
         37,
-        38
+        38,
+        39
       ],
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/u8he25h448.png",

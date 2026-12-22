@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-22T00:16:21.000Z",
+  "lastUpdated": "2026-12-22T13:43:46.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -154,7 +154,7 @@
       "status": "PREORDER",
       "releaseDate": "2026-10-14",
       "isWednesdayRelease": true,
-      "currentPrice": 238500,
+      "currentPrice": 265000,
       "authors": [
         "Kafka Asagiri"
       ],
@@ -46684,7 +46684,7 @@
       "status": "RELEASED",
       "releaseDate": "2025-03-19",
       "isWednesdayRelease": true,
-      "currentPrice": 225000,
+      "currentPrice": 250000,
       "authors": [
         "Daisuke Aizawa"
       ],
@@ -68491,7 +68491,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "originalPrice": 45000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -69516,7 +69516,7 @@
       "status": "RELEASED",
       "releaseDate": "2023-05-24",
       "isWednesdayRelease": true,
-      "currentPrice": 31200,
+      "currentPrice": 48000,
       "authors": [
         "Tomoki Izumi"
       ],
@@ -69532,7 +69532,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "originalPrice": 48000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -85558,7 +85558,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "originalPrice": 32000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -105552,6 +105552,120 @@
       "bindUpLabel": null
     },
     {
+      "id": "pub_hai_miiko_vol_39_premium",
+      "slug": "hai-miiko-vol-39-premium",
+      "title": "Hai, Miiko! Vol. 39 - Premium",
+      "originalTitle": "Hai, Miiko!",
+      "seriesId": "ser_hai-miiko",
+      "seriesName": "Hai, Miiko",
+      "volume": 39,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_mnc",
+      "publisherName": "m&c! Publishing",
+      "publisherShortName": "m&c!",
+      "imprint": null,
+      "categorySlugs": "buku/komik/manga/komedi",
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/i-h090lao1.jpg",
+      "status": "PREORDER",
+      "availability": "OUT_OF_STOCK",
+      "releaseDate": "2027-01-27",
+      "isWednesdayRelease": true,
+      "currentPrice": 85000,
+      "originalPrice": 85000,
+      "authors": [
+        "Ono Eriko"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "isbn13": "9786230321634",
+      "synopsis": "Miiko dan kawan-kawan sudah menjadi murid SMP! Namun, rasanya masih sulit untuk menghadapi perasaan “suka”… Terus, bagaimana, dong? Selain itu, Miiko dan kawan-kawan juga sudah naik ke kelas dua! Dapat seragam baru, punya adik kelas, dan mengalami perasaan cinta yang sedikit lebih dewasa… Seperti apa kisah Miiko di tahun ajaran baru, ya?\n\nSelling Point:\n\n- Memiliki fanbase yang cukup besar di Indonesia dan volume barunya selalu dinantikan tiap tahun.\n\n- Ceritanya ringan dan tokohtokohnya menarik.\n\n- Setiap bab ceritanya berbeda, jadi bisa dibaca secara acak.\n\n- Versi ini berjaket dan ada bonusnya.",
+      "gramediaUrl": "https://www.gramedia.com/products/hai-miiko-vol-39-premium",
+      "classificationStatus": "ACCEPTED",
+      "classificationConfidence": 0.95,
+      "classificationReason": "Verified Manga from m&c!",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null
+    },
+    {
+      "id": "pub_after_god_vol_01",
+      "slug": "after-god-vol-01",
+      "title": "After God Vol. 01",
+      "originalTitle": "After God",
+      "seriesId": "ser_after-god",
+      "seriesName": "After God",
+      "volume": 1,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "publisherShortName": "PGI",
+      "imprint": null,
+      "categorySlugs": "buku/komik/manga/komedi",
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/aa91r165f5.jpeg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "releaseDate": "2026-12-22",
+      "isWednesdayRelease": false,
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "authors": [
+        "Sumi Eno"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "isbn13": "9786347811936",
+      "synopsis": "Kyotaro Ichikawa, seorang penyendiri yang sedang berada di puncak fase chunibyo-nya sering tersenyum sinis sambil berkhayal ingin membunuh Anna Yamada, gadis cantik yang menduduki kasta tertinggi di sekolahnya.\n\nTapi setelah mengetahui sisi aneh Yamada yang sangat jauh dari citra ‘gadis cantik’ pada umumnya, hati Kyotaro mulai goyah dan kacau tanpa kehendaknya sendiri!?\n\nMasa muda Kyotaro pun mulai bergerak sedikit demi sedikit!\n\nKeunggulan Buku:\n\n- Komik bertema komedi romansa tentang bagaimana seorang pengidap chunibyo menjalani kesehariannya dan berusaha berkembang menjadi seseorang yang lebih baik.\n\n- Telah diadaptasi menjadi anime. Musim pertama tayang pada tahun 2023, musim kedua tayang pada tahun 2024, dan musim ketiga yang akan tayang pada tahun 2027.\n\n- Menduduki peringkat ke-4 pada Next Manga Award di tahun 2019, dan peringkat pertama pada penghargaan yang sama di tahun 2020.",
+      "gramediaUrl": "https://www.gramedia.com/products/after-god-vol-01",
+      "classificationStatus": "ACCEPTED",
+      "classificationConfidence": 0.95,
+      "classificationReason": "Verified Manga from PGI",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null
+    },
+    {
+      "id": "pub_bungo_stray_dogskisah_rahasia_berdirinya_agensi_detektif_vol_01",
+      "slug": "bungo-stray-dogskisah-rahasia-berdirinya-agensi-detektif-vol-01",
+      "title": "Bungo Stray Dogs-Kisah Rahasia Berdirinya Agensi Detektif Vol. 01",
+      "originalTitle": "Bungo Stray Dogs-Kisah Rahasia Berdirinya Agensi Detektif",
+      "seriesId": "ser_bungo-stray-dogs-kisah-rahasia-berdirinya-agensi-detektif",
+      "seriesName": "Bungo Stray Dogs-Kisah Rahasia Berdirinya Agensi Detektif",
+      "volume": 1,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "publisherShortName": "PGI",
+      "imprint": null,
+      "categorySlugs": "buku/komik/manga/petualangan",
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/-50e-yeg-h.jpg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "releaseDate": "2026-12-22",
+      "isWednesdayRelease": false,
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "authors": [
+        "Kafka Asagiri"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "isbn13": "9786347811868",
+      "synopsis": "Fukuzawa, yang pernah bekerja sebagai ­pengawal­ di Yokohama, adalah seorang penyendiri yang men­jalankan tugas perlindungannya tanpa bekerja sama dengan siapa pun. Suatu hari, direktur perusahaan yang jadi kliennya di­bunuh. Fukuzawa merasakan kegelisahan yang aneh di tempat kejadian pembunuhan di mana pelaku­nya ­sudah ditahan. Lalu seorang anak laki-laki misterius bernama Ranpo Edogawa muncul. Wawasan­ Ranpo yang tajam kemudian membawa kasus ini ke arah yang tak terduga!?\n\nKeunggulan Buku:\n\n- Spin-off yang memperkuat latar belakang dari cerita utama Bungo Stray Dogs.\n\n- Dapat memperdalam tentang dunia dari seri Bungo Stray Dogs.\n\n- Ceritanya menarik dan sangat menyenangkan untuk dibaca.\n\n- Memiliki artstyle yang bagus dan memikat.",
+      "gramediaUrl": "https://www.gramedia.com/products/bungo-stray-dogskisah-rahasia-berdirinya-agensi-detektif-vol-01",
+      "classificationStatus": "ACCEPTED",
+      "classificationConfidence": 0.95,
+      "classificationReason": "Verified Manga from PGI",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null
+    },
+    {
       "id": "pub_akasha_mountain_ghost_stories",
       "slug": "akasha-mountain-ghost-stories",
       "title": "Akasha : Mountain Ghost Stories",
@@ -109944,7 +110058,7 @@
       "availability": "OUT_OF_STOCK",
       "releaseDate": "2025-04-23",
       "isWednesdayRelease": true,
-      "currentPrice": 268200,
+      "currentPrice": 298000,
       "originalPrice": 298000,
       "authors": [
         "Makoto Shinkai"
@@ -111011,6 +111125,25 @@
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/94yc3ogn0i.jpeg",
       "description": "Yui Hasegawa adalah seorang siswi SMA yang biasa-biasa saja dan tidak terlalu menonjol. Dia mempunyai abang bernama Yu yang atletis, cerdas, cool, dan dijuluki sebagai cowok paling tampan di sekolah.\n\nKarena wajah dan kepribadian keduanya sama sekali tidak mirip, sampai-sampai muncul rumor bahwa mereka sebenarnya bukan kakak-beradik. Yui yang mempunyai “abang sempurna” ternyata menyimpan sebuah kekhawatiran, yaitu...\n\n\"Maniis!!!\"\n\n\"Yui manis bangeeet!!!!\"\n\nSang abang yang tampan dan sempurna dalam akademis maupun olahraga sebenarnya seorang Siscon akut!\n\n'\n\nKisah komedi keluarga hangat (?) antara abang berkepribadian luar biasa bertolak belakang dengan sang adik yang bersikap dingin pun dimulai!?\n\nKeunggulan:\n\n•\tViral di TikTok dengan sekitar 8 juta views, kemudian dijadikan serialisasi\n\n•\tNominasi Next Manga Awards 2024 kategori Web Manga.\n\n•\tKomedi kuat dengan premis kakak siscon yang absurd dan adik yang cuek.\n\n•\tCharacter gap menarik: kakak populer dan sempurna di sekolah, tapi berubah total di depan adiknya.\n\n•\tCocok untuk penggemar school comedy, slice of life, sibling comedy, dan gap moe.\n\n•\tMendapat respons pembaca positif, dengan rating sekitar 4,5/5 di Comic Cmoa.\n\n***\n\nDi antara jenis buku lainnya, komik memang disukai oleh semua kalangan mulai dari anak kecil hingga orang dewasa. Alasan komik lebih disukai oleh banyak orang karena disajikan dengan penuh dengan gambar dan cerita yang mengasyikan sehingga mampu menghilangkan rasa bosan di kala waktu senggang.\n\nKomik seringkali dijadikan sebagai koleksi dan diburu oleh penggemarnya karena serinya yang cukup terkenal dan kepopulerannya terus berlanjut sampai saat ini. Dalam memilih jenis komik, ada baiknya perhatikan terlebih dahulu ringkasan cerita komik di sampul bagian belakang sehingga sesuai dengan preferensi pribadi pembaca."
+    },
+    {
+      "id": "ser_after-god",
+      "slug": "after-god",
+      "name": "After God",
+      "originalTitle": "After God",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "author": "Sumi Eno",
+      "type": "MANGA",
+      "status": "ONGOING",
+      "totalVolumes": 1,
+      "latestVolume": 1,
+      "availableVolumes": [
+        1
+      ],
+      "missingVolumes": [],
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/aa91r165f5.jpeg",
+      "description": "Kyotaro Ichikawa, seorang penyendiri yang sedang berada di puncak fase chunibyo-nya sering tersenyum sinis sambil berkhayal ingin membunuh Anna Yamada, gadis cantik yang menduduki kasta tertinggi di sekolahnya.\n\nTapi setelah mengetahui sisi aneh Yamada yang sangat jauh dari citra ‘gadis cantik’ pada umumnya, hati Kyotaro mulai goyah dan kacau tanpa kehendaknya sendiri!?\n\nMasa muda Kyotaro pun mulai bergerak sedikit demi sedikit!\n\nKeunggulan Buku:\n\n- Komik bertema komedi romansa tentang bagaimana seorang pengidap chunibyo menjalani kesehariannya dan berusaha berkembang menjadi seseorang yang lebih baik.\n\n- Telah diadaptasi menjadi anime. Musim pertama tayang pada tahun 2023, musim kedua tayang pada tahun 2024, dan musim ketiga yang akan tayang pada tahun 2027.\n\n- Menduduki peringkat ke-4 pada Next Manga Award di tahun 2019, dan peringkat pertama pada penghargaan yang sama di tahun 2020."
     },
     {
       "id": "ser_ajin-demi-human",
@@ -112312,6 +112445,25 @@
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/ihuvssj4iv.jpg",
       "description": "Yukito Ayatsuji adalah detektif jenius yang mampu melihat kebenaran di balik kasus pembunuhan.\n\nDengan kemampuan supranaturalnya, dia bisa membuat pelaku tewas dalam kecelakaan sehingga dijuluki “Detektif Pembunuh”. Akibat julukannya, Mizuki Tsujimura, agen baru Divisi Khusus Kemampuan Supranatural, ditugaskan untuk mengawasinya. Namun, Ayatsuji selalu mempermainkannya lewat kecerdasan dan mulutnya yang tajam.\n\nSuatu hari, keduanya diminta pemerintah untuk memecahkan teka-teki kasus pembunuhan yang janggal. Penyelidikan itu pun menjadi awal pertarungan mereka melawan Sang Penyihir Natsuhiko Kyogoku, musuh bebuyutan Ayatsuji sekaligus ancaman bagi masyarakat."
+    },
+    {
+      "id": "ser_bungo-stray-dogs-kisah-rahasia-berdirinya-agensi-detektif",
+      "slug": "bungo-stray-dogs-kisah-rahasia-berdirinya-agensi-detektif",
+      "name": "Bungo Stray Dogs-Kisah Rahasia Berdirinya Agensi Detektif",
+      "originalTitle": "Bungo Stray Dogs-Kisah Rahasia Berdirinya Agensi Detektif",
+      "publisherId": "pub_pgi",
+      "publisherName": "Phoenix Gramedia Indonesia",
+      "author": "Kafka Asagiri",
+      "type": "MANGA",
+      "status": "ONGOING",
+      "totalVolumes": 1,
+      "latestVolume": 1,
+      "availableVolumes": [
+        1
+      ],
+      "missingVolumes": [],
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/-50e-yeg-h.jpg",
+      "description": "Fukuzawa, yang pernah bekerja sebagai ­pengawal­ di Yokohama, adalah seorang penyendiri yang men­jalankan tugas perlindungannya tanpa bekerja sama dengan siapa pun. Suatu hari, direktur perusahaan yang jadi kliennya di­bunuh. Fukuzawa merasakan kegelisahan yang aneh di tempat kejadian pembunuhan di mana pelaku­nya ­sudah ditahan. Lalu seorang anak laki-laki misterius bernama Ranpo Edogawa muncul. Wawasan­ Ranpo yang tajam kemudian membawa kasus ini ke arah yang tak terduga!?\n\nKeunggulan Buku:\n\n- Spin-off yang memperkuat latar belakang dari cerita utama Bungo Stray Dogs.\n\n- Dapat memperdalam tentang dunia dari seri Bungo Stray Dogs.\n\n- Ceritanya menarik dan sangat menyenangkan untuk dibaca.\n\n- Memiliki artstyle yang bagus dan memikat."
     },
     {
       "id": "ser_bungou-stray-dogs",
@@ -115230,8 +115382,8 @@
       "author": "Ono Eriko",
       "type": "MANGA",
       "status": "ONGOING",
-      "totalVolumes": 38,
-      "latestVolume": 38,
+      "totalVolumes": 39,
+      "latestVolume": 39,
       "availableVolumes": [
         1,
         2,
@@ -115270,7 +115422,8 @@
         35,
         36,
         37,
-        38
+        38,
+        39
       ],
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/u8he25h448.png",
@@ -125968,6 +126121,17 @@
       "previousPrice": 225250,
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-11-17",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_bungo_stray_dogs_dazai_chuya_usia_15_tahun_1_special_set_1797947026",
+      "bookId": "pub_bungo_stray_dogs_dazai_chuya_usia_15_tahun_1_special_set",
+      "price": 265000,
+      "currentPrice": 265000,
+      "originalPrice": 265000,
+      "previousPrice": 238500,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-22",
       "source": "gramedia_api"
     },
     {
@@ -266795,6 +266959,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_light_novel_the_eminence_in_shadow_3__special__set_1797946640",
+      "bookId": "pub_light_novel_the_eminence_in_shadow_3__special__set",
+      "price": 250000,
+      "currentPrice": 250000,
+      "originalPrice": 250000,
+      "previousPrice": 225000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-22",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_blue_lock_20_init",
       "bookId": "pub_blue_lock_20",
       "price": 54000,
@@ -357502,6 +357677,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_komikus_shojo_nozaki_14_1797946745",
+      "bookId": "pub_komikus_shojo_nozaki_14",
+      "price": 29250,
+      "currentPrice": 29250,
+      "originalPrice": 45000,
+      "previousPrice": 29250,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-22",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_demon_slayer_kimetsu_no_yaiba_14_init",
       "bookId": "pub_demon_slayer_kimetsu_no_yaiba_14",
       "price": 36000,
@@ -362423,6 +362609,17 @@
       "previousPrice": 31200,
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-21",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_mieruko_chan_the_girl_that_sees_02_1797946749",
+      "bookId": "pub_mieruko_chan_the_girl_that_sees_02",
+      "price": 48000,
+      "currentPrice": 48000,
+      "originalPrice": 48000,
+      "previousPrice": 31200,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-22",
       "source": "gramedia_api_refresh"
     },
     {
@@ -445127,6 +445324,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_moriarty_the_patriot_5_1797946828",
+      "bookId": "pub_moriarty_the_patriot_5",
+      "price": 20800,
+      "currentPrice": 20800,
+      "originalPrice": 32000,
+      "previousPrice": 20800,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-22",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_black_clover_03_init",
       "bookId": "pub_black_clover_03",
       "price": 36000,
@@ -472518,6 +472726,17 @@
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-11-17",
       "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_your_name_box_set_1797946899",
+      "bookId": "pub_your_name_box_set",
+      "price": 298000,
+      "currentPrice": 298000,
+      "originalPrice": 298000,
+      "previousPrice": 268200,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-22",
+      "source": "gramedia_api_refresh"
     },
     {
       "id": "snap_pub_light_novel_the_eminence_in_shadow_3_init",
@@ -525139,9 +525358,59 @@
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-21",
       "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_hai_miiko_vol_39_premium_init",
+      "bookId": "pub_hai_miiko_vol_39_premium",
+      "price": 85000,
+      "currentPrice": 85000,
+      "originalPrice": 85000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2027-01-27",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_after_god_vol_01_init",
+      "bookId": "pub_after_god_vol_01",
+      "price": 69500,
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-22",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_bungo_stray_dogskisah_rahasia_berdirinya_agensi_detektif_vol_01_init",
+      "bookId": "pub_bungo_stray_dogskisah_rahasia_berdirinya_agensi_detektif_vol_01",
+      "price": 69500,
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-22",
+      "source": "gramedia_api"
     }
   ],
   "syncRuns": [
+    {
+      "id": "sync_1797947026",
+      "startedAt": "2026-12-22T13:33:27.000Z",
+      "finishedAt": "2026-12-22T13:43:46.000Z",
+      "sources": [
+        "Elex Media",
+        "m&c!",
+        "PGI"
+      ],
+      "pagesFetched": 24,
+      "productsFetched": 1520,
+      "productsAccepted": 1322,
+      "productsRejected": 628,
+      "productsUpdated": 850,
+      "productsInserted": 3,
+      "duplicatesResolved": 0,
+      "errors": [],
+      "durationMs": 619190,
+      "success": true
+    },
     {
       "id": "sync_1797898581",
       "startedAt": "2026-12-22T00:06:02.000Z",
@@ -525520,26 +525789,6 @@
       "duplicatesResolved": 0,
       "errors": [],
       "durationMs": 534395,
-      "success": true
-    },
-    {
-      "id": "sync_1797386780",
-      "startedAt": "2026-12-16T01:56:51.000Z",
-      "finishedAt": "2026-12-16T02:06:20.000Z",
-      "sources": [
-        "Elex Media",
-        "m&c!",
-        "PGI"
-      ],
-      "pagesFetched": 24,
-      "productsFetched": 1520,
-      "productsAccepted": 1322,
-      "productsRejected": 624,
-      "productsUpdated": 853,
-      "productsInserted": 9,
-      "duplicatesResolved": 0,
-      "errors": [],
-      "durationMs": 569209,
       "success": true
     }
   ]
