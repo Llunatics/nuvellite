@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-22T13:43:46.000Z",
+  "lastUpdated": "2026-12-22T22:56:49.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -525392,6 +525392,26 @@
   ],
   "syncRuns": [
     {
+      "id": "sync_1797980209",
+      "startedAt": "2026-12-22T22:46:06.000Z",
+      "finishedAt": "2026-12-22T22:56:49.000Z",
+      "sources": [
+        "Elex Media",
+        "m&c!",
+        "PGI"
+      ],
+      "pagesFetched": 24,
+      "productsFetched": 1520,
+      "productsAccepted": 1322,
+      "productsRejected": 628,
+      "productsUpdated": 853,
+      "productsInserted": 0,
+      "duplicatesResolved": 0,
+      "errors": [],
+      "durationMs": 643528,
+      "success": true
+    },
+    {
       "id": "sync_1797947026",
       "startedAt": "2026-12-22T13:33:27.000Z",
       "finishedAt": "2026-12-22T13:43:46.000Z",
@@ -525769,26 +525789,6 @@
       "duplicatesResolved": 0,
       "errors": [],
       "durationMs": 543271,
-      "success": true
-    },
-    {
-      "id": "sync_1797440047",
-      "startedAt": "2026-12-16T16:45:13.000Z",
-      "finishedAt": "2026-12-16T16:54:07.000Z",
-      "sources": [
-        "Elex Media",
-        "m&c!",
-        "PGI"
-      ],
-      "pagesFetched": 24,
-      "productsFetched": 1520,
-      "productsAccepted": 1322,
-      "productsRejected": 624,
-      "productsUpdated": 861,
-      "productsInserted": 0,
-      "duplicatesResolved": 0,
-      "errors": [],
-      "durationMs": 534395,
       "success": true
     }
   ]
