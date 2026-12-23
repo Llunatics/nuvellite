@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-23T13:21:17.000Z",
+  "lastUpdated": "2026-12-23T22:46:16.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -103351,7 +103351,7 @@
       "categorySlugs": "buku/komik/manga/horor-1",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/hzxv960cm5.jpg",
       "status": "PUBLISHED",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "releaseDate": "2026-11-11",
       "isWednesdayRelease": true,
       "currentPrice": 75000,
@@ -104582,7 +104582,7 @@
       "categorySlugs": "buku/komik/sejarah-2",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/7vd39f2i5a.jpg",
       "status": "PUBLISHED",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "releaseDate": "2026-12-07",
       "isWednesdayRelease": false,
       "currentPrice": 72000,
@@ -104924,7 +104924,7 @@
       "categorySlugs": "buku/komik/manga/petualangan",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/uod4b25vbp.jfif",
       "status": "PREORDER",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "releaseDate": "2026-12-30",
       "isWednesdayRelease": true,
       "currentPrice": 138000,
@@ -105228,7 +105228,7 @@
       "categorySlugs": "buku/komik/manga/petualangan",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/7-srncvvo2.jpg",
       "status": "PREORDER",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2027-01-06",
       "isWednesdayRelease": true,
       "currentPrice": 50000,
@@ -523667,6 +523667,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_level_comic_choujin_x_04_1798065975",
+      "bookId": "pub_level_comic_choujin_x_04",
+      "price": 75000,
+      "currentPrice": 75000,
+      "originalPrice": 75000,
+      "previousPrice": 75000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-23",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_master_keaton_special_edition_03_init",
       "bookId": "pub_master_keaton_special_edition_03",
       "price": 138000,
@@ -524758,6 +524769,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_bandits_of_batavia_vol_2_1798065975",
+      "bookId": "pub_bandits_of_batavia_vol_2",
+      "price": 72000,
+      "currentPrice": 72000,
+      "originalPrice": 72000,
+      "previousPrice": 72000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-23",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_kill_blue_5_init",
       "bookId": "pub_kill_blue_5",
       "price": 69500,
@@ -524969,6 +524991,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_vagabond_bind_up_vol_04_1798065975",
+      "bookId": "pub_vagabond_bind_up_vol_04",
+      "price": 138000,
+      "currentPrice": 138000,
+      "originalPrice": 138000,
+      "previousPrice": 138000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-23",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_light_novel_doraemon_nobitas_earth_symphony_init",
       "bookId": "pub_light_novel_doraemon_nobitas_earth_symphony",
       "price": 85000,
@@ -525157,6 +525190,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_akasha_record_of_ragnarok_22_1798065975",
+      "bookId": "pub_akasha_record_of_ragnarok_22",
+      "price": 50000,
+      "currentPrice": 50000,
+      "originalPrice": 50000,
+      "previousPrice": 50000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-23",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_one_punch_man_34_init",
       "bookId": "pub_one_punch_man_34",
       "price": 45000,
@@ -525268,6 +525312,26 @@
     }
   ],
   "syncRuns": [
+    {
+      "id": "sync_1798065976",
+      "startedAt": "2026-12-23T22:37:01.000Z",
+      "finishedAt": "2026-12-23T22:46:16.000Z",
+      "sources": [
+        "Elex Media",
+        "m&c!",
+        "PGI"
+      ],
+      "pagesFetched": 24,
+      "productsFetched": 1500,
+      "productsAccepted": 1302,
+      "productsRejected": 632,
+      "productsUpdated": 827,
+      "productsInserted": 2,
+      "duplicatesResolved": 0,
+      "errors": [],
+      "durationMs": 555233,
+      "success": true
+    },
     {
       "id": "sync_1798032077",
       "startedAt": "2026-12-23T13:10:54.000Z",
@@ -525646,26 +525710,6 @@
       "duplicatesResolved": 0,
       "errors": [],
       "durationMs": 617435,
-      "success": true
-    },
-    {
-      "id": "sync_1797511077",
-      "startedAt": "2026-12-17T12:28:01.000Z",
-      "finishedAt": "2026-12-17T12:37:57.000Z",
-      "sources": [
-        "Elex Media",
-        "m&c!",
-        "PGI"
-      ],
-      "pagesFetched": 24,
-      "productsFetched": 1520,
-      "productsAccepted": 1322,
-      "productsRejected": 624,
-      "productsUpdated": 861,
-      "productsInserted": 0,
-      "duplicatesResolved": 0,
-      "errors": [],
-      "durationMs": 596709,
       "success": true
     }
   ]

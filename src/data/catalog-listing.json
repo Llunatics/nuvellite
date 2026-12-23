@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-23T13:21:17.000Z",
+  "lastUpdated": "2026-12-23T22:46:16.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -88902,7 +88902,7 @@
       "imprint": null,
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/hzxv960cm5.jpg",
       "status": "PUBLISHED",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "currentPrice": 75000,
       "originalPrice": 75000,
       "releaseDate": "2026-11-11",
@@ -89990,7 +89990,7 @@
       "imprint": null,
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/7vd39f2i5a.jpg",
       "status": "PUBLISHED",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "currentPrice": 72000,
       "originalPrice": 72000,
       "releaseDate": "2026-12-07",
@@ -90296,7 +90296,7 @@
       "imprint": null,
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/uod4b25vbp.jfif",
       "status": "PREORDER",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "currentPrice": 138000,
       "originalPrice": 138000,
       "releaseDate": "2026-12-30",
@@ -90568,7 +90568,7 @@
       "imprint": null,
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/7-srncvvo2.jpg",
       "status": "PREORDER",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "currentPrice": 50000,
       "originalPrice": 50000,
       "releaseDate": "2027-01-06",
