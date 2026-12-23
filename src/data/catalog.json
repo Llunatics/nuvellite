@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-23T05:06:04.000Z",
+  "lastUpdated": "2026-12-23T13:21:17.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -4322,7 +4322,7 @@
       "status": "RELEASED",
       "releaseDate": "2026-08-08",
       "isWednesdayRelease": false,
-      "currentPrice": 94400,
+      "currentPrice": 82600,
       "authors": [
         "Hyuganatsu / Touko Shino"
       ],
@@ -13425,42 +13425,6 @@
       "classificationReason": "Official Manga release verified",
       "availability": "OUT_OF_STOCK",
       "originalPrice": 45000,
-      "isBindUp": false,
-      "bindUpKind": null,
-      "bindUpLabel": null
-    },
-    {
-      "id": "pub_detektif_conan_movie_the_lost_ship_in_the_sky_02",
-      "slug": "detektif-conan-movie-the-lost-ship-in-the-sky-02",
-      "title": "Detektif Conan Movie: The Lost Ship in the Sky 02",
-      "originalTitle": "Detektif Conan Movie",
-      "seriesId": "ser_detektif-conan-the-lost-ship-in-the-sky",
-      "seriesName": "Detektif Conan : The Lost Ship in the Sky Movie",
-      "volume": 2,
-      "category": "Manga",
-      "format": "MANGA",
-      "publisherId": "pub_elex",
-      "publisherName": "Elex Media Komputindo",
-      "publisherShortName": "Elex Media",
-      "coverImage": "https://cdn.gramedia.com/uploads/items/722010316_Cov_Conan_The_Lost_Ship_02_BW_1.jpg",
-      "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
-      "releaseDate": "2022-05-22",
-      "isWednesdayRelease": false,
-      "currentPrice": 26000,
-      "originalPrice": 40000,
-      "authors": [
-        "Aoyama Gosho"
-      ],
-      "genres": [
-        "Manga"
-      ],
-      "isbn13": "9786230032738",
-      "synopsis": "Detektif Conan Movie: The Lost Ship in the Sky 02\n\nDetektif Conan yang juga dikenal sebagai Case Closed dan Detective Conan, adalah seri manga detektif Jepang yang ditulis dan diilustrasikan oleh Gosho Aoyama. Serial ini diserialisasikan dalam majalah manga shōnen Weekly Shōnen Sunday yang diterbitkan oleh Shogakukan sejak Januari 1994, dengan bab-babnya dikumpulkan dalam beberapa volume tankōbon. Karena masalah hukum dengan nama Detective Conan, rilisan bahasa Inggris dari Funimation dan Viz diubah namanya menjadi Case Closed. Serial ini bercerita mengenai detektif SMA bernama Shinichi Kudo (atau Jimmy Kudo dalam beberapa terjemahan bahasa Inggris) yang tubuhnya menyusut menjadi kecil ketika menyelidiki sebuah organisasi misterius dan umumnya memecahkan banyak kasus dengan meniru suara dari ayah teman masa kecilnya dan berbagai karakter lain.\n\nDetektif Conan Movie: The Lost Ship in the Sky menceritakan tentang usaha pencurian besar-besaran yang dilakukan oleh sekelompok teroris yang membenci Perusahaan Suzuki. Akhirnya para teroris itu membajak pesawat milik Perusahaan Suzuki yang bersamaan sedang mengangkut sebuah cincin permata Lady Sky oleh penasihat keuangan keluarga Suzuki.\n\nYuk simak kelanjutan kisahnya dalam komik Detektif Conan Movie: The Lost Ship in the Sky 02 yang bisa Anda dapatkan di Gramedia!\n\nSinopsis\n\nKapal udara terbesar di dunia dibajak, bersiap untuk menghadapi Kaito Kid! Conan yang juga mengejar para teroris ditangkap dan dilempar dari atas pesawat!? Simak kisah terakhir sang detektif vs. pencuri dalam episode kali ini!",
-      "gramediaUrl": "https://www.gramedia.com/products/detektif-conan-movie-the-lost-ship-in-the-sky-02",
-      "classificationStatus": "ACCEPTED",
-      "classificationConfidence": 0.95,
-      "classificationReason": "Verified Manga from Elex Media",
       "isBindUp": false,
       "bindUpKind": null,
       "bindUpLabel": null
@@ -33168,7 +33132,7 @@
       "status": "RELEASED",
       "releaseDate": "2025-12-17",
       "isWednesdayRelease": true,
-      "currentPrice": 63750,
+      "currentPrice": 59500,
       "authors": [
         "Kafka Asagiri"
       ],
@@ -33302,7 +33266,7 @@
       "status": "RELEASED",
       "releaseDate": "2025-12-15",
       "isWednesdayRelease": false,
-      "currentPrice": 66750,
+      "currentPrice": 57850,
       "authors": [
         "Haruichi Furudate, Kiyoko Hoshi"
       ],
@@ -38450,7 +38414,7 @@
       "status": "RELEASED",
       "releaseDate": "2025-09-16",
       "isWednesdayRelease": false,
-      "currentPrice": 66750,
+      "currentPrice": 57850,
       "authors": [
         "Haruichi Furudate, Kiyoko Hoshi"
       ],
@@ -44290,7 +44254,7 @@
       "status": "RELEASED",
       "releaseDate": "2025-05-15",
       "isWednesdayRelease": false,
-      "currentPrice": 66750,
+      "currentPrice": 62300,
       "authors": [
         "Haruichi Furudate, Kiyoko Hoshi"
       ],
@@ -45709,7 +45673,7 @@
       "status": "RELEASED",
       "releaseDate": "2025-04-22",
       "isWednesdayRelease": false,
-      "currentPrice": 81000,
+      "currentPrice": 75600,
       "authors": [
         "Narita Ryohgo"
       ],
@@ -51261,7 +51225,7 @@
       "status": "RELEASED",
       "releaseDate": "2025-01-15",
       "isWednesdayRelease": true,
-      "currentPrice": 73500,
+      "currentPrice": 63700,
       "authors": [
         "Kafka Asagiri"
       ],
@@ -69478,7 +69442,7 @@
       "status": "RELEASED",
       "releaseDate": "2023-05-24",
       "isWednesdayRelease": true,
-      "currentPrice": 48000,
+      "currentPrice": 31200,
       "authors": [
         "Tomoki Izumi"
       ],
@@ -74953,44 +74917,6 @@
       "classificationReason": "Official Manga release verified",
       "availability": "AVAILABLE",
       "originalPrice": 40000,
-      "isBindUp": false,
-      "bindUpKind": null,
-      "bindUpLabel": null
-    },
-    {
-      "id": "pub_detektif_conan_100",
-      "slug": "detektif-conan-100",
-      "title": "Detektif Conan 100",
-      "originalTitle": "Detektif Conan",
-      "seriesId": "ser_detektif-conan",
-      "seriesName": "Detektif Conan",
-      "volume": 100,
-      "category": "Manga",
-      "publisherId": "pub_elex",
-      "publisherName": "Elex Media Komputindo",
-      "publisherShortName": "Elex Media",
-      "coverImage": "https://cdn.gramedia.com/uploads/items/722010275_Cov_Conan_100_1.jpg",
-      "status": "RELEASED",
-      "releaseDate": "2022-05-27",
-      "isWednesdayRelease": false,
-      "currentPrice": 35000,
-      "authors": [
-        "Aoyama Gosho"
-      ],
-      "genres": [
-        "Manga",
-        "Misteri & Detektif"
-      ],
-      "isbn13": "9786230032301",
-      "synopsis": "Detektif Conan yang juga dikenal sebagai Case Closed dan Detective Conan, adalah seri manga detektif Jepang yang ditulis dan diilustrasikan oleh Gosho Aoyama. Serial ini diserialisasikan dalam majalah manga shōnen Weekly Shōnen Sunday yang diterbitkan oleh Shogakukan sejak Januari 1994, dengan bab-babnya dikumpulkan dalam beberapa volume tankōbon. Karena masalah hukum dengan nama Detective Conan, rilisan bahasa Inggris dari Funimation dan Viz diubah namanya menjadi Case Closed. Serial ini bercerita mengenai detektif SMA bernama Shinichi Kudo (atau Jimmy Kudo dalam beberapa terjemahan bahasa Inggris) yang tubuhnya menyusut menjadi kecil ketika menyelidiki sebuah organisasi misterius dan umumnya memecahkan banyak kasus dengan meniru suara dari ayah teman masa kecilnya dan berbagai karakter lain.\n\nKomik ini menceritakan seorang detektif SMA yang terkadang bekerja dengan polisi untuk memecahkan kasus tertentu bernama Shinichi Kudo. Selama penyelidikan, ia disergap dan dilumpuhkan oleh anggota sindikat kejahatan yang dikenal sebagai Organisasi Hitam. Dalam upaya untuk membunuh detektif muda itu, mereka menelan paksa obat percobaan yang berbahaya. Namun, obat tersebut mengubahnya menjadi anak-anak daripada membunuhnya. Mengadopsi nama samaran Conan Edogawa dan merahasiakan identitas aslinya, Kudo tinggal bersama teman masa kecilnya Ran Mouri dan ayahnya Kogoro Mouri, yang merupakan seorang detektif swasta. Sepanjang seri tersebut, ia ikut serta dalam kasus yang ditangani oleh Kogoro. Meskipun demikian, setelah Kudo berhasil memecahkan kasus tersebut, ia akan menggunakan jarum bius yang tersembunyi dalam peralatan Prof. Agasa untuk membius Kogoro dan kemudian menggunakan pengubah suara yang dapat menirukan suaranya untuk mengungkapkan pemecahan kasus. Ia juga bersekolah di sekolah dasar setempat di mana ia berteman dengan beberapa teman sekelas yang membentuk Grup Detektif Cilik.\n\nKomik ini memiliki beberapa seri, pada seri ke-100 menceritakan Yusaku dan Yukiko Kudo yang berpura-pura mengalami keracunan makanan agar dapat memancing keluar anggota Organisasi Baju Hitam. Mereka berdua menyusun sebuah rencana dengan FBI agar dapat mengelabui Organisasi Baju Hitam. Suatu ketika terdapat seseorang yang muncul dan mengaku sebagai Yukasu. Ia mengatakan jika kedatangannya untuk membantu karena Yukasi berhasil membersihkan nama Kid dalam kasus penipuan Museum. Akan tetapi Conan salah mengira dan menemukan fakta mengejutkan bahwa Yumekawa adalah pelaku pembunuhan di ruang tertutup.\n\nPada kasus lain Conan menemukan seorang ID agen yang tewas dan melihat kode aneh pada ponsel agen tersebut. Melihat hal itu Conan segera mencoba memecahkan kode dan menjelaskan metode yang dilakukannya untuk memecahkan kode tersebut. Agar berhasil menangkap Organisasi Baju Hitam, Camel menyarankan untuk membuat kode lagi dan Jodie membuat kodenya sendiri. Selain itu Camel dan Mark berencana untuk pergi memancing Organisasi Baju Hitam namun sepertinya Organisasi Baju Hitam sudah bergerak agar bisa mendapatkan kode tersebut.\n\nSinopsis\n\nOrganisasi baju hitam lah yang berada di balik penemuan secara beruntun mayat tanpa identitas! Musuh kali ini terdiri dari Gin, Vodka, Chianti, Korn, Vermouth, Kir, dan Rum. Kecerdasan dan kecerdikan yang tiada duanya akhirnya membawa secercah sinar terang. Bagaimanakah akhir kisah dari komik Detektif Conan 100 ini?\n\nYuk simak kelanjutan ceritanya dalam komik Detektif Conan 100 yang bisa Anda dapatkan di Gramedia!",
-      "gramediaUrl": "https://www.gramedia.com/products/detektif-conan-100",
-      "author": "Aoyama Gosho",
-      "format": "MANGA",
-      "classificationStatus": "ACCEPTED",
-      "classificationConfidence": 0.95,
-      "classificationReason": "Official Manga release verified",
-      "availability": "AVAILABLE",
-      "originalPrice": 50000,
       "isBindUp": false,
       "bindUpKind": null,
       "bindUpLabel": null
@@ -94510,7 +94436,7 @@
       "availability": "AVAILABLE",
       "releaseDate": "2024-02-22",
       "isWednesdayRelease": false,
-      "currentPrice": 81000,
+      "currentPrice": 75600,
       "originalPrice": 108000,
       "authors": [
         "Asato Asato/ Shirabii"
@@ -94618,7 +94544,7 @@
       "availability": "AVAILABLE",
       "releaseDate": "2026-02-13",
       "isWednesdayRelease": false,
-      "currentPrice": 93750,
+      "currentPrice": 87500,
       "originalPrice": 125000,
       "authors": [
         "Asato Asato/ Shirabii"
@@ -101424,7 +101350,7 @@
       "availability": "AVAILABLE",
       "releaseDate": "2025-08-26",
       "isWednesdayRelease": false,
-      "currentPrice": 89250,
+      "currentPrice": 83300,
       "originalPrice": 119000,
       "authors": [
         "Asato Asato/ Shirabii"
@@ -102934,7 +102860,7 @@
       "status": "RELEASED",
       "releaseDate": "2026-01-05",
       "isWednesdayRelease": false,
-      "currentPrice": 86250,
+      "currentPrice": 74750,
       "authors": [
         "Nabeshiki"
       ],
@@ -108434,7 +108360,7 @@
       "status": "RELEASED",
       "releaseDate": "2023-10-27",
       "isWednesdayRelease": false,
-      "currentPrice": 56250,
+      "currentPrice": 52500,
       "authors": [
         "Fujiko F. Fujio"
       ],
@@ -113228,7 +113154,6 @@
       "latestVolume": 107,
       "availableVolumes": [
         92,
-        100,
         101,
         102,
         103,
@@ -113335,7 +113260,8 @@
         96,
         97,
         98,
-        99
+        99,
+        100
       ],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/aao4nc7372.jpg",
       "description": "Momiji Ooka menjadi incaran penjahat di kereta Shinkansen. Bekerja sama dengan rombongan Heiji dan Conan, apakah Muga Iori, pelayan gadis itu, akan berhasil menyelamatkan majikannya!? Lalu Ran yang berusaha membawa Heiji dan Kazuha ke tempat berpemandangan indah… padahal ada kasus pembunuhan mistis yang menunggu mereka di sana!! Kemudian Kid si Pencuri bekerja sama dengan Conan untuk melawan… Saguru Hakuba!! Selling Point: Karya Aoyama Gosho ini merupakan komik best seller. Shinichi Kudo detektif SMA yang memiliki ayah seorang novelis cerita detektif terkenal dunia. Dengan kemampuan analisisnya yang luar biasa, berbagai macam kasus sulit telah berhasil dia pecahkan. ***** Detektif Conan yang juga dikenal sebagai Case Closed dan Detective Conan, adalah seri manga detektif Jepang yang ditulis dan diilustrasikan oleh Gosho Aoyama. Serial ini diserialisasikan dalam majalah manga shōnen Weekly Shōnen Sunday yang diterbitkan oleh Shogakukan sejak Januari 1994, dengan bab-babnya dikumpulkan dalam beberapa volume tankōbon. Karena masalah hukum dengan nama Detective Conan, rilisan bahasa Inggris dari Funimation dan Viz diubah namanya menjadi Case Closed. Serial ini bercerita mengenai detektif SMA bernama Shinichi Kudo (atau Jimmy Kudo dalam beberapa terjemahan bahasa Inggris) yang tubuhnya menyusut menjadi kecil ketika menyelidiki sebuah organisasi misterius dan umumnya memecahkan banyak kasus dengan meniru suara dari ayah teman masa kecilnya dan berbagai karakter lain. Komik ini menceritakan seorang detektif SMA yang terkadang bekerja dengan polisi untuk memecahkan kasus tertentu bernama Shinichi Kudo. Selama penyelidikan, ia disergap dan dilumpuhkan oleh anggota sindikat kejahatan yang dikenal sebagai Organisasi Hitam. Dalam upaya untuk membunuh detektif muda itu, mereka menelan paksa obat percobaan yang berbahaya. Namun, obat tersebut mengubahnya menjadi anak-anak daripada membunuhnya. Mengadopsi nama samaran Conan Edogawa dan merahasiakan identitas aslinya, Kudo tinggal bersama teman masa kecilnya Ran Mouri dan ayahnya Kogoro Mouri, yang merupakan seorang detektif swasta. Sepanjang seri tersebut, ia ikut serta dalam kasus yang ditangani oleh Kogoro. Meskipun demikian, setelah Kudo berhasil memecahkan kasus tersebut, ia akan menggunakan jarum bius yang tersembunyi dalam peralatan Prof. Agasa untuk membius Kogoro dan kemudian menggunakan pengubah suara yang dapat menirukan suaranya untuk mengungkapkan pemecahan kasus. Ia juga bersekolah di sekolah dasar setempat di mana ia berteman dengan beberapa teman sekelas yang membentuk Grup Detektif Cilik."
@@ -113375,27 +113301,6 @@
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/items/720010488_Cov_Conan_Crossroad_Capital_01_1.jpg",
       "description": "Sinopsis\n\nDetektif Conan adalah seri manga Jepang yang bertemakan detektif. Ditulis dan diilustrasikan oleh Gosho Aoyama, manga ini pertama kali diterbitkan pada Januari 1994. Berhasil mendapat sambutan yang baik dari penduduk lokal maupun luar negri, komik Detektif Conan kemudian diterjemahkan ke berbagai bahasa dan diadaptasi menjadi serial televisi anime.\n\nKomik yang menceritakan tentang seorang detektif SMA yang terkadang bekerjasama dengan polisi, Shinichi Kudo mengadopsi nama Conan Edogawa menjadi nama samaran untuk menutupi identitas aslinya. Kudo yang tinggal bersama teman masa kecilnya–Ran Mouri, juga tinggal bersama ayahnya yang seorang detektif swasta–Kogoro Mouri. Dalam petualangannya memecahkan kasus, Kudo ditangkap dan berusaha dibunuh oleh sindikat kejahatan–Organisasi Hitam. Namun, bukannya membunuh, obat yang diduga bisa membunuh Kudo malah merubahnya menjadi anak kecil. Kali ini ceritanya berfokus pada misteri pembunuhan anggota grup perampok, Genjibotaru dan cinta pertama Heiji. Lokasi film sebagian besar ada di Kyoto. Grup perampok genjibutaru ini memanggil semua anggotanya dengan memakai nama anak buah yositsune dan masing-masing punya buku riwayat yositsune. Diawali dengan pembunuhan 5 orang anggota grup perampok, Genjibotaru yang misterius oleh seorang bertopeng yang jago kendo dan memanah. Kepolisian sampai membuat tim gabungan dari tim kepolisian pusat, Osaka dan Kyoto untuk menyelidiki kasus ini. Dari pusat diwakili oleh inspektur Shiratori (dibantu inspektur megure, takagi, dan miwako), inspektur Ootaki mewakili Osaka, dan inspektur Ayanokouji Fumimaru dari kyoto.\n\nDi sisi lain, Kogoro, conan, ran dan sonoko datang ke kyoto untuk urusan pekerjaan. Kogoro diminta oleh biarawan kuil sannou menyelidiki kasus pencurian patung buddha penyembuh yang dicuri 8 tahun yang lalu di kuil Sannou.\n\nInformasi lainnya:\n\nJudul: Detektif Conan The Movie: Crossroad In The Ancient Capital 01\n\nCerita: Aoyama Gosho\n\nTebal: 208 Halaman\n\nTanggal terbit: Juli 2020\n\nFormat: Soft Cover\n\nSeri lainnya:"
-    },
-    {
-      "id": "ser_detektif-conan-the-lost-ship-in-the-sky",
-      "slug": "detektif-conan-the-lost-ship-in-the-sky",
-      "name": "Detektif Conan : The Lost Ship in the Sky Movie",
-      "originalTitle": "Detektif Conan : The Lost Ship in the Sky Movie",
-      "publisherId": "pub_elex",
-      "publisherName": "Elex Media Komputindo",
-      "author": "Aoyama Gosho",
-      "type": "MANGA",
-      "status": "ONGOING",
-      "totalVolumes": 2,
-      "latestVolume": 2,
-      "availableVolumes": [
-        2
-      ],
-      "missingVolumes": [
-        1
-      ],
-      "coverImage": "https://cdn.gramedia.com/uploads/items/722010316_Cov_Conan_The_Lost_Ship_02_BW_1.jpg",
-      "description": "Detektif Conan Movie: The Lost Ship in the Sky 02\n\nDetektif Conan yang juga dikenal sebagai Case Closed dan Detective Conan, adalah seri manga detektif Jepang yang ditulis dan diilustrasikan oleh Gosho Aoyama. Serial ini diserialisasikan dalam majalah manga shōnen Weekly Shōnen Sunday yang diterbitkan oleh Shogakukan sejak Januari 1994, dengan bab-babnya dikumpulkan dalam beberapa volume tankōbon. Karena masalah hukum dengan nama Detective Conan, rilisan bahasa Inggris dari Funimation dan Viz diubah namanya menjadi Case Closed. Serial ini bercerita mengenai detektif SMA bernama Shinichi Kudo (atau Jimmy Kudo dalam beberapa terjemahan bahasa Inggris) yang tubuhnya menyusut menjadi kecil ketika menyelidiki sebuah organisasi misterius dan umumnya memecahkan banyak kasus dengan meniru suara dari ayah teman masa kecilnya dan berbagai karakter lain.\n\nDetektif Conan Movie: The Lost Ship in the Sky menceritakan tentang usaha pencurian besar-besaran yang dilakukan oleh sekelompok teroris yang membenci Perusahaan Suzuki. Akhirnya para teroris itu membajak pesawat milik Perusahaan Suzuki yang bersamaan sedang mengangkut sebuah cincin permata Lady Sky oleh penasihat keuangan keluarga Suzuki.\n\nYuk simak kelanjutan kisahnya dalam komik Detektif Conan Movie: The Lost Ship in the Sky 02 yang bisa Anda dapatkan di Gramedia!\n\nSinopsis\n\nKapal udara terbesar di dunia dibajak, bersiap untuk menghadapi Kaito Kid! Conan yang juga mengejar para teroris ditangkap dan dilempar dari atas pesawat!? Simak kisah terakhir sang detektif vs. pencuri dalam episode kali ini!"
     },
     {
       "id": "ser_detektif-conan-zero-the-enforcer",
@@ -141443,6 +141348,17 @@
       "previousPrice": 82600,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-18",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_light_novel_the_apothecary_diaries_vol_02_1798032077",
+      "bookId": "pub_light_novel_the_apothecary_diaries_vol_02",
+      "price": 82600,
+      "currentPrice": 82600,
+      "originalPrice": 118000,
+      "previousPrice": 94400,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-23",
       "source": "gramedia_api"
     },
     {
@@ -216383,6 +216299,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_i_parry_everything_1_1798032077",
+      "bookId": "pub_i_parry_everything_1",
+      "price": 74750,
+      "currentPrice": 74750,
+      "originalPrice": 115000,
+      "previousPrice": 86250,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-23",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_kagurabachi_04_init",
       "bookId": "pub_kagurabachi_04",
       "price": 40500,
@@ -219756,6 +219683,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_bungo_stray_dogs_6__dazai_chuuya_usia_15_tahun_1798032077",
+      "bookId": "pub_bungo_stray_dogs_6__dazai_chuuya_usia_15_tahun",
+      "price": 59500,
+      "currentPrice": 59500,
+      "originalPrice": 85000,
+      "previousPrice": 63750,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-23",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_akasha__lunar_legend_tsukihime_10__tamat_init",
       "bookId": "pub_akasha__lunar_legend_tsukihime_10__tamat",
       "price": 60300,
@@ -220228,6 +220166,17 @@
       "previousPrice": 53400,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-18",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_haikyu_the_novel_3_1798032077",
+      "bookId": "pub_haikyu_the_novel_3",
+      "price": 57850,
+      "currentPrice": 57850,
+      "originalPrice": 89000,
+      "previousPrice": 66750,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-23",
       "source": "gramedia_api"
     },
     {
@@ -236811,6 +236760,17 @@
       "previousPrice": 53400,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-18",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_haikyu_the_novel_2_1798032077",
+      "bookId": "pub_haikyu_the_novel_2",
+      "price": 57850,
+      "currentPrice": 57850,
+      "originalPrice": 89000,
+      "previousPrice": 66750,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-23",
       "source": "gramedia_api"
     },
     {
@@ -258444,6 +258404,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_haikyu_the_novel_1_1798031676",
+      "bookId": "pub_haikyu_the_novel_1",
+      "price": 62300,
+      "currentPrice": 62300,
+      "originalPrice": 89000,
+      "previousPrice": 66750,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-23",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_yona_the_girl_standing_in_the_blush_of_dawn_44_init",
       "bookId": "pub_yona_the_girl_standing_in_the_blush_of_dawn_44",
       "price": 31500,
@@ -263402,6 +263373,17 @@
       "previousPrice": 75600,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-18",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_bleach__cant_fear_your_own_world_1_1798031683",
+      "bookId": "pub_bleach__cant_fear_your_own_world_1",
+      "price": 75600,
+      "currentPrice": 75600,
+      "originalPrice": 108000,
+      "previousPrice": 81000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-23",
       "source": "gramedia_api_refresh"
     },
     {
@@ -282300,6 +282282,17 @@
       "previousPrice": 49000,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-18",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_bungo_stray_dogs_1_1798031709",
+      "bookId": "pub_bungo_stray_dogs_1",
+      "price": 63700,
+      "currentPrice": 63700,
+      "originalPrice": 98000,
+      "previousPrice": 73500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-23",
       "source": "gramedia_api_refresh"
     },
     {
@@ -343071,6 +343064,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_light_novel_stand_by_me_doraemon_1798031944",
+      "bookId": "pub_light_novel_stand_by_me_doraemon",
+      "price": 52500,
+      "currentPrice": 52500,
+      "originalPrice": 75000,
+      "previousPrice": 56250,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-23",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_solo_leveling_03_komik_init",
       "bookId": "pub_solo_leveling_03_komik",
       "price": 76500,
@@ -362632,6 +362636,17 @@
       "previousPrice": 31200,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-22",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_mieruko_chan_the_girl_that_sees_02_1798031798",
+      "bookId": "pub_mieruko_chan_the_girl_that_sees_02",
+      "price": 31200,
+      "currentPrice": 31200,
+      "originalPrice": 48000,
+      "previousPrice": 48000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-23",
       "source": "gramedia_api_refresh"
     },
     {
@@ -389634,135 +389649,6 @@
       "currentPrice": 101250,
       "originalPrice": 135000,
       "previousPrice": 108000,
-      "availability": "AVAILABLE",
-      "observedAt": "2026-12-20",
-      "source": "gramedia_api_refresh"
-    },
-    {
-      "id": "snap_pub_detektif_conan_100_init",
-      "bookId": "pub_detektif_conan_100",
-      "price": 45000,
-      "availability": "PREORDER",
-      "observedAt": "2022-05-27",
-      "source": "gramedia_api"
-    },
-    {
-      "id": "snap_pub_detektif_conan_100_1791815966",
-      "bookId": "pub_detektif_conan_100",
-      "price": 37500,
-      "currentPrice": 37500,
-      "originalPrice": 50000,
-      "previousPrice": 45000,
-      "availability": "AVAILABLE",
-      "observedAt": "2026-10-12",
-      "source": "gramedia_api_refresh"
-    },
-    {
-      "id": "snap_pub_detektif_conan_100_1792098288",
-      "bookId": "pub_detektif_conan_100",
-      "price": 40000,
-      "currentPrice": 40000,
-      "originalPrice": 50000,
-      "previousPrice": 37500,
-      "availability": "AVAILABLE",
-      "observedAt": "2026-10-15",
-      "source": "gramedia_api_refresh"
-    },
-    {
-      "id": "snap_pub_detektif_conan_100_1792183152",
-      "bookId": "pub_detektif_conan_100",
-      "price": 37500,
-      "currentPrice": 37500,
-      "originalPrice": 50000,
-      "previousPrice": 40000,
-      "availability": "AVAILABLE",
-      "observedAt": "2026-10-16",
-      "source": "gramedia_api_refresh"
-    },
-    {
-      "id": "snap_pub_detektif_conan_100_1792354517",
-      "bookId": "pub_detektif_conan_100",
-      "price": 40000,
-      "currentPrice": 40000,
-      "originalPrice": 50000,
-      "previousPrice": 37500,
-      "availability": "AVAILABLE",
-      "observedAt": "2026-10-18",
-      "source": "gramedia_api_refresh"
-    },
-    {
-      "id": "snap_pub_detektif_conan_100_1792873433",
-      "bookId": "pub_detektif_conan_100",
-      "price": 37500,
-      "currentPrice": 37500,
-      "originalPrice": 50000,
-      "previousPrice": 40000,
-      "availability": "AVAILABLE",
-      "observedAt": "2026-10-24",
-      "source": "gramedia_api_refresh"
-    },
-    {
-      "id": "snap_pub_detektif_conan_100_1793480949",
-      "bookId": "pub_detektif_conan_100",
-      "price": 32500,
-      "currentPrice": 32500,
-      "originalPrice": 50000,
-      "previousPrice": 37500,
-      "availability": "AVAILABLE",
-      "observedAt": "2026-10-31",
-      "source": "gramedia_api_refresh"
-    },
-    {
-      "id": "snap_pub_detektif_conan_100_1794879782",
-      "bookId": "pub_detektif_conan_100",
-      "price": 40000,
-      "currentPrice": 40000,
-      "originalPrice": 50000,
-      "previousPrice": 32500,
-      "availability": "AVAILABLE",
-      "observedAt": "2026-11-17",
-      "source": "gramedia_api_refresh"
-    },
-    {
-      "id": "snap_pub_detektif_conan_100_1795572191",
-      "bookId": "pub_detektif_conan_100",
-      "price": 50000,
-      "currentPrice": 50000,
-      "originalPrice": 50000,
-      "previousPrice": 40000,
-      "availability": "AVAILABLE",
-      "observedAt": "2026-11-25",
-      "source": "gramedia_api_refresh"
-    },
-    {
-      "id": "snap_pub_detektif_conan_100_1796087795",
-      "bookId": "pub_detektif_conan_100",
-      "price": 35000,
-      "currentPrice": 35000,
-      "originalPrice": 50000,
-      "previousPrice": 50000,
-      "availability": "AVAILABLE",
-      "observedAt": "2026-12-01",
-      "source": "gramedia_api_refresh"
-    },
-    {
-      "id": "snap_pub_detektif_conan_100_1797630227",
-      "bookId": "pub_detektif_conan_100",
-      "price": 37500,
-      "currentPrice": 37500,
-      "originalPrice": 50000,
-      "previousPrice": 35000,
-      "availability": "AVAILABLE",
-      "observedAt": "2026-12-18",
-      "source": "gramedia_api_refresh"
-    },
-    {
-      "id": "snap_pub_detektif_conan_100_1797785956",
-      "bookId": "pub_detektif_conan_100",
-      "price": 35000,
-      "currentPrice": 35000,
-      "originalPrice": 50000,
-      "previousPrice": 37500,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-20",
       "source": "gramedia_api_refresh"
@@ -470599,6 +470485,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_eighty_six_ep_4__under_pressure_1798031937",
+      "bookId": "pub_eighty_six_ep_4__under_pressure",
+      "price": 83300,
+      "currentPrice": 83300,
+      "originalPrice": 119000,
+      "previousPrice": 89250,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-23",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_haikyu_fly_high_volleyball_43_init",
       "bookId": "pub_haikyu_fly_high_volleyball_43",
       "price": 28000,
@@ -502067,6 +501964,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_eighty_six_ep_1_eighty_six_1798031911",
+      "bookId": "pub_eighty_six_ep_1_eighty_six",
+      "price": 75600,
+      "currentPrice": 75600,
+      "originalPrice": 108000,
+      "previousPrice": 81000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-23",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_eighty_six_ep_2_run_trough_the_battlefront_init",
       "bookId": "pub_eighty_six_ep_2_run_trough_the_battlefront",
       "price": 73500,
@@ -502270,6 +502178,17 @@
       "previousPrice": 87500,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-18",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_eighty_six_ep_5__wahai_maut_janganlah_congkak_1798032077",
+      "bookId": "pub_eighty_six_ep_5__wahai_maut_janganlah_congkak",
+      "price": 87500,
+      "currentPrice": 87500,
+      "originalPrice": 125000,
+      "previousPrice": 93750,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-23",
       "source": "gramedia_api"
     },
     {
@@ -521875,137 +521794,6 @@
       "source": "gramedia_api"
     },
     {
-      "id": "snap_pub_detektif_conan_movie_the_lost_ship_in_the_sky_02_init",
-      "bookId": "pub_detektif_conan_movie_the_lost_ship_in_the_sky_02",
-      "price": 36000,
-      "currentPrice": 36000,
-      "originalPrice": 40000,
-      "availability": "OUT_OF_STOCK",
-      "observedAt": "2022-05-22",
-      "source": "gramedia_api"
-    },
-    {
-      "id": "snap_pub_detektif_conan_movie_the_lost_ship_in_the_sky_02_1792789546",
-      "bookId": "pub_detektif_conan_movie_the_lost_ship_in_the_sky_02",
-      "price": 40000,
-      "currentPrice": 40000,
-      "originalPrice": 40000,
-      "previousPrice": 36000,
-      "availability": "OUT_OF_STOCK",
-      "observedAt": "2026-10-23",
-      "source": "gramedia_api_refresh"
-    },
-    {
-      "id": "snap_pub_detektif_conan_movie_the_lost_ship_in_the_sky_02_1792873262",
-      "bookId": "pub_detektif_conan_movie_the_lost_ship_in_the_sky_02",
-      "price": 24000,
-      "currentPrice": 24000,
-      "originalPrice": 40000,
-      "previousPrice": 40000,
-      "availability": "OUT_OF_STOCK",
-      "observedAt": "2026-10-24",
-      "source": "gramedia_api_refresh"
-    },
-    {
-      "id": "snap_pub_detektif_conan_movie_the_lost_ship_in_the_sky_02_1793480734",
-      "bookId": "pub_detektif_conan_movie_the_lost_ship_in_the_sky_02",
-      "price": 20000,
-      "currentPrice": 20000,
-      "originalPrice": 40000,
-      "previousPrice": 24000,
-      "availability": "OUT_OF_STOCK",
-      "observedAt": "2026-10-31",
-      "source": "gramedia_api_refresh"
-    },
-    {
-      "id": "snap_pub_detektif_conan_movie_the_lost_ship_in_the_sky_02_1794351322",
-      "bookId": "pub_detektif_conan_movie_the_lost_ship_in_the_sky_02",
-      "price": 12000,
-      "currentPrice": 12000,
-      "originalPrice": 40000,
-      "previousPrice": 20000,
-      "availability": "OUT_OF_STOCK",
-      "observedAt": "2026-11-10",
-      "source": "gramedia_api_refresh"
-    },
-    {
-      "id": "snap_pub_detektif_conan_movie_the_lost_ship_in_the_sky_02_1794404470",
-      "bookId": "pub_detektif_conan_movie_the_lost_ship_in_the_sky_02",
-      "price": 20000,
-      "currentPrice": 20000,
-      "originalPrice": 40000,
-      "previousPrice": 12000,
-      "availability": "OUT_OF_STOCK",
-      "observedAt": "2026-11-11",
-      "source": "gramedia_api_refresh"
-    },
-    {
-      "id": "snap_pub_detektif_conan_movie_the_lost_ship_in_the_sky_02_1794879615",
-      "bookId": "pub_detektif_conan_movie_the_lost_ship_in_the_sky_02",
-      "price": 36000,
-      "currentPrice": 36000,
-      "originalPrice": 40000,
-      "previousPrice": 20000,
-      "availability": "OUT_OF_STOCK",
-      "observedAt": "2026-11-17",
-      "source": "gramedia_api_refresh"
-    },
-    {
-      "id": "snap_pub_detektif_conan_movie_the_lost_ship_in_the_sky_02_1795218316",
-      "bookId": "pub_detektif_conan_movie_the_lost_ship_in_the_sky_02",
-      "price": 40000,
-      "currentPrice": 40000,
-      "originalPrice": 40000,
-      "previousPrice": 36000,
-      "availability": "OUT_OF_STOCK",
-      "observedAt": "2026-11-20",
-      "source": "gramedia_api_refresh"
-    },
-    {
-      "id": "snap_pub_detektif_conan_movie_the_lost_ship_in_the_sky_02_1795571967",
-      "bookId": "pub_detektif_conan_movie_the_lost_ship_in_the_sky_02",
-      "price": 12000,
-      "currentPrice": 12000,
-      "originalPrice": 40000,
-      "previousPrice": 40000,
-      "availability": "OUT_OF_STOCK",
-      "observedAt": "2026-11-25",
-      "source": "gramedia_api_refresh"
-    },
-    {
-      "id": "snap_pub_detektif_conan_movie_the_lost_ship_in_the_sky_02_1796087627",
-      "bookId": "pub_detektif_conan_movie_the_lost_ship_in_the_sky_02",
-      "price": 20000,
-      "currentPrice": 20000,
-      "originalPrice": 40000,
-      "previousPrice": 12000,
-      "availability": "OUT_OF_STOCK",
-      "observedAt": "2026-12-01",
-      "source": "gramedia_api_refresh"
-    },
-    {
-      "id": "snap_pub_detektif_conan_movie_the_lost_ship_in_the_sky_02_1797630052",
-      "bookId": "pub_detektif_conan_movie_the_lost_ship_in_the_sky_02",
-      "price": 28000,
-      "currentPrice": 28000,
-      "originalPrice": 40000,
-      "previousPrice": 20000,
-      "availability": "OUT_OF_STOCK",
-      "observedAt": "2026-12-18",
-      "source": "gramedia_api_refresh"
-    },
-    {
-      "id": "snap_pub_detektif_conan_movie_the_lost_ship_in_the_sky_02_1797801046",
-      "bookId": "pub_detektif_conan_movie_the_lost_ship_in_the_sky_02",
-      "price": 26000,
-      "currentPrice": 26000,
-      "originalPrice": 40000,
-      "previousPrice": 28000,
-      "availability": "OUT_OF_STOCK",
-      "observedAt": "2026-12-20",
-      "source": "gramedia_api_refresh"
-    },
-    {
       "id": "snap_pub_blue_lock_before_the_battle_isagi_nagi_bachira_init",
       "bookId": "pub_blue_lock_before_the_battle_isagi_nagi_bachira",
       "price": 98000,
@@ -525481,6 +525269,26 @@
   ],
   "syncRuns": [
     {
+      "id": "sync_1798032077",
+      "startedAt": "2026-12-23T13:10:54.000Z",
+      "finishedAt": "2026-12-23T13:21:17.000Z",
+      "sources": [
+        "Elex Media",
+        "m&c!",
+        "PGI"
+      ],
+      "pagesFetched": 24,
+      "productsFetched": 1500,
+      "productsAccepted": 1302,
+      "productsRejected": 632,
+      "productsUpdated": 827,
+      "productsInserted": 2,
+      "duplicatesResolved": 0,
+      "errors": [],
+      "durationMs": 623551,
+      "success": true
+    },
+    {
       "id": "sync_1798002364",
       "startedAt": "2026-12-23T04:56:18.000Z",
       "finishedAt": "2026-12-23T05:06:04.000Z",
@@ -525858,26 +525666,6 @@
       "duplicatesResolved": 0,
       "errors": [],
       "durationMs": 596709,
-      "success": true
-    },
-    {
-      "id": "sync_1797483422",
-      "startedAt": "2026-12-17T04:48:32.000Z",
-      "finishedAt": "2026-12-17T04:57:02.000Z",
-      "sources": [
-        "Elex Media",
-        "m&c!",
-        "PGI"
-      ],
-      "pagesFetched": 24,
-      "productsFetched": 1520,
-      "productsAccepted": 1322,
-      "productsRejected": 624,
-      "productsUpdated": 861,
-      "productsInserted": 0,
-      "duplicatesResolved": 0,
-      "errors": [],
-      "durationMs": 509626,
       "success": true
     }
   ]

@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-23T05:06:04.000Z",
+  "lastUpdated": "2026-12-23T13:21:17.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -3719,7 +3719,7 @@
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/lizaot-c6a.jpg",
       "status": "RELEASED",
       "availability": "AVAILABLE",
-      "currentPrice": 94400,
+      "currentPrice": 82600,
       "originalPrice": 118000,
       "releaseDate": "2026-08-08",
       "isWednesdayRelease": false,
@@ -11348,39 +11348,6 @@
       ],
       "classificationStatus": "ACCEPTED",
       "gramediaUrl": "https://www.gramedia.com/products/detektif-conan-the-movie-zero-the-enforcer-2"
-    },
-    {
-      "id": "pub_detektif_conan_movie_the_lost_ship_in_the_sky_02",
-      "slug": "detektif-conan-movie-the-lost-ship-in-the-sky-02",
-      "title": "Detektif Conan Movie: The Lost Ship in the Sky 02",
-      "originalTitle": "Detektif Conan Movie",
-      "isbn13": "9786230032738",
-      "volume": 2,
-      "category": "Manga",
-      "format": "MANGA",
-      "publisherId": "pub_elex",
-      "publisherName": "Elex Media Komputindo",
-      "publisherShortName": "Elex Media",
-      "coverImage": "https://cdn.gramedia.com/uploads/items/722010316_Cov_Conan_The_Lost_Ship_02_BW_1.jpg",
-      "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
-      "currentPrice": 26000,
-      "originalPrice": 40000,
-      "releaseDate": "2022-05-22",
-      "isWednesdayRelease": false,
-      "seriesId": "ser_detektif-conan-the-lost-ship-in-the-sky",
-      "seriesName": "Detektif Conan : The Lost Ship in the Sky Movie",
-      "isBindUp": false,
-      "bindUpKind": null,
-      "bindUpLabel": null,
-      "authors": [
-        "Aoyama Gosho"
-      ],
-      "genres": [
-        "Manga"
-      ],
-      "classificationStatus": "ACCEPTED",
-      "gramediaUrl": "https://www.gramedia.com/products/detektif-conan-movie-the-lost-ship-in-the-sky-02"
     },
     {
       "id": "pub_mutsunohana_exodus_02_1",
@@ -27603,7 +27570,7 @@
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/azt-s4v7a7.jpg",
       "status": "RELEASED",
       "availability": "AVAILABLE",
-      "currentPrice": 63750,
+      "currentPrice": 59500,
       "originalPrice": 85000,
       "releaseDate": "2025-12-17",
       "isWednesdayRelease": true,
@@ -27705,7 +27672,7 @@
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/o-74-v1-2e.jpg",
       "status": "RELEASED",
       "availability": "AVAILABLE",
-      "currentPrice": 66750,
+      "currentPrice": 57850,
       "originalPrice": 89000,
       "releaseDate": "2025-12-15",
       "isWednesdayRelease": false,
@@ -32022,7 +31989,7 @@
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/--v-iluhcv.jpg",
       "status": "RELEASED",
       "availability": "AVAILABLE",
-      "currentPrice": 66750,
+      "currentPrice": 57850,
       "originalPrice": 89000,
       "releaseDate": "2025-09-16",
       "isWednesdayRelease": false,
@@ -37023,7 +36990,7 @@
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/2axvoecc-e.jpg",
       "status": "RELEASED",
       "availability": "AVAILABLE",
-      "currentPrice": 66750,
+      "currentPrice": 62300,
       "originalPrice": 89000,
       "releaseDate": "2025-05-15",
       "isWednesdayRelease": false,
@@ -38219,7 +38186,7 @@
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/c-oavc-olh.jpg",
       "status": "RELEASED",
       "availability": "AVAILABLE",
-      "currentPrice": 81000,
+      "currentPrice": 75600,
       "originalPrice": 108000,
       "releaseDate": "2025-04-22",
       "isWednesdayRelease": false,
@@ -42982,7 +42949,7 @@
       "coverImage": "https://cdn.gramedia.com/uploads/items/PK_Cover-Bungo_Stray_Dogs-01-INA.jpg",
       "status": "RELEASED",
       "availability": "AVAILABLE",
-      "currentPrice": 73500,
+      "currentPrice": 63700,
       "originalPrice": 98000,
       "releaseDate": "2025-01-15",
       "isWednesdayRelease": true,
@@ -58934,7 +58901,7 @@
       "coverImage": "https://cdn.gramedia.com/uploads/picture_meta/2023/5/24/6unch9kh32gnag8hehn4ex.jpg",
       "status": "RELEASED",
       "availability": "AVAILABLE",
-      "currentPrice": 48000,
+      "currentPrice": 31200,
       "originalPrice": 48000,
       "releaseDate": "2023-05-24",
       "isWednesdayRelease": true,
@@ -63813,40 +63780,6 @@
       ],
       "classificationStatus": "ACCEPTED",
       "gramediaUrl": "https://www.gramedia.com/products/boruto-naruto-next-generation-vol-12"
-    },
-    {
-      "id": "pub_detektif_conan_100",
-      "slug": "detektif-conan-100",
-      "title": "Detektif Conan 100",
-      "originalTitle": "Detektif Conan",
-      "isbn13": "9786230032301",
-      "volume": 100,
-      "category": "Manga",
-      "format": "MANGA",
-      "publisherId": "pub_elex",
-      "publisherName": "Elex Media Komputindo",
-      "publisherShortName": "Elex Media",
-      "coverImage": "https://cdn.gramedia.com/uploads/items/722010275_Cov_Conan_100_1.jpg",
-      "status": "RELEASED",
-      "availability": "AVAILABLE",
-      "currentPrice": 35000,
-      "originalPrice": 50000,
-      "releaseDate": "2022-05-27",
-      "isWednesdayRelease": false,
-      "seriesId": "ser_detektif-conan",
-      "seriesName": "Detektif Conan",
-      "isBindUp": false,
-      "bindUpKind": null,
-      "bindUpLabel": null,
-      "authors": [
-        "Aoyama Gosho"
-      ],
-      "genres": [
-        "Manga",
-        "Misteri & Detektif"
-      ],
-      "classificationStatus": "ACCEPTED",
-      "gramediaUrl": "https://www.gramedia.com/products/detektif-conan-100"
     },
     {
       "id": "pub_my_hero_academia_20",
@@ -81236,7 +81169,7 @@
       "coverImage": "",
       "status": "RELEASED",
       "availability": "AVAILABLE",
-      "currentPrice": 81000,
+      "currentPrice": 75600,
       "originalPrice": 108000,
       "releaseDate": "2024-02-22",
       "isWednesdayRelease": false,
@@ -81335,7 +81268,7 @@
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/8-nma7agj-.jpg",
       "status": "RELEASED",
       "availability": "AVAILABLE",
-      "currentPrice": 93750,
+      "currentPrice": 87500,
       "originalPrice": 125000,
       "releaseDate": "2026-02-13",
       "isWednesdayRelease": false,
@@ -87209,7 +87142,7 @@
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/r39xrrv-p4.jpg",
       "status": "PUBLISHED",
       "availability": "AVAILABLE",
-      "currentPrice": 89250,
+      "currentPrice": 83300,
       "originalPrice": 119000,
       "releaseDate": "2025-08-26",
       "isWednesdayRelease": false,
@@ -88532,7 +88465,7 @@
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/-y7e2va74v.jpg",
       "status": "RELEASED",
       "availability": "OUT_OF_STOCK",
-      "currentPrice": 86250,
+      "currentPrice": 74750,
       "originalPrice": 115000,
       "releaseDate": "2026-01-05",
       "isWednesdayRelease": false,
@@ -93174,7 +93107,7 @@
       "coverImage": "https://cdn.gramedia.com/uploads/picture_meta/2023/10/24/cuykwzmfhlodg5irct4wbu.jpg",
       "status": "RELEASED",
       "availability": "AVAILABLE",
-      "currentPrice": 56250,
+      "currentPrice": 52500,
       "originalPrice": 75000,
       "releaseDate": "2023-10-27",
       "isWednesdayRelease": false,
@@ -97663,7 +97596,6 @@
       "latestVolume": 107,
       "availableVolumes": [
         92,
-        100,
         101,
         102,
         103,
@@ -97770,7 +97702,8 @@
         96,
         97,
         98,
-        99
+        99,
+        100
       ],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/aao4nc7372.jpg",
       "description": "Momiji Ooka menjadi incaran penjahat di kereta Shinkansen. Bekerja sama dengan rombongan Heiji dan Conan, apakah Muga Iori, pelayan gadis itu, akan berhasil menyelamatkan majikannya!? Lalu Ran yang berusaha membawa Heiji dan Kazuha ke tempat berpemandangan indah… padahal ada kasus pembunuhan mistis yang menunggu mereka di sana!! Kemudian Kid si Pencuri bekerja sama dengan Conan untuk melawan… Saguru Hakuba!! Selling Point: Karya Aoyama Gosho ini merupakan komik best seller. Shinichi Kudo detektif SMA yang memiliki ayah seorang novelis cerita detektif terkenal dunia. Dengan kemampuan analisisnya yang luar biasa, berbagai macam kasus sulit telah berhasil dia pecahkan. ***** Detektif Conan yang juga dikenal sebagai Case Closed dan Detective Conan, adalah seri manga detektif Jepang yang ditulis dan diilustrasikan oleh Gosho Aoyama. Serial ini diserialisasikan dalam majalah manga shōnen Weekly Shōnen Sunday yang diterbitkan oleh Shogakukan sejak Januari 1994, dengan bab-babnya dikumpulkan dalam beberapa volume tankōbon. Karena masalah hukum dengan nama Detective Conan, rilisan bahasa Inggris dari Funimation dan Viz diubah namanya menjadi Case Closed. Serial ini bercerita mengenai detektif SMA bernama Shinichi Kudo (atau Jimmy Kudo dalam beberapa terjemahan bahasa Inggris) yang tubuhnya menyusut menjadi kecil ketika menyelidiki sebuah organisasi misterius dan umumnya memecahkan banyak kasus dengan meniru suara dari ayah teman masa kecilnya dan berbagai karakter lain. Komik ini menceritakan seorang detektif SMA yang terkadang bekerja dengan polisi untuk memecahkan kasus tertentu bernama Shinichi Kudo. Selama penyelidikan, ia disergap dan dilumpuhkan oleh anggota sindikat kejahatan yang dikenal sebagai Organisasi Hitam. Dalam upaya untuk membunuh detektif muda itu, mereka menelan paksa obat percobaan yang berbahaya. Namun, obat tersebut mengubahnya menjadi anak-anak daripada membunuhnya. Mengadopsi nama samaran Conan Edogawa dan merahasiakan identitas aslinya, Kudo tinggal bersama teman masa kecilnya Ran Mouri dan ayahnya Kogoro Mouri, yang merupakan seorang detektif swasta. Sepanjang seri tersebut, ia ikut serta dalam kasus yang ditangani oleh Kogoro. Meskipun demikian, setelah Kudo berhasil memecahkan kasus tersebut, ia akan menggunakan jarum bius yang tersembunyi dalam peralatan Prof. Agasa untuk membius Kogoro dan kemudian menggunakan pengubah suara yang dapat menirukan suaranya untuk mengungkapkan pemecahan kasus. Ia juga bersekolah di sekolah dasar setempat di mana ia berteman dengan beberapa teman sekelas yang membentuk Grup Detektif Cilik."
@@ -97810,27 +97743,6 @@
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/items/720010488_Cov_Conan_Crossroad_Capital_01_1.jpg",
       "description": "Sinopsis\n\nDetektif Conan adalah seri manga Jepang yang bertemakan detektif. Ditulis dan diilustrasikan oleh Gosho Aoyama, manga ini pertama kali diterbitkan pada Januari 1994. Berhasil mendapat sambutan yang baik dari penduduk lokal maupun luar negri, komik Detektif Conan kemudian diterjemahkan ke berbagai bahasa dan diadaptasi menjadi serial televisi anime.\n\nKomik yang menceritakan tentang seorang detektif SMA yang terkadang bekerjasama dengan polisi, Shinichi Kudo mengadopsi nama Conan Edogawa menjadi nama samaran untuk menutupi identitas aslinya. Kudo yang tinggal bersama teman masa kecilnya–Ran Mouri, juga tinggal bersama ayahnya yang seorang detektif swasta–Kogoro Mouri. Dalam petualangannya memecahkan kasus, Kudo ditangkap dan berusaha dibunuh oleh sindikat kejahatan–Organisasi Hitam. Namun, bukannya membunuh, obat yang diduga bisa membunuh Kudo malah merubahnya menjadi anak kecil. Kali ini ceritanya berfokus pada misteri pembunuhan anggota grup perampok, Genjibotaru dan cinta pertama Heiji. Lokasi film sebagian besar ada di Kyoto. Grup perampok genjibutaru ini memanggil semua anggotanya dengan memakai nama anak buah yositsune dan masing-masing punya buku riwayat yositsune. Diawali dengan pembunuhan 5 orang anggota grup perampok, Genjibotaru yang misterius oleh seorang bertopeng yang jago kendo dan memanah. Kepolisian sampai membuat tim gabungan dari tim kepolisian pusat, Osaka dan Kyoto untuk menyelidiki kasus ini. Dari pusat diwakili oleh inspektur Shiratori (dibantu inspektur megure, takagi, dan miwako), inspektur Ootaki mewakili Osaka, dan inspektur Ayanokouji Fumimaru dari kyoto.\n\nDi sisi lain, Kogoro, conan, ran dan sonoko datang ke kyoto untuk urusan pekerjaan. Kogoro diminta oleh biarawan kuil sannou menyelidiki kasus pencurian patung buddha penyembuh yang dicuri 8 tahun yang lalu di kuil Sannou.\n\nInformasi lainnya:\n\nJudul: Detektif Conan The Movie: Crossroad In The Ancient Capital 01\n\nCerita: Aoyama Gosho\n\nTebal: 208 Halaman\n\nTanggal terbit: Juli 2020\n\nFormat: Soft Cover\n\nSeri lainnya:"
-    },
-    {
-      "id": "ser_detektif-conan-the-lost-ship-in-the-sky",
-      "slug": "detektif-conan-the-lost-ship-in-the-sky",
-      "name": "Detektif Conan : The Lost Ship in the Sky Movie",
-      "originalTitle": "Detektif Conan : The Lost Ship in the Sky Movie",
-      "publisherId": "pub_elex",
-      "publisherName": "Elex Media Komputindo",
-      "author": "Aoyama Gosho",
-      "type": "MANGA",
-      "status": "ONGOING",
-      "totalVolumes": 2,
-      "latestVolume": 2,
-      "availableVolumes": [
-        2
-      ],
-      "missingVolumes": [
-        1
-      ],
-      "coverImage": "https://cdn.gramedia.com/uploads/items/722010316_Cov_Conan_The_Lost_Ship_02_BW_1.jpg",
-      "description": "Detektif Conan Movie: The Lost Ship in the Sky 02\n\nDetektif Conan yang juga dikenal sebagai Case Closed dan Detective Conan, adalah seri manga detektif Jepang yang ditulis dan diilustrasikan oleh Gosho Aoyama. Serial ini diserialisasikan dalam majalah manga shōnen Weekly Shōnen Sunday yang diterbitkan oleh Shogakukan sejak Januari 1994, dengan bab-babnya dikumpulkan dalam beberapa volume tankōbon. Karena masalah hukum dengan nama Detective Conan, rilisan bahasa Inggris dari Funimation dan Viz diubah namanya menjadi Case Closed. Serial ini bercerita mengenai detektif SMA bernama Shinichi Kudo (atau Jimmy Kudo dalam beberapa terjemahan bahasa Inggris) yang tubuhnya menyusut menjadi kecil ketika menyelidiki sebuah organisasi misterius dan umumnya memecahkan banyak kasus dengan meniru suara dari ayah teman masa kecilnya dan berbagai karakter lain.\n\nDetektif Conan Movie: The Lost Ship in the Sky menceritakan tentang usaha pencurian besar-besaran yang dilakukan oleh sekelompok teroris yang membenci Perusahaan Suzuki. Akhirnya para teroris itu membajak pesawat milik Perusahaan Suzuki yang bersamaan sedang mengangkut sebuah cincin permata Lady Sky oleh penasihat keuangan keluarga Suzuki.\n\nYuk simak kelanjutan kisahnya dalam komik Detektif Conan Movie: The Lost Ship in the Sky 02 yang bisa Anda dapatkan di Gramedia!\n\nSinopsis\n\nKapal udara terbesar di dunia dibajak, bersiap untuk menghadapi Kaito Kid! Conan yang juga mengejar para teroris ditangkap dan dilempar dari atas pesawat!? Simak kisah terakhir sang detektif vs. pencuri dalam episode kali ini!"
     },
     {
       "id": "ser_detektif-conan-zero-the-enforcer",
