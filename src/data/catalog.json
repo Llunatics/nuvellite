@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-22T22:56:49.000Z",
+  "lastUpdated": "2026-12-23T05:06:04.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -14154,44 +14154,6 @@
       "bindUpKind": null,
       "bindUpLabel": null,
       "categorySlugs": "buku/komik/romansa"
-    },
-    {
-      "id": "pub_light_novel_alya_sometimes_hides_her_feelings_in_russian_7_special_set",
-      "slug": "light-novel-alya-sometimes-hides-her-feelings-in-russian-7-special-set",
-      "title": "Light Novel: Alya Sometimes Hides Her Feelings in Russian 7 Special Set",
-      "originalTitle": "Alya Sometimes Hides Her Feelings in Russian",
-      "seriesId": "ser_alya-sometimes-hides-her-feelings-in-russian-ln",
-      "seriesName": "Alya Sometimes Hides Her Feeling in Russian (Novel)",
-      "volume": 7,
-      "category": "Light Novel",
-      "format": "LIGHT_NOVEL",
-      "publisherId": "pub_pgi",
-      "publisherName": "Phoenix Gramedia Indonesia",
-      "publisherShortName": "PGI",
-      "imprint": null,
-      "categorySlugs": "buku/komik/manga/romance-2",
-      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/8c-71-9elt.png",
-      "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
-      "releaseDate": "2026-04-29",
-      "isWednesdayRelease": true,
-      "currentPrice": 256500,
-      "originalPrice": 285000,
-      "authors": [
-        "Sunsunsun "
-      ],
-      "genres": [
-        "Light Novel"
-      ],
-      "isbn13": "",
-      "synopsis": "Festival sekolah yang dipenuhi berbagai peristiwa akhirnya berakhir berkat usaha gigih Masachika —\n\nmeskipun orangnya sendiri menyebut kejadian itu sebagai sejarah gelap—dan menjadi lembaran baru bagi Alya-san.\n\nLihat aku lagi, cuma aku. Jadilah pasanganku.\n\nMenyimpan perasaan yang semakin tumbuh di dalam dirinya, Alya-san mulai bergerak maju bersama Masachika menuju ke panggung berikutnya, yakni festival olahraga!\n\nDi tengah itu, sebuah insiden mendekatkan Masachika pada cinta pertamanya—\n\n“Aku ingin kau menghadapi perasaan Alya-chan. Tapi ….”\n\nTiba-tiba, Masha mengakui perasaannya yang sebenarnya. Ketulusannya yang tak terduga membuat hati Masachika berdebar?!\n\nKomedi romantis popular dengan tokoh utama gadis remaja dari Rusia ini mulai memasuki cerita festival olahraga!\n\nKeunggulan :\n\n- Light Novel bertema rom-com best seller di tahun 2024 di Jepang.\n\n- Memiliki karakter-karakter heroin yang menarik, dengan ilustrasi yang memikat.\n\n- Ceritanya yang ringan dan mengundang gelak tawa, dijamin dapat menghibur pembaca.\n\n- Telah diadaptasi menjadi komik yang juga merupakan best seller di Jepang.\n\n- Memiliki adaptasi season 1 anime yang telah tayang pada 2024, dan akan segera disusul dengan penayangan season 2 pada tahun 2025.",
-      "gramediaUrl": "https://www.gramedia.com/products/light-novel-alya-sometimes-hides-her-feelings-in-russian-7-special-set",
-      "classificationStatus": "ACCEPTED",
-      "classificationConfidence": 0.95,
-      "classificationReason": "Verified Light Novel from PGI",
-      "isBindUp": false,
-      "bindUpKind": null,
-      "bindUpLabel": null
     },
     {
       "id": "pub_witch_watch_7",
@@ -68491,7 +68453,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "originalPrice": 45000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -74605,7 +74567,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "originalPrice": 40000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -76914,7 +76876,7 @@
       "status": "RELEASED",
       "releaseDate": "2022-01-26",
       "isWednesdayRelease": true,
-      "currentPrice": 26000,
+      "currentPrice": 27300,
       "authors": [
         "YOICHI TSUKAHARA/YOSHITO USUI"
       ],
@@ -76931,7 +76893,7 @@
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
       "availability": "AVAILABLE",
-      "originalPrice": 40000,
+      "originalPrice": 42000,
       "isBindUp": false,
       "bindUpKind": null,
       "bindUpLabel": null
@@ -85558,7 +85520,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "originalPrice": 32000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -85890,7 +85852,7 @@
       "status": "RELEASED",
       "releaseDate": "2019-01-16",
       "isWednesdayRelease": true,
-      "currentPrice": 29250,
+      "currentPrice": 32500,
       "authors": [
         "Kohei Horikoshi"
       ],
@@ -85907,7 +85869,7 @@
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
       "availability": "AVAILABLE",
-      "originalPrice": 45000,
+      "originalPrice": 50000,
       "isBindUp": false,
       "bindUpKind": null,
       "bindUpLabel": null
@@ -92922,7 +92884,7 @@
       "publisherShortName": "m&c!",
       "coverImage": "https://cdn.gramedia.com/uploads/picture_meta/2023/2/17/tz99wsevkxfdykwz779zpt.jpg",
       "status": "RELEASED",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "releaseDate": "2023-02-24",
       "isWednesdayRelease": false,
       "currentPrice": 20800,
@@ -95206,7 +95168,7 @@
       "publisherShortName": "Elex Media",
       "coverImage": "",
       "status": "RELEASED",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "releaseDate": "2020-02-12",
       "isWednesdayRelease": false,
       "currentPrice": 26000,
@@ -99895,7 +99857,7 @@
       "publisherShortName": "PGI",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/gnutasm-2e.jpeg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2026-07-23",
       "isWednesdayRelease": false,
       "currentPrice": 58500,
@@ -105661,6 +105623,44 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Verified Manga from PGI",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null
+    },
+    {
+      "id": "pub_kagurabachi_08",
+      "slug": "kagurabachi-08",
+      "title": "Kagurabachi 08",
+      "originalTitle": "Kagurabachi",
+      "seriesId": "ser_kagurabachi",
+      "seriesName": "Kagurabachi",
+      "volume": 8,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_elex",
+      "publisherName": "Elex Media Komputindo",
+      "publisherShortName": "Elex Media",
+      "imprint": null,
+      "categorySlugs": "buku/komik/manga/petualangan",
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/v8igc89x96.jfif",
+      "status": "PREORDER",
+      "availability": "OUT_OF_STOCK",
+      "releaseDate": "2027-01-06",
+      "isWednesdayRelease": true,
+      "currentPrice": 65000,
+      "originalPrice": 65000,
+      "authors": [
+        "Takeru Hokazono"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "isbn13": "9786230081088",
+      "synopsis": "FAJAR Chihiro membawa Iori untuk bersembunyi di sebuah tempat rahasia bernama “Hotel Penjagalan Kyoto”, guna melindunginya dari kejaran Hishaku. Di hotel tersebut, Iori dihadapkan pada pilihan hidup yang sulit: Memilih untuk mengembalikan ingatan masa lalu tentang ayahnya, atau terus hidup tenang dalam ketidaktahuan. Namun, sebelum keputusan itu sempat dibuat, orang dari Hishaku menyerang dan mengubah hotel tersebut menjadi lautan darah, memaksa gadis polos itu menghadapi takdirnya…!!\n\nSelling Point:\n\nFenomenal!! Komik action seru yang sejak volume 1 sudah dapat respon sangat bagus dan masuk list komik bestseller di Jepang, juga luar Jepang. Bahkan rumor pembuatan seri anime nya jadi perbincangan panas karena diperebutkan oleh studio-studio animasi ternama. Plotnya menarik dan actionnya keren!! ANIME-nya tayang di 2027!!",
+      "gramediaUrl": "https://www.gramedia.com/products/kagurabachi-08",
+      "classificationStatus": "ACCEPTED",
+      "classificationConfidence": 0.95,
+      "classificationReason": "Verified Manga from Elex Media",
       "isBindUp": false,
       "bindUpKind": null,
       "bindUpLabel": null
@@ -116515,8 +116515,8 @@
       "author": "Takeru Hokazono",
       "type": "MANGA",
       "status": "ONGOING",
-      "totalVolumes": 7,
-      "latestVolume": 7,
+      "totalVolumes": 8,
+      "latestVolume": 8,
       "availableVolumes": [
         1,
         2,
@@ -116524,7 +116524,8 @@
         4,
         5,
         6,
-        7
+        7,
+        8
       ],
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/ab5axivv30.jpg",
@@ -357688,6 +357689,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_komikus_shojo_nozaki_14_1798002101",
+      "bookId": "pub_komikus_shojo_nozaki_14",
+      "price": 29250,
+      "currentPrice": 29250,
+      "originalPrice": 45000,
+      "previousPrice": 29250,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-23",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_demon_slayer_kimetsu_no_yaiba_14_init",
       "bookId": "pub_demon_slayer_kimetsu_no_yaiba_14",
       "price": 36000,
@@ -387482,6 +387494,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_a_man_his_cat_06_1798002129",
+      "bookId": "pub_a_man_his_cat_06",
+      "price": 26000,
+      "currentPrice": 26000,
+      "originalPrice": 40000,
+      "previousPrice": 26000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-23",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_akasha_record_of_ragnarok_08_init",
       "bookId": "pub_akasha_record_of_ragnarok_08",
       "price": 40500,
@@ -399569,6 +399592,17 @@
       "previousPrice": 27300,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-22",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_hiroshi_noharas_lunch_style_03_1798002139",
+      "bookId": "pub_hiroshi_noharas_lunch_style_03",
+      "price": 27300,
+      "currentPrice": 27300,
+      "originalPrice": 42000,
+      "previousPrice": 26000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-23",
       "source": "gramedia_api_refresh"
     },
     {
@@ -445335,6 +445369,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_moriarty_the_patriot_5_1798002179",
+      "bookId": "pub_moriarty_the_patriot_5",
+      "price": 20800,
+      "currentPrice": 20800,
+      "originalPrice": 32000,
+      "previousPrice": 20800,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-23",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_black_clover_03_init",
       "bookId": "pub_black_clover_03",
       "price": 36000,
@@ -447494,6 +447539,17 @@
       "previousPrice": 32500,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-22",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_my_hero_academia_08_1798002181",
+      "bookId": "pub_my_hero_academia_08",
+      "price": 32500,
+      "currentPrice": 32500,
+      "originalPrice": 50000,
+      "previousPrice": 29250,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-23",
       "source": "gramedia_api_refresh"
     },
     {
@@ -471487,6 +471543,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_100_pacar_yang_sangat_sangat_sangat_sangat_sangat_mencintaimu_12_1798002364",
+      "bookId": "pub_100_pacar_yang_sangat_sangat_sangat_sangat_sangat_mencintaimu_12",
+      "price": 58500,
+      "currentPrice": 58500,
+      "originalPrice": 65000,
+      "previousPrice": 58500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-23",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_100_pacar_yang_sangat_sangat_sangat_sangat_sangat_mencintaimu_11_init",
       "bookId": "pub_100_pacar_yang_sangat_sangat_sangat_sangat_sangat_mencintaimu_11",
       "price": 58500,
@@ -493155,6 +493222,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_yona_the_girl_standing_in_the_blush_of_dawn_34_1798002202",
+      "bookId": "pub_yona_the_girl_standing_in_the_blush_of_dawn_34",
+      "price": 20800,
+      "currentPrice": 20800,
+      "originalPrice": 32000,
+      "previousPrice": 20800,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-23",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_yona_the_girl_standing_in_the_blush_of_dawn_35_init",
       "bookId": "pub_yona_the_girl_standing_in_the_blush_of_dawn_35",
       "price": 20800,
@@ -504850,6 +504928,17 @@
       "previousPrice": 28000,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-20",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_edens_zero_2_1798002213",
+      "bookId": "pub_edens_zero_2",
+      "price": 26000,
+      "currentPrice": 26000,
+      "originalPrice": 40000,
+      "previousPrice": 26000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-23",
       "source": "gramedia_api_refresh"
     },
     {
@@ -525270,16 +525359,6 @@
       "source": "gramedia_api"
     },
     {
-      "id": "snap_pub_light_novel_alya_sometimes_hides_her_feelings_in_russian_7_special_set_init",
-      "bookId": "pub_light_novel_alya_sometimes_hides_her_feelings_in_russian_7_special_set",
-      "price": 256500,
-      "currentPrice": 256500,
-      "originalPrice": 285000,
-      "availability": "OUT_OF_STOCK",
-      "observedAt": "2026-04-29",
-      "source": "gramedia_api"
-    },
-    {
       "id": "snap_pub_akasha_record_of_ragnarok_22_init",
       "bookId": "pub_akasha_record_of_ragnarok_22",
       "price": 50000,
@@ -525388,9 +525467,39 @@
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-22",
       "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_kagurabachi_08_init",
+      "bookId": "pub_kagurabachi_08",
+      "price": 65000,
+      "currentPrice": 65000,
+      "originalPrice": 65000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2027-01-06",
+      "source": "gramedia_api"
     }
   ],
   "syncRuns": [
+    {
+      "id": "sync_1798002364",
+      "startedAt": "2026-12-23T04:56:18.000Z",
+      "finishedAt": "2026-12-23T05:06:04.000Z",
+      "sources": [
+        "Elex Media",
+        "m&c!",
+        "PGI"
+      ],
+      "pagesFetched": 24,
+      "productsFetched": 1520,
+      "productsAccepted": 1322,
+      "productsRejected": 630,
+      "productsUpdated": 839,
+      "productsInserted": 2,
+      "duplicatesResolved": 0,
+      "errors": [],
+      "durationMs": 586281,
+      "success": true
+    },
     {
       "id": "sync_1797980209",
       "startedAt": "2026-12-22T22:46:06.000Z",
@@ -525769,26 +525878,6 @@
       "duplicatesResolved": 0,
       "errors": [],
       "durationMs": 509626,
-      "success": true
-    },
-    {
-      "id": "sync_1797465350",
-      "startedAt": "2026-12-16T23:46:47.000Z",
-      "finishedAt": "2026-12-16T23:55:50.000Z",
-      "sources": [
-        "Elex Media",
-        "m&c!",
-        "PGI"
-      ],
-      "pagesFetched": 24,
-      "productsFetched": 1520,
-      "productsAccepted": 1322,
-      "productsRejected": 624,
-      "productsUpdated": 861,
-      "productsInserted": 0,
-      "duplicatesResolved": 0,
-      "errors": [],
-      "durationMs": 543271,
       "success": true
     }
   ]
