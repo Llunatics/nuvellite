@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-23T22:46:16.000Z",
+  "lastUpdated": "2026-12-24T05:12:01.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -80692,7 +80692,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "originalPrice": 32000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -84597,7 +84597,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "originalPrice": 32000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -85948,7 +85948,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "originalPrice": 32000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -105456,10 +105456,10 @@
       "categorySlugs": "buku/komik/manga/komedi",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/i-h090lao1.jpg",
       "status": "PREORDER",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2027-01-27",
       "isWednesdayRelease": true,
-      "currentPrice": 85000,
+      "currentPrice": 76500,
       "originalPrice": 85000,
       "authors": [
         "Ono Eriko"
@@ -105570,7 +105570,7 @@
       "categorySlugs": "buku/komik/manga/petualangan",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/v8igc89x96.jfif",
       "status": "PREORDER",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2027-01-06",
       "isWednesdayRelease": true,
       "currentPrice": 65000,
@@ -419327,6 +419327,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_moriarty_the_patriot_11_1798088895",
+      "bookId": "pub_moriarty_the_patriot_11",
+      "price": 20800,
+      "currentPrice": 20800,
+      "originalPrice": 32000,
+      "previousPrice": 20800,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-24",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_new_crayon_shinchan_08_init",
       "bookId": "pub_new_crayon_shinchan_08",
       "price": 31500,
@@ -440014,6 +440025,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_moriarty_the_patriot_8_1798088915",
+      "bookId": "pub_moriarty_the_patriot_8",
+      "price": 20800,
+      "currentPrice": 20800,
+      "originalPrice": 32000,
+      "previousPrice": 20800,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-24",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_black_clover_08_init",
       "bookId": "pub_black_clover_08",
       "price": 36000,
@@ -448227,6 +448249,17 @@
       "previousPrice": 22400,
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-20",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_moriarty_the_patriot_3_1798088922",
+      "bookId": "pub_moriarty_the_patriot_3",
+      "price": 20800,
+      "currentPrice": 20800,
+      "originalPrice": 32000,
+      "previousPrice": 20800,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-24",
       "source": "gramedia_api_refresh"
     },
     {
@@ -525281,6 +525314,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_hai_miiko_vol_39_premium_1798089121",
+      "bookId": "pub_hai_miiko_vol_39_premium",
+      "price": 76500,
+      "currentPrice": 76500,
+      "originalPrice": 85000,
+      "previousPrice": 85000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-24",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_after_god_vol_01_init",
       "bookId": "pub_after_god_vol_01",
       "price": 69500,
@@ -525309,9 +525353,40 @@
       "availability": "OUT_OF_STOCK",
       "observedAt": "2027-01-06",
       "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_kagurabachi_08_1798089121",
+      "bookId": "pub_kagurabachi_08",
+      "price": 65000,
+      "currentPrice": 65000,
+      "originalPrice": 65000,
+      "previousPrice": 65000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-24",
+      "source": "gramedia_api"
     }
   ],
   "syncRuns": [
+    {
+      "id": "sync_1798089121",
+      "startedAt": "2026-12-24T05:01:32.000Z",
+      "finishedAt": "2026-12-24T05:12:01.000Z",
+      "sources": [
+        "Elex Media",
+        "m&c!",
+        "PGI"
+      ],
+      "pagesFetched": 24,
+      "productsFetched": 1500,
+      "productsAccepted": 1302,
+      "productsRejected": 633,
+      "productsUpdated": 826,
+      "productsInserted": 2,
+      "duplicatesResolved": 0,
+      "errors": [],
+      "durationMs": 629143,
+      "success": true
+    },
     {
       "id": "sync_1798065976",
       "startedAt": "2026-12-23T22:37:01.000Z",
@@ -525690,26 +525765,6 @@
       "duplicatesResolved": 0,
       "errors": [],
       "durationMs": 555760,
-      "success": true
-    },
-    {
-      "id": "sync_1797544768",
-      "startedAt": "2026-12-17T21:49:10.000Z",
-      "finishedAt": "2026-12-17T21:59:28.000Z",
-      "sources": [
-        "Elex Media",
-        "m&c!",
-        "PGI"
-      ],
-      "pagesFetched": 24,
-      "productsFetched": 1520,
-      "productsAccepted": 1322,
-      "productsRejected": 624,
-      "productsUpdated": 861,
-      "productsInserted": 0,
-      "duplicatesResolved": 0,
-      "errors": [],
-      "durationMs": 617435,
       "success": true
     }
   ]
