@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-24T05:12:01.000Z",
+  "lastUpdated": "2026-12-24T13:30:00.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -2804,7 +2804,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "originalPrice": 45000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -80692,7 +80692,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "originalPrice": 32000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -84597,7 +84597,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "originalPrice": 32000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -105592,6 +105592,44 @@
       "bindUpLabel": null
     },
     {
+      "id": "pub_level_comic_smoking_behind_the_supermarket_with_you_03",
+      "slug": "level-comic-smoking-behind-the-supermarket-with-you-03",
+      "title": "Level Comic: Smoking Behind the Supermarket with You 03",
+      "originalTitle": "Smoking Behind the Supermarket with You",
+      "seriesId": "ser_smoking-behind-the-supermarket-with-you",
+      "seriesName": "Smoking Behind the Supermarket With You",
+      "volume": 3,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_elex",
+      "publisherName": "Elex Media Komputindo",
+      "publisherShortName": "Elex Media",
+      "imprint": null,
+      "categorySlugs": "buku/komik/manga/romance-2",
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/ci9o3l1-uu.jpg",
+      "status": "PREORDER",
+      "availability": "OUT_OF_STOCK",
+      "releaseDate": "2027-01-20",
+      "isWednesdayRelease": true,
+      "currentPrice": 68000,
+      "originalPrice": 68000,
+      "authors": [
+        "Jinushi "
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "isbn13": "9786230081446",
+      "synopsis": "Justru membuatku kesal sendiri... Sosok yang dikagumi Tayama sedikit terkuak di malam hujan deras. Sasaki merasa kekaguman tersebut mirip yang dirasakannya kepada Yamada, dan memperingatkan dirinya sendiri... bahwa yang dilakukannya sekadar ikut campur pria paruh baya. Mereka menyadari perasaan satu sama lain, tetapi tidak juga menyadari betapa bermaknanya kehadiran satu sama lain. Musim bergulir ke Desember, membawa rumor tak terduga tentang Sasaki yang sudah menikah, perjumpaan dengan pegawai lain dengan karakteristik unik, serta kesibukan pergantian tahun.\n\nKemudian, berita mengejutkan yang diterima Sasaki di awal tahun, menggoyahkan hubungan mereka berdua....\n\nSelling Point:\n\n- Kisah rom-com simpel dengan karakter orang dewasa dalam kehidupan sehari-hari yang relatable.\n\n- Meraih peringkat 1 “Tsugi ni Kuru Manga”/”Next Manga Award” 2022 kategori Webmanga.\n\n- Salah satu nominator penghargaan “Manga Taisho” 2023.\n\n- Telah diangkat menjadi serial animasi TV pada Juni 2026.",
+      "gramediaUrl": "https://www.gramedia.com/products/level-comic-smoking-behind-the-supermarket-with-you-03",
+      "classificationStatus": "ACCEPTED",
+      "classificationConfidence": 0.95,
+      "classificationReason": "Verified Manga from Elex Media",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null
+    },
+    {
       "id": "pub_akasha_mountain_ghost_stories",
       "slug": "akasha-mountain-ghost-stories",
       "title": "Akasha : Mountain Ghost Stories",
@@ -121431,11 +121469,12 @@
       "author": "Jinushi",
       "type": "MANGA",
       "status": "ONGOING",
-      "totalVolumes": 2,
-      "latestVolume": 2,
+      "totalVolumes": 3,
+      "latestVolume": 3,
       "availableVolumes": [
         1,
-        2
+        2,
+        3
       ],
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/n94k3i2xt-.png",
@@ -136415,6 +136454,17 @@
       "previousPrice": 45000,
       "availability": "AVAILABLE",
       "observedAt": "2026-12-18",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_the_fragrant_flower_blooms_with_dignity_kaoru_rin_16_1798118999",
+      "bookId": "pub_the_fragrant_flower_blooms_with_dignity_kaoru_rin_16",
+      "price": 45000,
+      "currentPrice": 45000,
+      "originalPrice": 45000,
+      "previousPrice": 45000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-24",
       "source": "gramedia_api"
     },
     {
@@ -419338,6 +419388,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_moriarty_the_patriot_11_1798118775",
+      "bookId": "pub_moriarty_the_patriot_11",
+      "price": 20800,
+      "currentPrice": 20800,
+      "originalPrice": 32000,
+      "previousPrice": 20800,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-24",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_new_crayon_shinchan_08_init",
       "bookId": "pub_new_crayon_shinchan_08",
       "price": 31500,
@@ -440032,6 +440093,17 @@
       "originalPrice": 32000,
       "previousPrice": 20800,
       "availability": "AVAILABLE",
+      "observedAt": "2026-12-24",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_moriarty_the_patriot_8_1798118795",
+      "bookId": "pub_moriarty_the_patriot_8",
+      "price": 20800,
+      "currentPrice": 20800,
+      "originalPrice": 32000,
+      "previousPrice": 20800,
+      "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-24",
       "source": "gramedia_api_refresh"
     },
@@ -525364,9 +525436,39 @@
       "availability": "AVAILABLE",
       "observedAt": "2026-12-24",
       "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_level_comic_smoking_behind_the_supermarket_with_you_03_init",
+      "bookId": "pub_level_comic_smoking_behind_the_supermarket_with_you_03",
+      "price": 68000,
+      "currentPrice": 68000,
+      "originalPrice": 68000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2027-01-20",
+      "source": "gramedia_api"
     }
   ],
   "syncRuns": [
+    {
+      "id": "sync_1798119000",
+      "startedAt": "2026-12-24T13:19:23.000Z",
+      "finishedAt": "2026-12-24T13:30:00.000Z",
+      "sources": [
+        "Elex Media",
+        "m&c!",
+        "PGI"
+      ],
+      "pagesFetched": 24,
+      "productsFetched": 1510,
+      "productsAccepted": 1312,
+      "productsRejected": 636,
+      "productsUpdated": 832,
+      "productsInserted": 3,
+      "duplicatesResolved": 0,
+      "errors": [],
+      "durationMs": 636661,
+      "success": true
+    },
     {
       "id": "sync_1798089121",
       "startedAt": "2026-12-24T05:01:32.000Z",
@@ -525745,26 +525847,6 @@
       "duplicatesResolved": 0,
       "errors": [],
       "durationMs": 509102,
-      "success": true
-    },
-    {
-      "id": "sync_1797567419",
-      "startedAt": "2026-12-18T04:07:43.000Z",
-      "finishedAt": "2026-12-18T04:16:59.000Z",
-      "sources": [
-        "Elex Media",
-        "m&c!",
-        "PGI"
-      ],
-      "pagesFetched": 24,
-      "productsFetched": 1520,
-      "productsAccepted": 1322,
-      "productsRejected": 624,
-      "productsUpdated": 861,
-      "productsInserted": 0,
-      "duplicatesResolved": 0,
-      "errors": [],
-      "durationMs": 555760,
       "success": true
     }
   ]

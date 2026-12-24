@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-24T05:12:01.000Z",
+  "lastUpdated": "2026-12-24T13:30:00.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -2387,7 +2387,7 @@
       "publisherShortName": "Elex Media",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/2i-xou-o5e.jpg",
       "status": "RELEASED",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "currentPrice": 45000,
       "originalPrice": 45000,
       "releaseDate": "2026-08-27",
@@ -68864,7 +68864,7 @@
       "publisherShortName": "Elex Media",
       "coverImage": "https://cdn.gramedia.com/uploads/items/9786230024825_Memoarty_11.jpg",
       "status": "RELEASED",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "currentPrice": 20800,
       "originalPrice": 32000,
       "releaseDate": "2021-03-10",
@@ -72359,7 +72359,7 @@
       "publisherShortName": "Elex Media",
       "coverImage": "https://cdn.gramedia.com/uploads/items/9786230008030_Memoarty8.jpg",
       "status": "RELEASED",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "currentPrice": 20800,
       "originalPrice": 32000,
       "releaseDate": "2019-10-23",
@@ -90894,6 +90894,40 @@
       "gramediaUrl": "https://www.gramedia.com/products/kagurabachi-08"
     },
     {
+      "id": "pub_level_comic_smoking_behind_the_supermarket_with_you_03",
+      "slug": "level-comic-smoking-behind-the-supermarket-with-you-03",
+      "title": "Level Comic: Smoking Behind the Supermarket with You 03",
+      "originalTitle": "Smoking Behind the Supermarket with You",
+      "isbn13": "9786230081446",
+      "volume": 3,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_elex",
+      "publisherName": "Elex Media Komputindo",
+      "publisherShortName": "Elex Media",
+      "imprint": null,
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/ci9o3l1-uu.jpg",
+      "status": "PREORDER",
+      "availability": "OUT_OF_STOCK",
+      "currentPrice": 68000,
+      "originalPrice": 68000,
+      "releaseDate": "2027-01-20",
+      "isWednesdayRelease": true,
+      "seriesId": "ser_smoking-behind-the-supermarket-with-you",
+      "seriesName": "Smoking Behind the Supermarket With You",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null,
+      "authors": [
+        "Jinushi "
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "classificationStatus": "ACCEPTED",
+      "gramediaUrl": "https://www.gramedia.com/products/level-comic-smoking-behind-the-supermarket-with-you-03"
+    },
+    {
       "id": "pub_akasha_mountain_ghost_stories",
       "slug": "akasha-mountain-ghost-stories",
       "title": "Akasha : Mountain Ghost Stories",
@@ -105873,11 +105907,12 @@
       "author": "Jinushi",
       "type": "MANGA",
       "status": "ONGOING",
-      "totalVolumes": 2,
-      "latestVolume": 2,
+      "totalVolumes": 3,
+      "latestVolume": 3,
       "availableVolumes": [
         1,
-        2
+        2,
+        3
       ],
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/n94k3i2xt-.png",
