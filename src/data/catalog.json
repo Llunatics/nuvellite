@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-24T22:40:33.000Z",
+  "lastUpdated": "2026-12-25T04:58:40.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -2804,7 +2804,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "originalPrice": 45000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -54310,7 +54310,7 @@
       "status": "RELEASED",
       "releaseDate": "2024-10-18",
       "isWednesdayRelease": false,
-      "currentPrice": 58500,
+      "currentPrice": 62550,
       "authors": [
         "Mokumokuren"
       ],
@@ -54326,8 +54326,8 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
-      "originalPrice": 65000,
+      "availability": "AVAILABLE",
+      "originalPrice": 69500,
       "isBindUp": false,
       "bindUpKind": null,
       "bindUpLabel": null
@@ -69458,7 +69458,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "originalPrice": 48000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -76508,7 +76508,7 @@
       "status": "RELEASED",
       "releaseDate": "2022-02-09",
       "isWednesdayRelease": true,
-      "currentPrice": 49500,
+      "currentPrice": 45000,
       "authors": [
         "Tappei Nagatsuki"
       ],
@@ -76552,7 +76552,7 @@
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
       "availability": "AVAILABLE",
-      "originalPrice": 49500,
+      "originalPrice": 45000,
       "isBindUp": false,
       "bindUpKind": null,
       "bindUpLabel": null
@@ -79252,7 +79252,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "originalPrice": 35000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -83987,7 +83987,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "originalPrice": 50000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -86370,7 +86370,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "originalPrice": 50000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -105630,6 +105630,82 @@
       "bindUpLabel": null
     },
     {
+      "id": "pub_akasha_hell_teacher_nube_03",
+      "slug": "akasha-hell-teacher-nube-03",
+      "title": "Akasha : Hell Teacher Nube 03",
+      "originalTitle": "Hell Teacher Nube",
+      "seriesId": "ser_hell-teacher-nube",
+      "seriesName": "Hell Teacher Nube",
+      "volume": 3,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_mnc",
+      "publisherName": "m&c! Publishing",
+      "publisherShortName": "m&c!",
+      "imprint": null,
+      "categorySlugs": "buku/komik/manga/horor-1",
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/0-kua8ec3x.jpg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "releaseDate": "2026-12-24",
+      "isWednesdayRelease": false,
+      "currentPrice": 155000,
+      "originalPrice": 155000,
+      "authors": [
+        "Sho Makura"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "isbn13": "9786230321245",
+      "synopsis": "Meisuke Nueno, seorang guru ber“Tangan Iblis”, dikenal dengan sebutan “Nube” yang mempertaruhkan nyawanya untuk melindungi anak-anak dari roh-roh jahat. Namun karena gagal mengusir setan, Nube jadi tidak bisa menggunakan tangan iblisnya. Setengah tubuh bagian kirinya bahkan dikuasai si roh jahat!\n\nSelling Point:\n\nMeisuke Nueno, seorang guru ber“Tangan Iblis”, dikenal dengan sebutan “Nube” yang mempertaruhkan nyawanya untuk melindungi anak-anak dari roh-roh jahat. Namun karena gagal mengusir setan, Nube jadi tidak bisa menggunakan tangan iblisnya. Setengah tubuh bagian kirinya bahkan dikuasai si roh jahat!",
+      "gramediaUrl": "https://www.gramedia.com/products/akasha-hell-teacher-nube-03",
+      "classificationStatus": "ACCEPTED",
+      "classificationConfidence": 0.95,
+      "classificationReason": "Verified Manga from m&c!",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null
+    },
+    {
+      "id": "pub_akasha_bocchi_the_rock_drunk_hero_rock_story_05",
+      "slug": "akasha-bocchi-the-rock-drunk-hero-rock-story-05",
+      "title": "Akasha : Bocchi The Rock - Drunk Hero Rock Story 05",
+      "originalTitle": "Bocchi The Rock - Drunk Hero Rock Story",
+      "seriesId": "ser_bocchi-the-rock-drunk-hero-rock-story",
+      "seriesName": "Bocchi The Rock - Drunk Hero Rock Story",
+      "volume": 5,
+      "category": "Manga",
+      "format": "MANGA",
+      "publisherId": "pub_mnc",
+      "publisherName": "m&c! Publishing",
+      "publisherShortName": "m&c!",
+      "imprint": null,
+      "categorySlugs": "buku/komik/manga",
+      "coverImage": "https://cdn.gramedia.com/uploads/product-metas/--0zr3ac-c.jpg",
+      "status": "PUBLISHED",
+      "availability": "OUT_OF_STOCK",
+      "releaseDate": "2026-12-24",
+      "isWednesdayRelease": false,
+      "currentPrice": 55000,
+      "originalPrice": 55000,
+      "authors": [
+        "Aki Hamazi/ Kumichou"
+      ],
+      "genres": [
+        "Manga"
+      ],
+      "isbn13": "9786230320958",
+      "synopsis": "Kehidupan sehari-hari Kikuri Hiroi, sang bassis jenius, tidak pernah kekurangan drama. Dia diwawancarai oleh Poison?Yami, mengumpulkan rumput liar bersama Ryo Yamada, mencoba yoga dengan celana pendek bersama orang-orang dewasa, mencicipi sushi bersama rekan-rekan bandnya, dan mengajak jalan-jalan anjing bersama Seika. Kita juga akan melihat kehidupan sehari-hari karakter favorit penggemar, Eliza Shimizu.\n\nSelling Point:\n\n- Salah satu spin off dari seri slice of life terbaik.\n\n- Animenya cukup popular di Indonesia\n\n- Cerita yang ringan dengan desain karakter yang lucu dan menggemaskan\n\n- Tema komik tentang band, music, dan persahabatan.",
+      "gramediaUrl": "https://www.gramedia.com/products/akasha-bocchi-the-rock-drunk-hero-rock-story-05",
+      "classificationStatus": "ACCEPTED",
+      "classificationConfidence": 0.95,
+      "classificationReason": "Verified Manga from m&c!",
+      "isBindUp": false,
+      "bindUpKind": null,
+      "bindUpLabel": null
+    },
+    {
       "id": "pub_akasha_mountain_ghost_stories",
       "slug": "akasha-mountain-ghost-stories",
       "title": "Akasha : Mountain Ghost Stories",
@@ -112197,13 +112273,14 @@
       "author": "Aki Hamazi/ Kumichou",
       "type": "MANGA",
       "status": "ONGOING",
-      "totalVolumes": 4,
-      "latestVolume": 4,
+      "totalVolumes": 5,
+      "latestVolume": 5,
       "availableVolumes": [
         1,
         2,
         3,
-        4
+        4,
+        5
       ],
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/e5kcorsoc-.jpg",
@@ -115613,11 +115690,12 @@
       "author": "Sho Makura",
       "type": "MANGA",
       "status": "ONGOING",
-      "totalVolumes": 2,
-      "latestVolume": 2,
+      "totalVolumes": 3,
+      "latestVolume": 3,
       "availableVolumes": [
         1,
-        2
+        2,
+        3
       ],
       "missingVolumes": [],
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/v--att9-1x.jpg",
@@ -136773,6 +136851,17 @@
       "previousPrice": 45000,
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-24",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_the_fragrant_flower_blooms_with_dignity_kaoru_rin_16_1798174719",
+      "bookId": "pub_the_fragrant_flower_blooms_with_dignity_kaoru_rin_16",
+      "price": 45000,
+      "currentPrice": 45000,
+      "originalPrice": 45000,
+      "previousPrice": 45000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-25",
       "source": "gramedia_api"
     },
     {
@@ -296998,6 +297087,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_the_summer_hikaru_died_3_1798174428",
+      "bookId": "pub_the_summer_hikaru_died_3",
+      "price": 62550,
+      "currentPrice": 62550,
+      "originalPrice": 69500,
+      "previousPrice": 58500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-25",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_so_im_a_spider_so_what_3_init",
       "bookId": "pub_so_im_a_spider_so_what_3",
       "price": 58500,
@@ -367991,6 +368091,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_mieruko_chan_the_girl_that_sees_02_1798174488",
+      "bookId": "pub_mieruko_chan_the_girl_that_sees_02",
+      "price": 28800,
+      "currentPrice": 28800,
+      "originalPrice": 48000,
+      "previousPrice": 28800,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-25",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_komi_sulit_berkomunikasi_16_init",
       "bookId": "pub_komi_sulit_berkomunikasi_16",
       "price": 28800,
@@ -404901,6 +405012,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_akasha_re_zero_starting_life_in_another_world_chapter_2__a_week_at_the_mansion_5_1798174516",
+      "bookId": "pub_akasha_re_zero_starting_life_in_another_world_chapter_2__a_week_at_the_mansion_5",
+      "price": 45000,
+      "currentPrice": 45000,
+      "originalPrice": 45000,
+      "previousPrice": 49500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-25",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_youth_x_machinegun_aoharu_x_kikanju_01_init",
       "bookId": "pub_youth_x_machinegun_aoharu_x_kikanju_01",
       "price": 40500,
@@ -419708,6 +419830,17 @@
       "previousPrice": 22750,
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-24",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_detektif_kindaichi_premium_27_1798174527",
+      "bookId": "pub_detektif_kindaichi_premium_27",
+      "price": 35000,
+      "currentPrice": 35000,
+      "originalPrice": 35000,
+      "previousPrice": 35000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-25",
       "source": "gramedia_api_refresh"
     },
     {
@@ -445766,6 +445899,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_my_hero_academia_13_1798174547",
+      "bookId": "pub_my_hero_academia_13",
+      "price": 50000,
+      "currentPrice": 50000,
+      "originalPrice": 50000,
+      "previousPrice": 50000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-25",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_akasha__city_hunter_rebirth_01_init",
       "bookId": "pub_akasha__city_hunter_rebirth_01",
       "price": 40500,
@@ -459954,6 +460098,17 @@
       "previousPrice": 32500,
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-24",
+      "source": "gramedia_api_refresh"
+    },
+    {
+      "id": "snap_pub_my_hero_academia_06_1798174557",
+      "bookId": "pub_my_hero_academia_06",
+      "price": 30000,
+      "currentPrice": 30000,
+      "originalPrice": 50000,
+      "previousPrice": 30000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-25",
       "source": "gramedia_api_refresh"
     },
     {
@@ -539262,9 +539417,49 @@
       "availability": "OUT_OF_STOCK",
       "observedAt": "2027-01-20",
       "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_akasha_hell_teacher_nube_03_init",
+      "bookId": "pub_akasha_hell_teacher_nube_03",
+      "price": 155000,
+      "currentPrice": 155000,
+      "originalPrice": 155000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-24",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_akasha_bocchi_the_rock_drunk_hero_rock_story_05_init",
+      "bookId": "pub_akasha_bocchi_the_rock_drunk_hero_rock_story_05",
+      "price": 55000,
+      "currentPrice": 55000,
+      "originalPrice": 55000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-24",
+      "source": "gramedia_api"
     }
   ],
   "syncRuns": [
+    {
+      "id": "sync_1798174720",
+      "startedAt": "2026-12-25T04:49:39.000Z",
+      "finishedAt": "2026-12-25T04:58:40.000Z",
+      "sources": [
+        "Elex Media",
+        "m&c!",
+        "PGI"
+      ],
+      "pagesFetched": 24,
+      "productsFetched": 1520,
+      "productsAccepted": 1322,
+      "productsRejected": 634,
+      "productsUpdated": 833,
+      "productsInserted": 4,
+      "duplicatesResolved": 0,
+      "errors": [],
+      "durationMs": 541194,
+      "success": true
+    },
     {
       "id": "sync_1798152033",
       "startedAt": "2026-12-24T22:31:04.000Z",
@@ -539643,26 +539838,6 @@
       "duplicatesResolved": 0,
       "errors": [],
       "durationMs": 569514,
-      "success": true
-    },
-    {
-      "id": "sync_1797630422",
-      "startedAt": "2026-12-18T21:38:37.000Z",
-      "finishedAt": "2026-12-18T21:47:02.000Z",
-      "sources": [
-        "Elex Media",
-        "m&c!",
-        "PGI"
-      ],
-      "pagesFetched": 24,
-      "productsFetched": 1520,
-      "productsAccepted": 1322,
-      "productsRejected": 628,
-      "productsUpdated": 857,
-      "productsInserted": 0,
-      "duplicatesResolved": 0,
-      "errors": [],
-      "durationMs": 505050,
       "success": true
     }
   ]
