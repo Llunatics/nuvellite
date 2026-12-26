@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-26T04:56:20.000Z",
+  "lastUpdated": "2026-12-26T12:40:22.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -64152,7 +64152,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "AVAILABLE",
+      "availability": "OUT_OF_STOCK",
       "originalPrice": 45000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -342625,6 +342625,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_mashle_05_1798288552",
+      "bookId": "pub_mashle_05",
+      "price": 27000,
+      "currentPrice": 27000,
+      "originalPrice": 45000,
+      "previousPrice": 27000,
+      "availability": "OUT_OF_STOCK",
+      "observedAt": "2026-12-26",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_level_comic_zom_100_bucket_list_of_the_dead_03_init",
       "bookId": "pub_level_comic_zom_100_bucket_list_of_the_dead_03",
       "price": 45000,
@@ -544116,6 +544127,26 @@
   ],
   "syncRuns": [
     {
+      "id": "sync_1798288822",
+      "startedAt": "2026-12-26T12:30:52.000Z",
+      "finishedAt": "2026-12-26T12:40:22.000Z",
+      "sources": [
+        "Elex Media",
+        "m&c!",
+        "PGI"
+      ],
+      "pagesFetched": 24,
+      "productsFetched": 1520,
+      "productsAccepted": 1322,
+      "productsRejected": 634,
+      "productsUpdated": 835,
+      "productsInserted": 2,
+      "duplicatesResolved": 0,
+      "errors": [],
+      "durationMs": 569592,
+      "success": true
+    },
+    {
       "id": "sync_1798260980",
       "startedAt": "2026-12-26T04:46:13.000Z",
       "finishedAt": "2026-12-26T04:56:20.000Z",
@@ -544493,26 +544524,6 @@
       "duplicatesResolved": 0,
       "errors": [],
       "durationMs": 605946,
-      "success": true
-    },
-    {
-      "id": "sync_1797714231",
-      "startedAt": "2026-12-19T20:54:51.000Z",
-      "finishedAt": "2026-12-19T21:03:51.000Z",
-      "sources": [
-        "Elex Media",
-        "m&c!",
-        "PGI"
-      ],
-      "pagesFetched": 24,
-      "productsFetched": 1520,
-      "productsAccepted": 1322,
-      "productsRejected": 628,
-      "productsUpdated": 857,
-      "productsInserted": 0,
-      "duplicatesResolved": 0,
-      "errors": [],
-      "durationMs": 540437,
       "success": true
     }
   ]
