@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "lastUpdated": "2026-12-25T22:40:54.000Z",
+  "lastUpdated": "2026-12-26T04:56:20.000Z",
   "publishers": [
     {
       "id": "pub_elex",
@@ -2804,7 +2804,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "originalPrice": 45000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -69458,7 +69458,7 @@
       "classificationStatus": "ACCEPTED",
       "classificationConfidence": 0.95,
       "classificationReason": "Official Manga release verified",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "originalPrice": 48000,
       "isBindUp": false,
       "bindUpKind": null,
@@ -103351,7 +103351,7 @@
       "categorySlugs": "buku/komik/manga/horor-1",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/hzxv960cm5.jpg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2026-11-11",
       "isWednesdayRelease": true,
       "currentPrice": 75000,
@@ -104924,7 +104924,7 @@
       "categorySlugs": "buku/komik/manga/petualangan",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/uod4b25vbp.jfif",
       "status": "PREORDER",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2026-12-30",
       "isWednesdayRelease": true,
       "currentPrice": 138000,
@@ -105038,7 +105038,7 @@
       "categorySlugs": "buku/komik/manga",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/tiar5tnauu.jpg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2026-12-15",
       "isWednesdayRelease": false,
       "currentPrice": 69500,
@@ -105304,7 +105304,7 @@
       "categorySlugs": "buku/komik/manga/petualangan",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/ajconn--ir.jpg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2026-12-21",
       "isWednesdayRelease": false,
       "currentPrice": 50000,
@@ -105342,7 +105342,7 @@
       "categorySlugs": "buku/komik/fantasi-fiksi-ilmiah",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/agt-k6tgv-.jpg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2026-12-21",
       "isWednesdayRelease": false,
       "currentPrice": 159000,
@@ -105418,7 +105418,7 @@
       "categorySlugs": "buku/komik/manga/horor-1",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/5ah-6amcxa.jpg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2026-12-21",
       "isWednesdayRelease": false,
       "currentPrice": 69500,
@@ -105532,7 +105532,7 @@
       "categorySlugs": "buku/komik/manga/petualangan",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/-50e-yeg-h.jpg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2026-12-22",
       "isWednesdayRelease": false,
       "currentPrice": 69500,
@@ -110821,7 +110821,7 @@
       "categorySlugs": "buku/nonfiksi-anak-remaja/sains-2",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/mar1aikn0-.jpg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2026-12-21",
       "isWednesdayRelease": false,
       "currentPrice": 129000,
@@ -110859,7 +110859,7 @@
       "categorySlugs": "buku/fiksi-sastra/horor",
       "coverImage": "https://cdn.gramedia.com/uploads/product-metas/zw3inpimp5.jpg",
       "status": "PUBLISHED",
-      "availability": "OUT_OF_STOCK",
+      "availability": "AVAILABLE",
       "releaseDate": "2026-12-21",
       "isWednesdayRelease": false,
       "currentPrice": 129000,
@@ -136873,6 +136873,17 @@
       "previousPrice": 45000,
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-25",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_the_fragrant_flower_blooms_with_dignity_kaoru_rin_16_1798260979",
+      "bookId": "pub_the_fragrant_flower_blooms_with_dignity_kaoru_rin_16",
+      "price": 45000,
+      "currentPrice": 45000,
+      "originalPrice": 45000,
+      "previousPrice": 45000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-26",
       "source": "gramedia_api"
     },
     {
@@ -369246,6 +369257,17 @@
       "source": "gramedia_api_refresh"
     },
     {
+      "id": "snap_pub_mieruko_chan_the_girl_that_sees_02_1798260716",
+      "bookId": "pub_mieruko_chan_the_girl_that_sees_02",
+      "price": 28800,
+      "currentPrice": 28800,
+      "originalPrice": 48000,
+      "previousPrice": 28800,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-26",
+      "source": "gramedia_api_refresh"
+    },
+    {
       "id": "snap_pub_komi_sulit_berkomunikasi_16_init",
       "bookId": "pub_komi_sulit_berkomunikasi_16",
       "price": 28800,
@@ -541835,6 +541857,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_level_comic_choujin_x_04_1798260979",
+      "bookId": "pub_level_comic_choujin_x_04",
+      "price": 75000,
+      "currentPrice": 75000,
+      "originalPrice": 75000,
+      "previousPrice": 75000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-26",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_master_keaton_special_edition_03_init",
       "bookId": "pub_master_keaton_special_edition_03",
       "price": 138000,
@@ -543621,6 +543654,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_vagabond_bind_up_vol_04_1798260979",
+      "bookId": "pub_vagabond_bind_up_vol_04",
+      "price": 138000,
+      "currentPrice": 138000,
+      "originalPrice": 138000,
+      "previousPrice": 138000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-26",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_light_novel_doraemon_nobitas_earth_symphony_init",
       "bookId": "pub_light_novel_doraemon_nobitas_earth_symphony",
       "price": 85000,
@@ -543691,6 +543735,17 @@
       "originalPrice": 69500,
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-15",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_jugatsudo_tempat_buku_dan_takdir_bertemu_vol_3_1798260979",
+      "bookId": "pub_jugatsudo_tempat_buku_dan_takdir_bertemu_vol_3",
+      "price": 69500,
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "previousPrice": 69500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-26",
       "source": "gramedia_api"
     },
     {
@@ -543851,6 +543906,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_youth_x_machinegun_aoharu_x_kikanju_14_1798260979",
+      "bookId": "pub_youth_x_machinegun_aoharu_x_kikanju_14",
+      "price": 50000,
+      "currentPrice": 50000,
+      "originalPrice": 50000,
+      "previousPrice": 50000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-26",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_komik_sains_seru_penjelajahan_alam_semesta_init",
       "bookId": "pub_komik_sains_seru_penjelajahan_alam_semesta",
       "price": 129000,
@@ -543858,6 +543924,17 @@
       "originalPrice": 129000,
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-21",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_komik_sains_seru_penjelajahan_alam_semesta_1798260979",
+      "bookId": "pub_komik_sains_seru_penjelajahan_alam_semesta",
+      "price": 129000,
+      "currentPrice": 129000,
+      "originalPrice": 129000,
+      "previousPrice": 129000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-26",
       "source": "gramedia_api"
     },
     {
@@ -543871,6 +543948,17 @@
       "source": "gramedia_api"
     },
     {
+      "id": "snap_pub_light_novel_overlord_6_the_men_in_the_kingdom_part_ii_1798260979",
+      "bookId": "pub_light_novel_overlord_6_the_men_in_the_kingdom_part_ii",
+      "price": 159000,
+      "currentPrice": 159000,
+      "originalPrice": 159000,
+      "previousPrice": 159000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-26",
+      "source": "gramedia_api"
+    },
+    {
       "id": "snap_pub_tentang_suatu_tempat_di_wilayah_kinki_sisi_lain_init",
       "bookId": "pub_tentang_suatu_tempat_di_wilayah_kinki_sisi_lain",
       "price": 129000,
@@ -543878,6 +543966,17 @@
       "originalPrice": 129000,
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-21",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_tentang_suatu_tempat_di_wilayah_kinki_sisi_lain_1798260979",
+      "bookId": "pub_tentang_suatu_tempat_di_wilayah_kinki_sisi_lain",
+      "price": 129000,
+      "currentPrice": 129000,
+      "originalPrice": 129000,
+      "previousPrice": 129000,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-26",
       "source": "gramedia_api"
     },
     {
@@ -543898,6 +543997,17 @@
       "originalPrice": 69500,
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-21",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_mana_hantunya_vol_01_1798260979",
+      "bookId": "pub_mana_hantunya_vol_01",
+      "price": 69500,
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "previousPrice": 69500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-26",
       "source": "gramedia_api"
     },
     {
@@ -543939,6 +544049,17 @@
       "originalPrice": 69500,
       "availability": "OUT_OF_STOCK",
       "observedAt": "2026-12-22",
+      "source": "gramedia_api"
+    },
+    {
+      "id": "snap_pub_bungo_stray_dogskisah_rahasia_berdirinya_agensi_detektif_vol_01_1798260979",
+      "bookId": "pub_bungo_stray_dogskisah_rahasia_berdirinya_agensi_detektif_vol_01",
+      "price": 69500,
+      "currentPrice": 69500,
+      "originalPrice": 69500,
+      "previousPrice": 69500,
+      "availability": "AVAILABLE",
+      "observedAt": "2026-12-26",
       "source": "gramedia_api"
     },
     {
@@ -543994,6 +544115,26 @@
     }
   ],
   "syncRuns": [
+    {
+      "id": "sync_1798260980",
+      "startedAt": "2026-12-26T04:46:13.000Z",
+      "finishedAt": "2026-12-26T04:56:20.000Z",
+      "sources": [
+        "Elex Media",
+        "m&c!",
+        "PGI"
+      ],
+      "pagesFetched": 24,
+      "productsFetched": 1520,
+      "productsAccepted": 1322,
+      "productsRejected": 634,
+      "productsUpdated": 835,
+      "productsInserted": 2,
+      "duplicatesResolved": 0,
+      "errors": [],
+      "durationMs": 606707,
+      "success": true
+    },
     {
       "id": "sync_1798238454",
       "startedAt": "2026-12-25T22:30:16.000Z",
@@ -544372,26 +544513,6 @@
       "duplicatesResolved": 0,
       "errors": [],
       "durationMs": 540437,
-      "success": true
-    },
-    {
-      "id": "sync_1797698690",
-      "startedAt": "2026-12-19T16:35:03.000Z",
-      "finishedAt": "2026-12-19T16:44:50.000Z",
-      "sources": [
-        "Elex Media",
-        "m&c!",
-        "PGI"
-      ],
-      "pagesFetched": 24,
-      "productsFetched": 1520,
-      "productsAccepted": 1322,
-      "productsRejected": 628,
-      "productsUpdated": 857,
-      "productsInserted": 0,
-      "duplicatesResolved": 0,
-      "errors": [],
-      "durationMs": 587198,
       "success": true
     }
   ]
